@@ -50,6 +50,10 @@ fastboot reboot
 
 > **MediaTek LK sparse note:** BackDroid's `sparse.rs` emits explicit `FILL(0x00000000)` chunks (capped at 4096 blocks) instead of `DONT_CARE`, because MediaTek LK skips writing `DONT_CARE` and leaves stale bytes in unused ext4 inode tables. Prefer formatting `cache`/`userdata` inside OrangeFox/TWRP or using `cache.sparse.img` / `userdata.sparse.img`. Only flash `vbmeta-disabled.img` (`fastboot --disable-verity --disable-verification flash vbmeta vbmeta-disabled.img`) if your stock `vbmeta` does **not** already have `flags=3`.
 
+### Option A2: OrangeFox / TWRP flashable ZIP (KitKat)
+
+Download `BackDroid-cactus-kitkat-4.4.2.zip` from the GitHub release (or build it with `./scripts/make_recovery_zip.sh`), then in recovery: **Install** -> select the zip. It flashes **only** `boot` and `system` and refuses to run on non-`cactus` devices. Format Data afterwards if coming from another ROM.
+
 ### Option B: Android 4.1.2 Jelly Bean (`artifacts/cactus-jellybean-4.1.2/`)
 
 ```bash

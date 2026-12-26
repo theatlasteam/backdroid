@@ -252,6 +252,10 @@ mod tests {
         assert_eq!(aosp_base_for_api(20).unwrap().api_level, 19);
         assert!(aosp_base_for_api(9).is_none());
 
+        // The cached bases live in the git-ignored `.sources/`; skip on CI.
+        if std::env::var_os("CI").is_some() {
+            return;
+        }
         let api19 = find_cached_api_base_dir(19);
         let api16 = find_cached_api_base_dir(16);
         assert!(api19.is_some(), "expected local AOSP API 19 base");
