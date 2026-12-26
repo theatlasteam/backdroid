@@ -1,0 +1,27 @@
+--- a/third_party/llvm-subzero/build/Android/include/llvm/Config/config.h
++++ b/third_party/llvm-subzero/build/Android/include/llvm/Config/config.h
+@@ -73,10 +73,14 @@
+ /* #undef HAVE_FFI_H */
+ 
+ /* Define to 1 if you have the `futimens' function. */
++#if !defined(__ANDROID_API__) || (__ANDROID_API__ >= 19)
+ #define HAVE_FUTIMENS 1
++#endif
+ 
+ /* Define to 1 if you have the `futimes' function. */
++#if !defined(__ANDROID_API__) || (__ANDROID_API__ >= 26)
+ #define HAVE_FUTIMES 1
++#endif
+ 
+ /* Define to 1 if you have the `getcwd' function. */
+ #define HAVE_GETCWD 1
+@@ -154,7 +158,9 @@
+ /* #undef HAVE_NDIR_H */
+ 
+ /* Define to 1 if you have the `posix_fallocate' function. */
++#if !defined(__ANDROID_API__) || (__ANDROID_API__ >= 21)
+ #define HAVE_POSIX_FALLOCATE 1
++#endif
+ 
+ /* Define to 1 if you have the `posix_spawn' function. */
+ /* #undef HAVE_POSIX_SPAWN */

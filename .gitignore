@@ -1,0 +1,19 @@
+# Upstream fetched sources and toolchains
+.sources/
+
+# Build outputs and Rust target directories
+target/
+build/
+
+# Large archives and disk images
+*.tar
+*.tar.*
+*.zip
+*.img
+*.sparse.img
+*.raw.img
+backdroid-*.img
+vbmeta-*.img
+
+# Keep trackable directories:
+# artifacts/verification/, kernel/, shims/, graphics/, crates/, scripts/, README.md, GUIDE.md

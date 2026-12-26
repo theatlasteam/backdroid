@@ -1,0 +1,85 @@
+--- a/drivers/misc/mediatek/accdet/mt6357/accdet.c
++++ b/drivers/misc/mediatek/accdet/mt6357/accdet.c
+@@ -714,8 +714,31 @@ static void send_key_event(u32 keycode, u32 flag)
+ 	}
+ }
+ 
++static struct class *h2w_switch_class;
++static struct device *h2w_switch_dev;
++static int h2w_state;
++
++static ssize_t h2w_name_show(struct device *dev,
++		struct device_attribute *attr, char *buf)
++{
++	return sprintf(buf, "h2w\n");
++}
++
++static ssize_t h2w_state_show(struct device *dev,
++		struct device_attribute *attr, char *buf)
++{
++	return sprintf(buf, "%d\n", h2w_state);
++}
++
++static struct device_attribute h2w_attr_name =
++	__ATTR(name, 0444, h2w_name_show, NULL);
++static struct device_attribute h2w_attr_state =
++	__ATTR(state, 0444, h2w_state_show, NULL);
++
+ static void send_accdet_status_event(u32 cable_type, u32 status)
+ {
++	int new_state = h2w_state;
++
+ 	switch (cable_type) {
+ 	case HEADSET_NO_MIC:
+ 		input_report_switch(accdet_input_dev, SW_HEADPHONE_INSERT,
+@@ -729,7 +752,8 @@ static void send_accdet_status_event(u32 cable_type, u32 status)
+ 		if (status == 0)
+ 			input_report_switch(accdet_input_dev,
+ 				SW_MICROPHONE_INSERT, status);
+ 		input_sync(accdet_input_dev);
++		new_state = status ? 2 : 0;
+ 		pr_info("%s HEADPHONE(3-pole) %s\n", __func__,
+ 			status ? "PlugIn" : "PlugOut");
+ 		break;
+@@ -742,6 +766,7 @@ static void send_accdet_status_event(u32 cable_type, u32 status)
+ 		input_report_switch(accdet_input_dev, SW_MICROPHONE_INSERT,
+ 			status);
+ 		input_sync(accdet_input_dev);
++		new_state = status ? 1 : 0;
+ 		pr_info("%s MICROPHONE(4-pole) %s\n", __func__,
+ 			status ? "PlugIn" : "PlugOut");
+ 		break;
+@@ -755,6 +780,12 @@ static void send_accdet_status_event(u32 cable_type, u32 status)
+ 	default:
+ 		pr_info("%s Invalid cableType\n", __func__);
+ 	}
++
++	if (new_state != h2w_state) {
++		h2w_state = new_state;
++		if (h2w_switch_dev)
++			kobject_uevent(&h2w_switch_dev->kobj, KOBJ_CHANGE);
++	}
+ }
+ 
+ static void multi_key_detection(u32 cur_AB)
+@@ -1973,6 +2004,20 @@ int mt_accdet_probe(struct platform_device *dev)
+ 		goto err_input_reg;
+ 	}
+ 
++	h2w_switch_class = class_create(THIS_MODULE, "switch");
++	if (!IS_ERR(h2w_switch_class)) {
++		h2w_switch_dev = device_create(h2w_switch_class, NULL,
++					       MKDEV(0, 0), NULL, "h2w");
++		if (!IS_ERR(h2w_switch_dev)) {
++			device_create_file(h2w_switch_dev, &h2w_attr_name);
++			device_create_file(h2w_switch_dev, &h2w_attr_state);
++		} else {
++			h2w_switch_dev = NULL;
++		}
++	} else {
++		h2w_switch_class = NULL;
++	}
++
+ 	ret = accdet_create_attr(&accdet_driver_hal.driver);
+ 	if (ret) {
+ 		pr_notice("%s create_attr fail, ret = %d\n", __func__, ret);

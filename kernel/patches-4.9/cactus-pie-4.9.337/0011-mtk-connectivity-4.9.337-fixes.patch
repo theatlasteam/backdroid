@@ -1,0 +1,46 @@
+--- a/drivers/misc/mediatek/connectivity/wlan/core/gen4m/common/wlan_lib.c
++++ b/drivers/misc/mediatek/connectivity/wlan/core/gen4m/common/wlan_lib.c
+@@ -7928,8 +7928,8 @@
+ 				       ppcArgs[0], ppcArgs[1], ucTmp);
+ 				wlanCfgParseAddEntry(prAdapter, ppcArgs[1],
+ 						     NULL, ucTmp, NULL);
+-				kalMemSet(arcArgv_size, 0, WLAN_CFG_ARGV_MAX);
+-				kalMemSet(apcArgv, 0, WLAN_CFG_ARGV_MAX);
++				kalMemSet(arcArgv_size, 0, sizeof(arcArgv_size));
++				kalMemSet(apcArgv, 0, sizeof(apcArgv));
+ 				i4Nargs = 0;
+ 				goto exit;
+ 
+@@ -7990,8 +7990,8 @@
+ 				       ppcArgs[0], ppcArgs[1], ucTmp);
+ 				wlanCfgParseAddEntry(prAdapter, ppcArgs[1],
+ 						     NULL, ucTmp, NULL);
+-				kalMemSet(arcArgv_size, 0, WLAN_CFG_ARGV_MAX);
+-				kalMemSet(apcArgv, 0, WLAN_CFG_ARGV_MAX);
++				kalMemSet(arcArgv_size, 0, sizeof(arcArgv_size));
++				kalMemSet(apcArgv, 0, sizeof(apcArgv));
+ 				i4Nargs = 0;
+ 				break;
+ 
+@@ -8091,8 +8091,8 @@
+ 			}
+ 
+ #endif
+-			kalMemSet(arcArgv_size, 0, WLAN_CFG_ARGV_MAX);
+-			kalMemSet(apcArgv, 0, WLAN_CFG_ARGV_MAX);
++			kalMemSet(arcArgv_size, 0, sizeof(arcArgv_size));
++			kalMemSet(apcArgv, 0, sizeof(apcArgv));
+ 			i4Nargs = 0;
+ 			break;
+ 
+--- a/drivers/misc/mediatek/connectivity/wlan/core/gen4m/os/linux/gl_cfg80211.c
++++ b/drivers/misc/mediatek/connectivity/wlan/core/gen4m/os/linux/gl_cfg80211.c
+@@ -3273,7 +3273,7 @@
+ 
+ 	kalMemZero(&rStatistics, sizeof(rStatistics));
+ 	kalMemZero(prBugReport, sizeof(struct _EVENT_BUG_REPORT_T));
+-	kalMemZero(arBugReport, sizeof(struct _EVENT_BUG_REPORT_T));
++	kalMemZero(arBugReport, sizeof(arBugReport));
+ 
+ 	rStatus = kalIoctl(prGlueInfo,
+ 			   wlanoidQueryStatistics,

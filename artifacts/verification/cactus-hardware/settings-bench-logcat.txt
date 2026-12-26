@@ -1,0 +1,28 @@
+--------- beginning of /dev/log/main
+01-01 01:51:38.907 D/AndroidRuntime( 1112): 
+01-01 01:51:38.907 D/AndroidRuntime( 1112): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+01-01 01:51:38.909 D/AndroidRuntime( 1112): CheckJNI is OFF
+01-01 01:51:38.916 D/dalvikvm( 1112): Trying to load lib libjavacore.so 0x0
+01-01 01:51:38.919 D/dalvikvm( 1112): Added shared lib libjavacore.so 0x0
+01-01 01:51:38.921 D/dalvikvm( 1112): Trying to load lib libnativehelper.so 0x0
+01-01 01:51:38.921 D/dalvikvm( 1112): Added shared lib libnativehelper.so 0x0
+01-01 01:51:38.921 D/dalvikvm( 1112): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+01-01 01:51:38.942 D/dalvikvm( 1112): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+01-01 01:51:39.034 E/memtrack( 1112): Couldn't load memtrack module (No such file or directory)
+01-01 01:51:39.034 E/android.os.Debug( 1112): failed to load memtrack module: -2
+01-01 01:51:39.068 D/AndroidRuntime( 1112): Calling main entry com.android.commands.am.Am
+--------- beginning of /dev/log/system
+01-01 01:51:39.077 I/ActivityManager(  622): START u0 {act=android.settings.DEVICE_INFO_SETTINGS flg=0x10000000 cmp=com.android.settings/.Settings$DeviceInfoSettingsActivity} from pid 1112
+01-01 01:51:39.083 D/PermissionCache(  315): checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (130 us)
+01-01 01:51:39.127 D/dalvikvm(  622): GC_FOR_ALLOC freed 1086K, 56% free 5652K/12608K, paused 22ms, total 22ms
+01-01 01:51:39.148 D/dalvikvm(  622): GC_FOR_ALLOC freed 14K, 53% free 6012K/12608K, paused 19ms, total 19ms
+01-01 01:51:39.150 D/AndroidRuntime( 1112): Shutting down VM
+01-01 01:51:39.152 D/dalvikvm( 1112): GC_CONCURRENT freed 95K, 15% free 585K/684K, paused 1ms+0ms, total 2ms
+01-01 01:51:39.161 I/ActivityManager(  622): Start proc com.android.settings for activity com.android.settings/.Settings$DeviceInfoSettingsActivity: pid=1126 uid=1000 gids={41000, 1028, 1015, 3002, 3001, 3003}
+01-01 01:51:39.315 D/dalvikvm( 1126): GC_CONCURRENT freed 104K, 6% free 3170K/3352K, paused 1ms+0ms, total 8ms
+01-01 01:51:39.315 D/dalvikvm( 1126): WAIT_FOR_CONCURRENT_GC blocked 6ms
+01-01 01:51:39.316 I/dalvikvm-heap( 1126): Grow heap (frag case) to 4.241MB for 1127536-byte allocation
+01-01 01:51:39.321 D/dalvikvm( 1126): GC_FOR_ALLOC freed 3K, 5% free 4267K/4456K, paused 5ms, total 5ms
+01-01 01:51:39.327 D/dalvikvm( 1126): GC_CONCURRENT freed <1K, 5% free 4267K/4456K, paused 1ms+0ms, total 5ms
+01-01 01:51:39.372 D/dalvikvm( 1126): GC_CONCURRENT freed 240K, 7% free 4424K/4740K, paused 1ms+0ms, total 7ms
+01-01 01:51:41.378 I/Choreographer(  622): Skipped 122 frames!  The application may be doing too much work on its main thread.

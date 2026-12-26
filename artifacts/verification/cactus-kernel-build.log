@@ -1,0 +1,114 @@
+[build_cactus_kernel] Patch already applied: 0001-android-binder-32bit-ipc-on-arm64.patch
+[build_cactus_kernel] Patch already applied: 0002-staging-android-logger-4.9.patch
+[build_cactus_kernel] Patch already applied: 0004-fbdev-compat-and-backdroid-config.patch
+[build_cactus_kernel] Cactus patch already applied: 0001-helio-dvfsrc-guard-dtbo-names.patch
+[build_cactus_kernel] Cactus patch already applied: 0002-atmel-mxt-ts-arm64-format.patch
+[build_cactus_kernel] Cactus patch already applied: 0003-mtk-makefile-gcc7-werror.patch
+[build_cactus_kernel] Cactus patch already applied: 0004-mmc-debugfs-guard-stop-queue.patch
+[build_cactus_kernel] Cactus patch already applied: 0005-mtk-pinctrl-charger-gcc7-fixes.patch
+[build_cactus_kernel] Applying cactus patch: 0006-tchbst-guard-init-utch.patch
+patching file drivers/misc/mediatek/performance/tchbst/tchbst_main.c
+[build_cactus_kernel] Reusing existing <repo>/build/cactus-kernel/.config (set FORCE_CONFIG=1 to regenerate)
+make: вход в каталог «<repo>/build/cactus-kernel-src»
+  GEN     ./Makefile
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/basic/bin2c
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/zconf.tab.o
+In file included from scripts/kconfig/zconf.tab.c:2578:
+In function ‘dep_stack_insert’,
+    inlined from ‘sym_check_print_recursive’ at <repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c:1103:3,
+    inlined from ‘sym_check_deps’ at <repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c:1280:3:
+<repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c:1079:19: warning: storing the address of local variable ‘cv_stack’ in ‘check_top’ [-Wdangling-pointer=]
+ 1079 |         check_top = stack;
+      |         ~~~~~~~~~~^~~~~~~
+<repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c: In function ‘sym_check_deps’:
+<repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c:1100:26: note: ‘cv_stack’ declared here
+ 1100 |         struct dep_stack cv_stack;
+      |                          ^~~~~~~~
+<repo>/build/cactus-kernel-src/scripts/kconfig/symbol.c:1070:4: note: ‘check_top’ declared here
+ 1070 | } *check_top;
+      |    ^~~~~~~~~
+  HOSTLD  scripts/kconfig/conf
+scripts/kconfig/conf  --olddefconfig Kconfig
+#
+# configuration written to .config
+#
+make: выход из каталога «<repo>/build/cactus-kernel-src»
+[build_cactus_kernel] Verifying required config options...
+[build_cactus_kernel] DTB config entries:
+CONFIG_BUILD_ARM64_APPENDED_DTB_IMAGE=y
+CONFIG_BUILD_ARM64_APPENDED_DTB_IMAGE_NAMES="mediatek/mt6765"
+[build_cactus_kernel] All required options verified.
+[build_cactus_kernel] Building Image.gz-dtb with -j2...
+make: вход в каталог «<repo>/build/cactus-kernel-src»
+  GEN     ./Makefile
+  HOSTCC  scripts/basic/fixdep
+  HOSTCC  scripts/basic/bin2c
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+scripts/kconfig/conf  --silentoldconfig Kconfig
+  CHK     include/config/kernel.release
+  GEN     ./Makefile
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+  Using <repo>/build/cactus-kernel-src as source for kernel
+  CHK     include/generated/timeconst.h
+  CHK     include/generated/bounds.h
+  CHK     include/generated/asm-offsets.h
+  CALL    <repo>/build/cactus-kernel-src/scripts/checksyscalls.sh
+  CHK     include/generated/compile.h
+  GZIP    kernel/config_data.gz
+  CHK     kernel/config_data.h
+  UPD     kernel/config_data.h
+  CC      kernel/configs.o
+  LD      kernel/built-in.o
+  CC      drivers/mailbox/mailbox.o
+  CC      drivers/mailbox/mtk-cmdq-mailbox.o
+  LD      drivers/mailbox/built-in.o
+<repo>/build/cactus-kernel-src
+FDVT: Drv use 4.0 folder
+<repo>/build/cactus-kernel-src
+<repo>/build/cactus-kernel-src
+<repo>/build/cactus-kernel-src
+<repo>/build/cactus-kernel-src/drivers/misc/mediatek/ccu/src/1.1/Makefile:23: CCU_INC=<repo>/build/cactus-kernel-src/drivers/misc/mediatek/ccu/src/mt6765/ccu_ext_interface
+PLATFORM = mt6765
+DEVAPC platform code exists...
+imgsensor drv by common ../common/v1/cactus_ov13855_ofilm_mipi_raw/ ../common/v1/cactus_s5k3l8_sunny_mipi_raw/ ../common/v1/cactus_s5k5e8yx_ofilm_mipi_raw/ ../common/v1/cactus_hi556_sunny_mipi_raw/
+  CC      drivers/misc/mediatek/performance/tchbst/tchbst_main.o
+  LD      drivers/misc/mediatek/performance/tchbst/built-in.o
+  LD      drivers/misc/mediatek/performance/built-in.o
+  LD      drivers/misc/mediatek/sspm/built-in.o
+"CONFIG_MICROTRUST_TEE_VERSION="270""
+"CONFIG_MICROTRUST_TEE_SUPPORT=y"
+"CONFIG_MICROTRUST_TZ_DRIVER=y"
+"CONFIG_MICROTRUST_VFS_DRIVER=y"
+"CONFIG_MICROTRUST_FP_DRIVER=y"
+"CONFIG_MICROTRUST_TUI_DRIVER="
+"CONFIG_MICROTRUST_DEBUG="
+"CONFIG_MICROTRUST_TEST_DRIVERS="
+  LD      drivers/misc/mediatek/built-in.o
+  LD      drivers/misc/built-in.o
+  LD      drivers/built-in.o
+  LD      vmlinux.o
+  MODPOST vmlinux.o
+  GEN     .version
+  CHK     include/generated/compile.h
+  UPD     include/generated/compile.h
+  CC      init/version.o
+  LD      init/built-in.o
+  KSYM    .tmp_kallsyms1.o
+  KSYM    .tmp_kallsyms2.o
+  LD      vmlinux
+  SORTEX  vmlinux
+  SYSMAP  System.map
+  OBJCOPY arch/arm64/boot/Image
+  DTC     arch/arm64/boot/dts/mediatek/mt6765.dtb
+  GZIP    arch/arm64/boot/Image.gz
+  CAT     arch/arm64/boot/Image.gz-dtb
+make: выход из каталога «<repo>/build/cactus-kernel-src»
+[build_cactus_kernel] Build complete: <repo>/build/cactus-kernel/Image.gz-dtb
+-rw-rw-r-- 1 deda deda  84K дек 26 02:30 <repo>/build/cactus-kernel/arch/arm64/boot/dts/mediatek/mt6765.dtb
+-rw-rw-r-- 1 deda deda 9,0M дек 26 02:30 <repo>/build/cactus-kernel/arch/arm64/boot/Image.gz
+-rw-rw-r-- 1 deda deda 9,1M дек 26 02:30 <repo>/build/cactus-kernel/Image.gz-dtb

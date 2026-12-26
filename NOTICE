@@ -1,0 +1,33 @@
+BackDroid — Third-Party Notices & Attribution
+==============================================
+
+BackDroid is licensed under the MIT License. It incorporates or adapts code,
+headers, patches, and assets from the following projects:
+
+1. theatlasteam/wizard (crates/wizard-fw)
+   License: MIT License
+   Copyright (c) 2026 theatlasteam
+   Reused/adapted modules in crates/backdroid-fw:
+     - odin.rs (Odin .tar / .tar.md5 / .zip parser & MD5 trailer verifier)
+     - pit.rs (Samsung PIT parser)
+     - sparse.rs (Android sparse header parser, extended with encode_sparse_image)
+     - bootimg.rs (Android boot image parser, extended with build_boot_img & build_disabled_vbmeta)
+     - extract.rs (firmware extraction, boot.img unpack, sparse decoder)
+     - pure_fs.rs (pure-Rust ext4 reader/builder & FAT/RFS unpacker)
+     - aosp_base.rs (AOSP ARMv7 base image discovery & download fallback)
+     - RFS symlink decoder (`99 86 a7 df`) originally in transplant.rs
+
+2. Android Open Source Project (AOSP)
+   License: Apache License 2.0
+   Used for base ARMv7 Android 4.4.2 (API 19) and 4.1.2 (API 16) userspace images
+   and Android boot/sparse/cpio/init format specifications.
+
+3. SwiftShader
+   License: Apache License 2.0
+   Used for bare-metal ARMv7 software OpenGL ES 1.1/2.0 & EGL libraries overlaid
+   into backdroid-system.img from build/shims/api{19,16}/egl/.
+
+4. MiCode/Xiaomi_Kernel_OpenSource (certus / cactus, Linux 4.9) & LineageOS device_certus64
+   License: GPL-2.0 (kernel) / Apache License 2.0 (device tree reference)
+   Referenced for Xiaomi Redmi 6A (cactus, MT6761) boot image offsets, AVB flags,
+   cmdline, and partition layout.

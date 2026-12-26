@@ -1,0 +1,146 @@
+--- a/drivers/misc/mediatek/ram_console/Kconfig
++++ b/drivers/misc/mediatek/ram_console/Kconfig
+@@ -5,3 +5,50 @@
+ 	  debug information and can be read after reboot.
+ 	  It can be configured as SRAM or DRAM.
+ 	  Each ram type should be set address and size.
++
++config MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++	bool "Legacy MediaTek bootloader ram_console layout"
++	depends on MTK_RAM_CONSOLE
++	help
++	  Enable when booting on older MediaTek (e.g. Pie) LK bootloaders that
++	  do not populate the Android Q ram_console_memory_info offset in SRAM.
++
++config MTK_RAM_CONSOLE_USING_SRAM
++	bool "Using SRAM as legacy ram_console storage"
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++	default y
++
++config MTK_RAM_CONSOLE_USING_DRAM
++	bool "Using DRAM as legacy ram_console storage"
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++	default n
++
++config MTK_RAM_CONSOLE_SRAM_ADDR
++	hex "Legacy ram_console SRAM address"
++	default 0x0010DC00
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++
++config MTK_RAM_CONSOLE_SRAM_SIZE
++	hex "Legacy ram_console SRAM size"
++	default 0x800
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++
++config MTK_RAM_CONSOLE_PSTORE_ADDR
++	hex "Legacy pstore reserved-memory address"
++	default 0x47C90000
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++
++config MTK_RAM_CONSOLE_PSTORE_SIZE
++	hex "Legacy pstore reserved-memory size"
++	default 0xe0000
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++
++config MTK_RAM_CONSOLE_MRDUMP_ADDR
++	hex "Legacy minirdump reserved-memory address"
++	default 0x47D70000
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++
++config MTK_RAM_CONSOLE_MRDUMP_SIZE
++	hex "Legacy minirdump reserved-memory size"
++	default 0x10000
++	depends on MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
+--- a/drivers/misc/mediatek/ram_console/mtk_ram_console.c
++++ b/drivers/misc/mediatek/ram_console/mtk_ram_console.c
+@@ -598,7 +598,7 @@
+ 	return 0;
+ }
+ 
+-static void *remap_lowmem(phys_addr_t start, phys_addr_t size)
++static void __maybe_unused *remap_lowmem(phys_addr_t start, phys_addr_t size)
+ {
+ 	struct page **pages;
+ 	phys_addr_t page_start;
+@@ -688,7 +688,7 @@
+ 	u32 magic2;
+ };
+ 
+-static void ram_console_fatal(const char *str)
++static void __maybe_unused ram_console_fatal(const char *str)
+ {
+ 	pr_err("ram_console: FATAL:%s\n", str);
+ 	BUG();
+@@ -709,6 +709,20 @@
+ static void ram_console_parse_memory_info(struct mem_desc_t *sram,
+ 		struct ram_console_memory_info *p_memory_info)
+ {
++#ifdef CONFIG_MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++	u32 pstore_addr = CONFIG_MTK_RAM_CONSOLE_PSTORE_ADDR;
++	u32 pstore_size = CONFIG_MTK_RAM_CONSOLE_PSTORE_SIZE;
++	u32 pstore_console_size = 0x40000;
++	u32 pstore_pmsg_size = 0x10000;
++	u32 mini_addr = CONFIG_MTK_RAM_CONSOLE_MRDUMP_ADDR;
++	u32 mini_size = CONFIG_MTK_RAM_CONSOLE_MRDUMP_SIZE;
++
++	pstore_set_addr_size(pstore_addr, pstore_size,
++			pstore_console_size, pstore_pmsg_size);
++	mrdump_mini_set_addr_size(mini_addr, mini_size);
++	pr_notice("ram_console: [LEGACY] pstore 0x%x@0x%x mrdump 0x%x@0x%x\n",
++			pstore_size, pstore_addr, mini_size, mini_addr);
++#else
+ 	struct ram_console_memory_info *memory_info = NULL;
+ 	u32 magic1, magic2;
+ 	u32 log_store_addr, log_store_size;
+@@ -770,6 +784,7 @@
+ 			sram->offset);
+ 		ram_console_fatal("illegal offset");
+ 	}
++#endif
+ }
+ 
+ static int __init ram_console_early_init(void)
+@@ -781,6 +796,35 @@
+ 	struct ram_console_memory_info memory_info_data = {0};
+ 	unsigned int start, size;
+ 
++#ifdef CONFIG_MTK_RAM_CONSOLE_LEGACY_BOOTLOADER
++	of_scan_flat_dt(dt_get_ram_console, &sram);
++	ram_console_parse_memory_info(&sram, &memory_info_data);
++#ifdef CONFIG_MTK_RAM_CONSOLE_USING_SRAM
++	if (sram.start == 0 || sram.size == 0) {
++		sram.start = CONFIG_MTK_RAM_CONSOLE_SRAM_ADDR;
++		sram.size = CONFIG_MTK_RAM_CONSOLE_SRAM_SIZE;
++	}
++	start = sram.start;
++	size = sram.size;
++	pr_info("ram_console: using sram:0x%x\n", start);
++	bufp = ioremap_wc(start, size);
++#else
++	pr_err("ram_console: legacy mode requires SRAM backend\n");
++	return -ENODEV;
++#endif
++	ram_console_buffer_pa =
++		(struct ram_console_buffer *)(unsigned long)start;
++	if (bufp) {
++		buffer_size = size;
++		if (bufp->sig != REBOOT_REASON_SIG)
++			pr_warn("ram_console: legacy sig 0x%x != 0x%x, reinitializing\n",
++					bufp->sig, REBOOT_REASON_SIG);
++	} else {
++		pr_err("ram_console: ioremap failed, [0x%x, 0x%x]\n",
++				start, size);
++		return -ENOMEM;
++	}
++#else
+ 	if (of_scan_flat_dt(dt_get_ram_console, &sram)) {
+ 		ram_console_parse_memory_info(&sram, &memory_info_data);
+ 		if (sram.def_type == RAM_CONSOLE_DEF_SRAM) {
+@@ -825,6 +869,7 @@
+ 		pr_err("ram_console: of_scan_flat_dt failed\n");
+ 		ram_console_fatal("of_scan_flat_dt failed");
+ 	}
++#endif
+ #else
+ #error "CONFIG_OF NOT defined"
+ #endif

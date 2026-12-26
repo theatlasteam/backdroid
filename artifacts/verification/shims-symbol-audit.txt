@@ -1,0 +1,136 @@
+BackDroid ARMv7 Shim ELF & Symbol Audit Report
+========================================================================
+API 19 SHIM AUDIT
+========================================================================
+
+[PASS] build/shims/api19/egl/libEGL_swiftshader.so (3,917,084 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libEGL_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 58 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  EGL exports (44): eglBindAPI, eglBindTexImage, eglChooseConfig, eglClientWaitSyncKHR, eglCopyBuffers, eglCreateContext, eglCreateImageKHR, eglCreatePbufferFromClientBuffer, eglCreatePbufferSurface, eglCreatePixmapSurface, eglCreatePlatformPixmapSurfaceEXT, eglCreatePlatformWindowSurfaceEXT ...
+
+[PASS] build/shims/api19/egl/libGLESv1_CM_swiftshader.so (6,230,276 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libGLESv1_CM_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 209 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  GLESv1_CM exports (174) (includes libGLES_CM_swiftshader=True)
+
+[PASS] build/shims/api19/egl/libGLESv2_swiftshader.so (7,014,048 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libGLESv2_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 367 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  GLESv2/v3 exports (286) (includes libGLESv2_swiftshader=True)
+
+[PASS] build/shims/api19/hw/audio.primary.default.so (18,156 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: audio.primary.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libtinyalsa.so, liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api19/hw/audio_policy.default.so (12,432 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: audio_policy.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libm.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api19/hw/gralloc.default.so (686,820 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: gralloc.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 13 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api19/hw/hwcomposer.default.so (133,020 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: hwcomposer.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api19/hw/lights.default.so (6,944 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: lights.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api19/hw/power.default.so (6,640 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: power.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+========================================================================
+API 16 SHIM AUDIT
+========================================================================
+
+[PASS] build/shims/api16/egl/libEGL_swiftshader.so (3,917,060 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libEGL_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 58 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  EGL exports (44): eglBindAPI, eglBindTexImage, eglChooseConfig, eglClientWaitSyncKHR, eglCopyBuffers, eglCreateContext, eglCreateImageKHR, eglCreatePbufferFromClientBuffer, eglCreatePbufferSurface, eglCreatePixmapSurface, eglCreatePlatformPixmapSurfaceEXT, eglCreatePlatformWindowSurfaceEXT ...
+
+[PASS] build/shims/api16/egl/libGLESv1_CM_swiftshader.so (6,230,256 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libGLESv1_CM_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 209 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  GLESv1_CM exports (174) (includes libGLES_CM_swiftshader=True)
+
+[PASS] build/shims/api16/egl/libGLESv2_swiftshader.so (7,014,028 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: libGLESv2_swiftshader.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, libhardware.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 367 | Strong UND unresolved: 0 | Weak UND: 8
+    weak UND (all 8 resolved in DT_NEEDED closure): pthread_create, pthread_getspecific, pthread_key_create, pthread_key_delete, pthread_mutex_lock, pthread_mutex_unlock, pthread_once, pthread_setspecific
+  GLESv2/v3 exports (286) (includes libGLESv2_swiftshader=True)
+
+[PASS] build/shims/api16/hw/audio.primary.default.so (18,160 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: audio.primary.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libtinyalsa.so, liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api16/hw/audio_policy.default.so (12,392 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: audio_policy.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libm.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api16/hw/gralloc.default.so (686,824 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: gralloc.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: libcutils.so, liblog.so, libdl.so, libm.so, libc.so
+  Exported symbols: 13 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api16/hw/lights.default.so (6,948 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: lights.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+[PASS] build/shims/api16/hw/power.default.so (6,644 bytes)
+  ELF: ELF32, ARM, 0x5000200, Version5 EABI, soft-float ABI
+  SONAME: power.default.so | HASH: sysv=True gnu=True
+  DT_NEEDED: liblog.so, libc.so, libdl.so
+  Exported symbols: 4 | Strong UND unresolved: 0 | Weak UND: 0
+  HAL HMI exported: True
+
+========================================================================
+OVERALL: PASS (API 19: PASS, API 16: PASS)
+========================================================================

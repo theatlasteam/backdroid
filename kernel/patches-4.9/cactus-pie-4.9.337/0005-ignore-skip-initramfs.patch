@@ -1,0 +1,12 @@
+--- a/init/initramfs.c
++++ b/init/initramfs.c
+@@ -613,7 +613,8 @@
+ {
+ 	if (*str)
+ 		return 0;
+-	do_skip_initramfs = 1;
++	pr_info("backdroid: ignoring bootloader skip_initramfs to boot ramdisk /init\n");
++	do_skip_initramfs = 0;
+ 	return 1;
+ }
+ __setup("skip_initramfs", skip_initramfs_param);

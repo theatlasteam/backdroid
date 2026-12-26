@@ -1,0 +1,28 @@
+--- a/drivers/power/supply/mediatek/battery/Kconfig
++++ b/drivers/power/supply/mediatek/battery/Kconfig
+@@ -33,5 +33,13 @@ config MTK_ADDITIONAL_BATTERY_TABLE
+ 	help
+ 	  Set Yes to enable the fifth battery table
+ 	  Table number is five.
+ 	  Set No to disable the fifth battery table
+ 	  Table number is four.
++
++config MTK_BATTERY_KERNEL_FG
++	bool "Run MediaTek GM3.0 fuel gauge algorithm in-kernel"
++	depends on MTK_GAUGE_VERSION = 30
++	default n
++	help
++	  Use the in-kernel recovery fuel gauge algorithm so battery capacity
++	  is reported without the proprietary userspace fuelgauged daemon.
+--- a/drivers/power/supply/mediatek/battery/mtk_battery.c
++++ b/drivers/power/supply/mediatek/battery/mtk_battery.c
+@@ -205,6 +205,9 @@ bool is_recovery_mode(void)
+ 	if (is_fg_disabled())
+ 		return false;
+ 
++	if (IS_ENABLED(CONFIG_MTK_BATTERY_KERNEL_FG))
++		return true;
++
+ 	bm_debug("mtk_battery boot mode =%d\n", boot_mode);
+ 	if (boot_mode == RECOVERY_BOOT) {
+ 		gm.log_level = BMLOG_DEBUG_LEVEL;

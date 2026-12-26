@@ -1,0 +1,14 @@
+--- a/third_party/subzero/src/IceDefs.h
++++ b/third_party/subzero/src/IceDefs.h
+@@ -295,6 +295,11 @@
+ // list to be aligned to the next cache line.
+ #if defined(_MSC_VER)
+ #define ICE_CACHELINE_BOUNDARY __declspec(align(MaxCacheLineSize)) int : 0;
++#elif defined(__ANDROID__) && !defined(__LP64__)
++// 32-bit Android Bionic malloc/operator new guarantees only 8-byte alignment.
++// Over-aligning heap-allocated Subzero objects (e.g., Ice::GlobalContext) to 64
++// bytes causes Clang to emit vst1.64 [r0 :128] and SIGBUS (BUS_ADRALN).
++#define ICE_CACHELINE_BOUNDARY int : 0
+ #else // !defined(_MSC_VER)
+ // Note: zero is added to work around the following GCC 4.8 bug (fixed in 4.9):
+ //       https://gcc.gnu.org/bugzilla/show_bug.cgi?id=55382

@@ -1,0 +1,57 @@
+{
+  "boot_completed": true,
+  "adb_connected": true,
+  "adb_time_secs": 23.19,
+  "warm_boot_time_secs": 79.65,
+  "cold_boot_first_dexopt_secs": 270.12,
+  "android_version": "4.4.2",
+  "api_level": "19",
+  "build_display_id": "sdk-eng 4.4.2 KK 3462041 test-keys",
+  "kernel_proc_version": "Linux version 4.9.337 (deda@deda-pc) (gcc version 7.5.0 (Linaro GCC 7.5-2019.12) ) #2 SMP PREEMPT Sat Dec 26 00:54:30 MSK 2026",
+  "home_focus": "mCurrentFocus=Window{41b81a78 u0 com.android.launcher/com.android.launcher2.Launcher}",
+  "about_focus": "mCurrentFocus=Window{41b92280 u0 com.android.settings/com.android.settings.Settings$DeviceInfoSettingsActivity}",
+  "gl_lines": [
+    "EGL implementation : 1.4 SwiftShader 4.0.0.4",
+    "GLES: Google Inc., Google SwiftShader, OpenGL ES 2.0 SwiftShader 4.0.0.4",
+    "EGL_NATIVE_VISUAL_ID      : 511",
+    "12-25 22:51:15.737 I/gralloc_backdroid( 1413): BackDroid fb0 (/dev/graphics/fb0): id=virtiodrmfb 720x1440 (virt 720x2880) line_length=2880 stride=720 bpp=32 r=16:8 g=8:8 b=0:8 a=0:0 fmt=5 numBuffers=2 smem_len=8294400 fps=60.00",
+    "12-25 22:51:16.054 I/SurfaceFlinger( 1413): renderer  : Google SwiftShader"
+  ],
+  "screenshots": {
+    "01-home": {
+      "path": "<repo>/artifacts/verification/kitkat-4.4.2/01-home.png",
+      "width": 720,
+      "height": 1440,
+      "non_black_ratio": 0.965278,
+      "r_mean": 86.58,
+      "g_mean": 83.09,
+      "b_mean": 80.82,
+      "stddev": 59.17,
+      "sampled_unique_colors": 11964
+    },
+    "02-drawer": {
+      "path": "<repo>/artifacts/verification/kitkat-4.4.2/02-drawer.png",
+      "width": 720,
+      "height": 1440,
+      "non_black_ratio": 0.121777,
+      "r_mean": 15.9,
+      "g_mean": 17.46,
+      "b_mean": 15.89,
+      "stddev": 52.41,
+      "sampled_unique_colors": 2687
+    },
+    "03-about": {
+      "path": "<repo>/artifacts/verification/kitkat-4.4.2/03-about.png",
+      "width": 720,
+      "height": 1440,
+      "non_black_ratio": 0.926236,
+      "r_mean": 24.57,
+      "g_mean": 27.81,
+      "b_mean": 30.82,
+      "stddev": 27.77,
+      "sampled_unique_colors": 513
+    }
+  },
+  "dmesg_log": "<repo>/artifacts/verification/kitkat-4.4.2/dmesg.log",
+  "logcat_log": "<repo>/artifacts/verification/kitkat-4.4.2/logcat.log"
+}

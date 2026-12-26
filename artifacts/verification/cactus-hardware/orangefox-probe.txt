@@ -1,0 +1,61 @@
+BATTERY_CAP=3
+BATTERY_UV=3695000
+BATTERY_STATUS=Charging
+UNAME=Linux localhost 4.9.124-wulan17+ #1 SMP PREEMPT Fri Mar 19 13:44:27 UTC 2021 aarch64
+VERSION=Linux version 4.9.124-wulan17+ (wulan17@certus-build) (Android (5484270 based on r353983c) clang version 9.0.3 (https://android.googlesource.com/toolchain/clang 745b335211bb9eadfa6aa6301f84715cee4b37c5) (https://android.googlesource.com/toolchain/llvm 60cf23e54e46c807513f7a36d0a7b777920b5881) (based on LLVM 9.0.3svn)) #1 SMP PREEMPT Fri Mar 19 13:44:27 UTC 2021
+CMDLINE=console=tty0 console=ttyS0,921600n1 vmalloc=496M slub_max_order=0 slub_debug=OFZPU page_owner=on androidboot.hardware=mt6765 maxcpus=8 firmware_class.path=/vendor/firmware loop.max_part=7 has_battery_removed=0 root=/dev/ram root=PARTUUID=4d2d1290-36a3-4f5d-afb4-319f8ab6dcd8 androidboot.verifiedbootstate=orange bootopt=64S3,32N2,64N2 androidboot.selinux=permissive buildvariant=eng androidboot.meta_log_disable=0 androidboot.dtbo_idx=0 printk.disable_uart=1 androidboot.lcm_wp_x=0.167 androidboot.lcm_wp_y=0.192 bootprof.pl_t=1244 bootprof.lk_t=26853 bootprof.logo_t=20539 boot_reason=7 androidboot.serialno=[REDACTED_SERIAL] androidboot.uniqueno=[REDACTED_UNIQUENO] androidboot.rpmb_flag=1 androidboot.bootreason=reboot board_id=S98506BE1 bd_ext5=0 bd_ext6=0 bd_vol=624755 hw_id=MP hw_id_vol=1212890 androidboot.hwversion=1.23.0 androidboot.hwc=Global20 androidboot.hwlevel=3.0 gpt=1 usb2jtag_mode=0 mrdump_ddrsv=yes mrdump_cb=0x10e800,0x1400
+UDC=musb-hdrc
+FB0_VSIZE=736,2880
+FB0_BPP=32
+FB0_STRIDE=2944
+LEDS=blue
+flashlight
+green
+lcd-backlight
+mt6370_pmu_bled
+red
+vibrator
+total 0
+drwxr-xr-x 2 root root 860 2026-12-26 07:21 .
+drwxr-xr-x 3 root root 960 2026-12-26 07:21 ..
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 boot -> /dev/block/mmcblk0p28
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 boot_para -> /dev/block/mmcblk0p1
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 cache -> /dev/block/mmcblk0p38
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 cust -> /dev/block/mmcblk0p31
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 devinfo -> /dev/block/mmcblk0p37
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 efuse -> /dev/block/mmcblk0p15
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 expdb -> /dev/block/mmcblk0p4
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 flashinfo -> /dev/block/mmcblk0p41
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 frp -> /dev/block/mmcblk0p5
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 gz1 -> /dev/block/mmcblk0p22
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 gz2 -> /dev/block/mmcblk0p23
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 lk -> /dev/block/mmcblk0p26
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 lk2 -> /dev/block/mmcblk0p27
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 logo -> /dev/block/mmcblk0p29
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 md1img -> /dev/block/mmcblk0p16
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 metadata -> /dev/block/mmcblk0p8
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 nvcfg -> /dev/block/mmcblk0p6
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 nvdata -> /dev/block/mmcblk0p7
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 nvram -> /dev/block/mmcblk0p24
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 odmdtbo -> /dev/block/mmcblk0p30
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 otp -> /dev/block/mmcblk0p40
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 pad -> /dev/block/mmcblk0p34
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 para -> /dev/block/mmcblk0p3
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 persist -> /dev/block/mmcblk0p12
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 proinfo -> /dev/block/mmcblk0p14
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 protect1 -> /dev/block/mmcblk0p9
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 protect2 -> /dev/block/mmcblk0p10
+lrwxrwxrwx 1 root root  20 2026-12-26 07:21 recovery -> /dev/block/mmcblk0p2
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 scp1 -> /dev/block/mmcblk0p18
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 scp2 -> /dev/block/mmcblk0p19
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 sec1 -> /dev/block/mmcblk0p13
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 seccfg -> /dev/block/mmcblk0p11
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 spmfw -> /dev/block/mmcblk0p17
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 sspm_1 -> /dev/block/mmcblk0p20
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 sspm_2 -> /dev/block/mmcblk0p21
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 system -> /dev/block/mmcblk0p36
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 tee1 -> /dev/block/mmcblk0p32
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 tee2 -> /dev/block/mmcblk0p33
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 userdata -> /dev/block/mmcblk0p39
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 vbmeta -> /dev/block/mmcblk0p25
+lrwxrwxrwx 1 root root  21 2026-12-26 07:21 vendor -> /dev/block/mmcblk0p35

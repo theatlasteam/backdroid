@@ -1,0 +1,19 @@
+[package]
+name = "backdroid-fw"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure-Rust firmware, ext4, sparse, boot.img, AVB, cpio.gz ramdisk, and bare-metal Android transplant engine"
+
+[dependencies]
+tar.workspace = true
+zip.workspace = true
+flate2.workspace = true
+md-5.workspace = true
+sha1.workspace = true
+sha2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+ext4-view.workspace = true
+fatfs.workspace = true

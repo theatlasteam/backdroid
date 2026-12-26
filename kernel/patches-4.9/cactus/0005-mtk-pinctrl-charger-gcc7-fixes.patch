@@ -1,0 +1,25 @@
+--- a/drivers/pinctrl/mediatek/pinctrl-mtk-common.h
++++ b/drivers/pinctrl/mediatek/pinctrl-mtk-common.h
+@@ -356,7 +356,7 @@
+ 	const struct mtk_pin_info		*pin_drve8_grps;
+ 	unsigned int			n_pin_drve8;
+ #endif
+-	const const struct mtk_pin_drv_grp	*pin_drv_grp;
++	const struct mtk_pin_drv_grp		*pin_drv_grp;
+ 	unsigned int			n_pin_drv_grps;
+ 	int (*spec_pull_set)(struct regmap *reg, unsigned int pin,
+ 		unsigned char align, bool isup, unsigned int arg);
+--- a/drivers/power/supply/mediatek/charger/mtk_switch_charging.c
++++ b/drivers/power/supply/mediatek/charger/mtk_switch_charging.c
+@@ -639,9 +639,9 @@
+ 	}
+ 
+ 	do {
++		chr_err("%s_2 [%d] %d\n", __func__, swchgalg->state,
++			info->pd_type);
+ 		switch (swchgalg->state) {
+-			chr_err("%s_2 [%d] %d\n", __func__, swchgalg->state,
+-				info->pd_type);
+ 		case CHR_CC:
+ 			ret = mtk_switch_chr_cc(info);
+ 			break;

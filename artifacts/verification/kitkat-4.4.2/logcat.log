@@ -1,0 +1,1343 @@
+--------- beginning of /dev/log/main
+12-25 22:51:13.551 I/DEBUG   ( 1411): debuggerd: Nov 10 2016 05:56:19
+12-25 22:51:13.551 I/installd( 1417): installd firing up
+12-25 22:51:13.712 I/Netd    ( 1410): Netd 1.0 starting
+--------- beginning of /dev/log/system
+12-25 22:51:13.714 I/Vold    ( 1409): Vold 2.1 (the revenge) firing up
+12-25 22:51:13.757 E/Netd    ( 1410): Failed to open /proc/sys/net/ipv6/conf/default/accept_ra: No such file or directory
+12-25 22:51:13.758 E/InterfaceController( 1410): Can't list /proc/sys/net/ipv6/conf: No such file or directory
+12-25 22:51:13.772 W/InterfaceController( 1410): Warning (dlopen failed: library "/system/lib/libnetcmdiface.so" not found) while opening the net interface command library
+12-25 22:51:14.387 I/SurfaceFlinger( 1413): SurfaceFlinger is starting
+12-25 22:51:14.409 I/SurfaceFlinger( 1413): SurfaceFlinger's main thread ready to run. Initializing graphics H/W...
+12-25 22:51:14.710 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:14.712 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N bw_INPUT 
+12-25 22:51:14.787 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:14.789 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N bw_INPUT 
+12-25 22:51:14.855 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:14.856 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A INPUT -j bw_INPUT 
+12-25 22:51:14.858 D/libEGL  ( 1413): loaded /system/lib/egl/libEGL_swiftshader.so
+12-25 22:51:14.919 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:14.921 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A INPUT -j bw_INPUT 
+12-25 22:51:15.411 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:15.412 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N fw_INPUT 
+12-25 22:51:15.498 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:15.499 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N fw_INPUT 
+12-25 22:51:15.603 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:15.605 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A INPUT -j fw_INPUT 
+12-25 22:51:15.641 D/libEGL  ( 1413): loaded /system/lib/egl/libGLESv1_CM_swiftshader.so
+12-25 22:51:15.662 D/libEGL  ( 1413): loaded /system/lib/egl/libGLESv2_swiftshader.so
+12-25 22:51:15.666 I/mediaserver( 1416): ServiceManager: 0x1bed460
+12-25 22:51:15.669 I/AudioFlinger( 1416): Using default 3000 mSec as standby time.
+12-25 22:51:15.676 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:15.678 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A INPUT -j fw_INPUT 
+12-25 22:51:15.686 I/CameraService( 1416): CameraService started (pid=1416)
+12-25 22:51:15.688 E/CameraService( 1416): Could not load camera HAL module
+12-25 22:51:15.711 I/audio_policy_backdroid( 1416): BackDroid audio policy stub created
+12-25 22:51:15.711 I/AudioPolicyService( 1416): Loaded audio policy from BackDroid Stub Audio Policy HAL (audio_policy)
+12-25 22:51:15.737 I/gralloc_backdroid( 1413): BackDroid fb0 (/dev/graphics/fb0): id=virtiodrmfb 720x1440 (virt 720x2880) line_length=2880 stride=720 bpp=32 r=16:8 g=8:8 b=0:8 a=0:0 fmt=5 numBuffers=2 smem_len=8294400 fps=60.00
+12-25 22:51:15.743 E/SurfaceFlinger( 1413): hwcomposer module not found
+12-25 22:51:15.765 W/SurfaceFlinger( 1413): getting VSYNC period from fb HAL: 16666666
+12-25 22:51:15.773 I/SurfaceFlinger( 1413): EGL informations:
+12-25 22:51:15.773 I/SurfaceFlinger( 1413): vendor    : Android
+12-25 22:51:15.774 I/SurfaceFlinger( 1413): version   : 1.4 Android META-EGL
+12-25 22:51:15.774 I/SurfaceFlinger( 1413): extensions: EGL_KHR_get_all_proc_addresses EGL_ANDROID_presentation_time EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_fence_sync EGL_KHR_create_context EGL_ANDROID_recordable 
+12-25 22:51:15.774 I/SurfaceFlinger( 1413): Client API: OpenGL_ES
+12-25 22:51:15.774 I/SurfaceFlinger( 1413): EGLSurface: 8-8-8-0, config=0x11
+12-25 22:51:15.966 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:15.967 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N oem_fwd 
+12-25 22:51:16.039 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:16.040 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N oem_fwd 
+12-25 22:51:16.054 I/SurfaceFlinger( 1413): OpenGL ES informations:
+12-25 22:51:16.054 I/SurfaceFlinger( 1413): vendor    : Google Inc.
+12-25 22:51:16.054 I/SurfaceFlinger( 1413): renderer  : Google SwiftShader
+12-25 22:51:16.054 I/SurfaceFlinger( 1413): version   : OpenGL ES 2.0 SwiftShader 4.0.0.4
+12-25 22:51:16.055 I/SurfaceFlinger( 1413): extensions: GL_EXT_debug_marker GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth24 GL_OES_depth32 GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_sync GL_OES_element_index_uint GL_OES_framebuffer_object GL_OES_packed_depth_stencil GL_OES_rgb8_rgba8 GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_3D GL_OES_vertex_half_float GL_EXT_blend_minmax GL_EXT_color_buffer_half_float GL_EXT_draw_buffers GL_EXT_instanced_arrays GL_EXT_occlusion_query_boolean GL_EXT_read_format_bgra GL_EXT_texture_compression_dxt1 GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_rg GL_ARB_texture_rectangle GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_instanced_arrays GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_APPLE_texture_format_BGRA8888 GL_CHROMIUM_col
+12-25 22:51:16.055 I/SurfaceFlinger( 1413): GL_MAX_TEXTURE_SIZE = 8192
+12-25 22:51:16.055 I/SurfaceFlinger( 1413): GL_MAX_VIEWPORT_DIMS = 8192
+12-25 22:51:16.071 E/cutils-trace( 1413): Error opening trace file: Permission denied (13)
+12-25 22:51:16.100 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:16.101 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A FORWARD -j oem_fwd 
+12-25 22:51:16.138 D/SurfaceFlinger( 1413): Screen acquired, type=0 flinger=0x21da450
+12-25 22:51:16.146 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:16.147 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A FORWARD -j oem_fwd 
+12-25 22:51:16.476 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:16.477 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N fw_FORWARD 
+12-25 22:51:16.527 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:16.528 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N fw_FORWARD 
+12-25 22:51:16.575 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:16.576 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A FORWARD -j fw_FORWARD 
+12-25 22:51:16.627 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:16.629 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A FORWARD -j fw_FORWARD 
+12-25 22:51:16.907 D/AndroidRuntime( 1414): 
+12-25 22:51:16.907 D/AndroidRuntime( 1414): >>>>>> AndroidRuntime START com.android.internal.os.ZygoteInit <<<<<<
+12-25 22:51:16.974 D/AndroidRuntime( 1414): CheckJNI is OFF
+12-25 22:51:17.031 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:17.032 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N bw_FORWARD 
+12-25 22:51:17.079 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:17.080 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N bw_FORWARD 
+12-25 22:51:17.134 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:17.135 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A FORWARD -j bw_FORWARD 
+12-25 22:51:17.183 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:17.183 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A FORWARD -j bw_FORWARD 
+12-25 22:51:17.445 D/dalvikvm( 1414): Trying to load lib libjavacore.so 0x0
+12-25 22:51:17.466 D/dalvikvm( 1414): Added shared lib libjavacore.so 0x0
+12-25 22:51:17.563 D/dalvikvm( 1414): Trying to load lib libnativehelper.so 0x0
+12-25 22:51:17.564 D/dalvikvm( 1414): Added shared lib libnativehelper.so 0x0
+12-25 22:51:17.565 D/dalvikvm( 1414): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-25 22:51:17.569 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:17.570 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N natctrl_FORWARD 
+12-25 22:51:17.635 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:17.636 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N natctrl_FORWARD 
+12-25 22:51:17.683 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:17.684 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A FORWARD -j natctrl_FORWARD 
+12-25 22:51:17.739 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:17.740 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A FORWARD -j natctrl_FORWARD 
+12-25 22:51:18.082 D/dalvikvm( 1414): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-25 22:51:18.095 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:18.097 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N oem_out 
+12-25 22:51:18.150 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:18.151 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N oem_out 
+12-25 22:51:18.181 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:18.182 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A OUTPUT -j oem_out 
+12-25 22:51:18.215 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:18.216 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A OUTPUT -j oem_out 
+12-25 22:51:18.559 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:18.560 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N fw_OUTPUT 
+12-25 22:51:18.615 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:18.616 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N fw_OUTPUT 
+12-25 22:51:18.662 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:18.663 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A OUTPUT -j fw_OUTPUT 
+12-25 22:51:18.700 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:18.701 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A OUTPUT -j fw_OUTPUT 
+12-25 22:51:18.983 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:18.984 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N bw_OUTPUT 
+12-25 22:51:19.023 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:19.024 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N bw_OUTPUT 
+12-25 22:51:19.067 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:19.068 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A OUTPUT -j bw_OUTPUT 
+12-25 22:51:19.123 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:19.124 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A OUTPUT -j bw_OUTPUT 
+12-25 22:51:19.363 E/memtrack( 1414): Couldn't load memtrack module (No such file or directory)
+12-25 22:51:19.363 E/android.os.Debug( 1414): failed to load memtrack module: -2
+12-25 22:51:19.453 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:19.454 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -N st_filter_OUTPUT 
+12-25 22:51:19.499 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:19.500 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -N st_filter_OUTPUT 
+12-25 22:51:19.551 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:19.553 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t filter -A OUTPUT -j st_filter_OUTPUT 
+12-25 22:51:19.626 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:19.627 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t filter -A OUTPUT -j st_filter_OUTPUT 
+12-25 22:51:19.798 I/SamplingProfilerIntegration( 1414): Profiling disabled.
+12-25 22:51:19.921 I/Zygote  ( 1414): Preloading classes...
+12-25 22:51:19.926 E/cutils-trace( 1414): Error opening trace file: Permission denied (13)
+12-25 22:51:19.935 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:19.936 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t raw -N bw_raw_PREROUTING 
+12-25 22:51:19.968 D/dalvikvm( 1414): GC_EXPLICIT freed 39K, 8% free 520K/564K, paused 4ms+5ms, total 41ms
+12-25 22:51:19.991 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:19.993 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t raw -N bw_raw_PREROUTING 
+12-25 22:51:20.028 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:20.029 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t raw -A PREROUTING -j bw_raw_PREROUTING 
+12-25 22:51:20.052 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:20.053 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t raw -A PREROUTING -j bw_raw_PREROUTING 
+12-25 22:51:20.188 D/dalvikvm( 1414): GC_EXPLICIT freed 2K, 4% free 594K/616K, paused 2ms+1ms, total 16ms
+12-25 22:51:20.247 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:20.249 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t raw -N idletimer_raw_PREROUTING 
+12-25 22:51:20.298 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:20.299 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t raw -N idletimer_raw_PREROUTING 
+12-25 22:51:20.331 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:20.332 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t raw -A PREROUTING -j idletimer_raw_PREROUTING 
+12-25 22:51:20.381 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:20.382 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t raw -A PREROUTING -j idletimer_raw_PREROUTING 
+12-25 22:51:20.683 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:20.684 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -N bw_mangle_POSTROUTING 
+12-25 22:51:20.697 D/dalvikvm( 1414): GC_EXPLICIT freed 16K, 3% free 637K/656K, paused 1ms+1ms, total 13ms
+12-25 22:51:20.719 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:20.720 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -N bw_mangle_POSTROUTING 
+12-25 22:51:20.751 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:20.752 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A POSTROUTING -j bw_mangle_POSTROUTING 
+12-25 22:51:20.756 D/libEGL  ( 1530): loaded /system/lib/egl/libEGL_swiftshader.so
+12-25 22:51:20.789 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:20.790 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -A POSTROUTING -j bw_mangle_POSTROUTING 
+12-25 22:51:21.075 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:21.076 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -N idletimer_mangle_POSTROUTING 
+12-25 22:51:21.100 D/libEGL  ( 1530): loaded /system/lib/egl/libGLESv1_CM_swiftshader.so
+12-25 22:51:21.106 D/libEGL  ( 1530): loaded /system/lib/egl/libGLESv2_swiftshader.so
+12-25 22:51:21.117 E/cutils-trace( 1530): Error opening trace file: Permission denied (13)
+12-25 22:51:21.125 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:21.126 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -N idletimer_mangle_POSTROUTING 
+12-25 22:51:21.147 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:21.149 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A POSTROUTING -j idletimer_mangle_POSTROUTING 
+12-25 22:51:21.175 D/dalvikvm( 1414): GC_EXPLICIT freed 20K, 4% free 671K/696K, paused 6ms+0ms, total 15ms
+12-25 22:51:21.179 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:21.180 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -A POSTROUTING -j idletimer_mangle_POSTROUTING 
+12-25 22:51:21.419 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:21.420 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -N st_mangle_POSTROUTING 
+12-25 22:51:21.491 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:21.492 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -N st_mangle_POSTROUTING 
+12-25 22:51:21.540 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:21.543 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A POSTROUTING -j st_mangle_POSTROUTING 
+12-25 22:51:21.599 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:21.601 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -A POSTROUTING -j st_mangle_POSTROUTING 
+12-25 22:51:21.657 D/dalvikvm( 1414): GC_EXPLICIT freed 10K, 3% free 715K/732K, paused 1ms+1ms, total 27ms
+12-25 22:51:21.811 D/dalvikvm( 1414): GC_EXPLICIT freed 27K, 4% free 744K/772K, paused 1ms+1ms, total 13ms
+12-25 22:51:21.947 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:21.949 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -N st_mangle_EXEMPT 
+12-25 22:51:21.995 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:21.997 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -N st_mangle_EXEMPT 
+12-25 22:51:22.059 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:22.061 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A OUTPUT -j st_mangle_EXEMPT 
+12-25 22:51:22.123 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:22.124 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -A OUTPUT -j st_mangle_EXEMPT 
+12-25 22:51:22.503 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:22.504 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -N st_mangle_OUTPUT 
+12-25 22:51:22.555 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:22.556 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -N st_mangle_OUTPUT 
+12-25 22:51:22.615 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:22.616 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A OUTPUT -j st_mangle_OUTPUT 
+12-25 22:51:22.687 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:22.689 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -A OUTPUT -j st_mangle_OUTPUT 
+12-25 22:51:22.911 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:22.912 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -N oem_nat_pre 
+12-25 22:51:22.926 D/dalvikvm( 1414): GC_EXPLICIT freed 35K, 5% free 813K/852K, paused 1ms+1ms, total 14ms
+12-25 22:51:22.964 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:22.965 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -A PREROUTING -j oem_nat_pre 
+12-25 22:51:23.151 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:23.152 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -N natctrl_nat_POSTROUTING 
+12-25 22:51:23.179 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:23.180 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -A POSTROUTING -j natctrl_nat_POSTROUTING 
+12-25 22:51:23.277 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:23.278 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -N st_nat_POSTROUTING 
+12-25 22:51:23.299 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:23.299 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t nat -A POSTROUTING -j st_nat_POSTROUTING 
+12-25 22:51:23.335 V/NatController( 1410): runCmd(/system/bin/iptables -F natctrl_FORWARD) res=3
+12-25 22:51:23.656 D/dalvikvm( 1414): GC_EXPLICIT freed 29K, 4% free 840K/872K, paused 14ms+14ms, total 40ms
+12-25 22:51:24.475 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:24.476 E/BandwidthController( 1410): runIptablesCmd(): res=1 status=768 failed /system/bin/iptables -N bw_happy_box
+12-25 22:51:24.482 D/TextLayoutCache( 1414): Using debug level = 0 - Debug Enabled = 0
+12-25 22:51:24.531 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:24.532 E/BandwidthController( 1410): runIptablesCmd(): res=1 status=768 failed /system/bin/ip6tables -N bw_happy_box
+12-25 22:51:24.649 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 3% free 881K/904K, paused 1ms+1ms, total 22ms
+12-25 22:51:24.936 I/dalvikvm( 1414): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+12-25 22:51:24.946 D/MtpDeviceJNI( 1414): register_android_mtp_MtpDevice
+12-25 22:51:24.951 I/dalvikvm( 1414): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+12-25 22:51:24.962 I/dalvikvm( 1414): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+12-25 22:51:24.965 I/dalvikvm( 1414): threadid=1: recursive native library load attempt (/system/lib/libmedia_jni.so)
+12-25 22:51:25.122 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 3% free 917K/940K, paused 2ms+11ms, total 31ms
+12-25 22:51:25.174 W/dalvikvm( 1414): Exception Ljava/lang/UnsatisfiedLinkError; thrown while initializing Landroid/media/videoeditor/MediaArtistNativeHelper;
+12-25 22:51:25.175 W/Zygote  ( 1414): Class not found for preloading: android.media.videoeditor.MediaArtistNativeHelper
+12-25 22:51:25.242 I/iptables( 1410): iptables terminated by exit(2)
+12-25 22:51:25.242 E/BandwidthController( 1410): runIptablesCmd(): res=1 status=512 failed /system/bin/iptables -A bw_INPUT -m owner --socket-exists
+12-25 22:51:25.275 I/ip6tables( 1410): Could not open socket to kernel: Address family not supported by protocol
+12-25 22:51:25.276 I/ip6tables( 1410): ip6tables terminated by exit(1)
+12-25 22:51:25.277 E/BandwidthController( 1410): runIptablesCmd(): res=1 status=256 failed /system/bin/ip6tables -A bw_INPUT -m owner --socket-exists
+12-25 22:51:25.314 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:25.315 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -F st_mangle_OUTPUT 
+12-25 22:51:25.354 D/dalvikvm( 1414): GC_EXPLICIT freed 25K, 3% free 948K/976K, paused 10ms+1ms, total 19ms
+12-25 22:51:25.371 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:25.373 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -F st_mangle_OUTPUT 
+12-25 22:51:25.404 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:25.406 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -F st_mangle_EXEMPT 
+12-25 22:51:25.457 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:51:25.458 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -t mangle -F st_mangle_EXEMPT 
+12-25 22:51:25.507 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:25.508 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A st_mangle_OUTPUT -m mark --mark 1 -j RETURN 
+12-25 22:51:25.543 I/ip6tables( 1410): Could not open socket to kernel: Address family not supported by protocol
+12-25 22:51:25.543 I/ip6tables( 1410): ip6tables terminated by exit(1)
+12-25 22:51:25.545 E/Netd    ( 1410): exec() res=0, status=256 for /system/bin/ip6tables -t mangle -A st_mangle_OUTPUT -m mark --mark 1 -j RETURN 
+12-25 22:51:25.603 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:51:25.604 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -t mangle -A st_mangle_OUTPUT -m owner --uid-owner vpn -j RETURN 
+12-25 22:51:25.631 D/dalvikvm( 1414): GC_EXPLICIT freed 16K, 2% free 985K/1004K, paused 2ms+10ms, total 21ms
+12-25 22:51:25.639 I/ip6tables( 1410): Could not open socket to kernel: Address family not supported by protocol
+12-25 22:51:25.639 I/ip6tables( 1410): ip6tables terminated by exit(1)
+12-25 22:51:25.641 E/Netd    ( 1410): exec() res=0, status=256 for /system/bin/ip6tables -t mangle -A st_mangle_OUTPUT -m owner --uid-owner vpn -j RETURN 
+12-25 22:51:25.655 E/Netd    ( 1410): Unable to create netlink socket: Protocol not supported
+12-25 22:51:25.655 E/Netd    ( 1410): Unable to open quota2 logging socket
+12-25 22:51:25.670 D/MDnsDS  ( 1410): MDnsSdListener::Hander starting up
+12-25 22:51:25.674 D/MDnsDS  ( 1410): MDnsSdListener starting to monitor
+12-25 22:51:25.674 D/MDnsDS  ( 1410): Going to poll with pollCount 1
+12-25 22:51:25.912 D/dalvikvm( 1414): GC_EXPLICIT freed 27K, 4% free 1011K/1044K, paused 1ms+1ms, total 10ms
+12-25 22:51:25.956 D/dalvikvm( 1414): GC_EXPLICIT freed 12K, 2% free 1063K/1080K, paused 2ms+1ms, total 13ms
+12-25 22:51:26.122 E/EmojiFactory_jni( 1414): Failed to load libemoji.so: dlopen failed: library "libemoji.so" not found
+12-25 22:51:26.378 D/dalvikvm( 1414): GC_EXPLICIT freed 30K, 3% free 1378K/1412K, paused 3ms+2ms, total 19ms
+12-25 22:51:26.501 D/dalvikvm( 1414): WAIT_FOR_CONCURRENT_GC blocked 1ms
+12-25 22:51:26.524 D/dalvikvm( 1414): GC_EXPLICIT freed 35K, 3% free 1402K/1440K, paused 3ms+1ms, total 22ms
+12-25 22:51:26.959 D/dalvikvm( 1414): GC_EXPLICIT freed 30K, 3% free 1427K/1460K, paused 3ms+2ms, total 19ms
+12-25 22:51:27.294 D/dalvikvm( 1414): WAIT_FOR_CONCURRENT_GC blocked 1ms
+12-25 22:51:27.313 D/dalvikvm( 1414): GC_EXPLICIT freed 38K, 3% free 1444K/1484K, paused 1ms+1ms, total 18ms
+12-25 22:51:27.398 I/LibraryLoader( 1414): loading: webviewchromium
+12-25 22:51:27.766 I/LibraryLoader( 1414): loaded: webviewchromium
+12-25 22:51:27.895 D/dalvikvm( 1414): GC_EXPLICIT freed 16K, 2% free 1487K/1504K, paused 2ms+2ms, total 19ms
+12-25 22:51:28.442 D/dalvikvm( 1414): GC_EXPLICIT freed 24K, 2% free 1515K/1544K, paused 3ms+2ms, total 19ms
+12-25 22:51:28.776 D/dalvikvm( 1414): GC_EXPLICIT freed 81K, 6% free 1563K/1648K, paused 2ms+2ms, total 29ms
+12-25 22:51:28.870 D/dalvikvm( 1414): GC_EXPLICIT freed 36K, 4% free 1582K/1648K, paused 2ms+2ms, total 20ms
+12-25 22:51:28.949 D/dalvikvm( 1414): GC_EXPLICIT freed 31K, 3% free 1607K/1648K, paused 2ms+2ms, total 19ms
+12-25 22:51:29.021 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 2% free 1669K/1692K, paused 3ms+1ms, total 37ms
+12-25 22:51:29.122 D/dalvikvm( 1414): GC_EXPLICIT freed 23K, 2% free 1701K/1732K, paused 2ms+2ms, total 21ms
+12-25 22:51:29.185 D/dalvikvm( 1414): GC_EXPLICIT freed 29K, 2% free 1727K/1760K, paused 3ms+1ms, total 23ms
+12-25 22:51:29.379 D/dalvikvm( 1414): GC_FOR_ALLOC freed 250K, 12% free 1987K/2240K, paused 25ms, total 25ms
+12-25 22:51:29.555 D/dalvikvm( 1414): GC_EXPLICIT freed 209K, 10% free 2108K/2324K, paused 3ms+2ms, total 30ms
+12-25 22:51:29.627 D/dalvikvm( 1414): GC_EXPLICIT freed 35K, 9% free 2127K/2324K, paused 4ms+2ms, total 28ms
+12-25 22:51:29.689 D/dalvikvm( 1414): GC_EXPLICIT freed 25K, 8% free 2160K/2332K, paused 2ms+2ms, total 28ms
+12-25 22:51:29.693 W/Zygote  ( 1414): Class not found for preloading: java.lang.UnsafeByteSequence
+12-25 22:51:29.752 D/dalvikvm( 1414): GC_EXPLICIT freed 37K, 7% free 2180K/2332K, paused 3ms+3ms, total 27ms
+12-25 22:51:29.814 D/dalvikvm( 1414): GC_EXPLICIT freed 40K, 6% free 2197K/2332K, paused 3ms+3ms, total 29ms
+12-25 22:51:29.880 D/dalvikvm( 1414): GC_EXPLICIT freed 41K, 6% free 2210K/2332K, paused 3ms+2ms, total 28ms
+12-25 22:51:30.323 I/System  ( 1414): Loaded time zone names for "" in 411ms (391ms in ICU)
+12-25 22:51:30.578 I/System  ( 1414): Loaded time zone names for "en_US" in 255ms (229ms in ICU)
+12-25 22:51:30.623 D/dalvikvm( 1414): GC_EXPLICIT freed 204K, 9% free 2377K/2600K, paused 6ms+2ms, total 44ms
+12-25 22:51:30.696 D/dalvikvm( 1414): GC_EXPLICIT freed 14K, 7% free 2441K/2600K, paused 3ms+4ms, total 42ms
+12-25 22:51:30.783 D/dalvikvm( 1414): GC_EXPLICIT freed 30K, 6% free 2467K/2600K, paused 3ms+3ms, total 31ms
+12-25 22:51:30.846 D/dalvikvm( 1414): GC_EXPLICIT freed 34K, 5% free 2487K/2600K, paused 3ms+3ms, total 33ms
+12-25 22:51:30.916 D/dalvikvm( 1414): GC_EXPLICIT freed 32K, 4% free 2508K/2600K, paused 3ms+2ms, total 35ms
+12-25 22:51:30.942 D/dalvikvm( 1414): WAIT_FOR_CONCURRENT_GC blocked 1ms
+12-25 22:51:30.973 D/dalvikvm( 1414): GC_EXPLICIT freed 29K, 3% free 2534K/2600K, paused 3ms+3ms, total 31ms
+12-25 22:51:30.984 I/Zygote  ( 1414): ...preloaded 2776 classes in 11062ms.
+12-25 22:51:31.938 D/dalvikvm( 1414): GC_EXPLICIT freed 18K, 3% free 2536K/2600K, paused 3ms+3ms, total 32ms
+12-25 22:51:31.939 I/Zygote  ( 1414): Preloading resources...
+12-25 22:51:31.966 W/Resources( 1414): Preloaded drawable resource #0x1080096 (android:drawable/toast_frame) that varies with configuration!!
+12-25 22:51:31.974 W/Resources( 1414): Preloaded drawable resource #0x1080105 (android:drawable/btn_check_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.006 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 3% free 2581K/2656K, paused 3ms+2ms, total 31ms
+12-25 22:51:32.012 W/Resources( 1414): Preloaded drawable resource #0x1080104 (android:drawable/btn_check_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.018 W/Resources( 1414): Preloaded drawable resource #0x1080102 (android:drawable/btn_check_on_holo_light) that varies with configuration!!
+12-25 22:51:32.023 W/Resources( 1414): Preloaded drawable resource #0x1080101 (android:drawable/btn_check_on_holo_dark) that varies with configuration!!
+12-25 22:51:32.057 D/dalvikvm( 1414): GC_EXPLICIT freed 88K, 6% free 2545K/2696K, paused 3ms+2ms, total 34ms
+12-25 22:51:32.063 W/Resources( 1414): Preloaded drawable resource #0x10800ff (android:drawable/btn_check_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.068 W/Resources( 1414): Preloaded drawable resource #0x10800fe (android:drawable/btn_check_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.071 W/Resources( 1414): Preloaded drawable resource #0x10800fd (android:drawable/btn_check_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.102 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 6% free 2546K/2696K, paused 3ms+3ms, total 31ms
+12-25 22:51:32.106 W/Resources( 1414): Preloaded drawable resource #0x10800fc (android:drawable/btn_check_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.109 W/Resources( 1414): Preloaded drawable resource #0x10800fb (android:drawable/btn_check_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.112 W/Resources( 1414): Preloaded drawable resource #0x10800fa (android:drawable/btn_check_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.144 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 6% free 2546K/2696K, paused 3ms+2ms, total 31ms
+12-25 22:51:32.148 W/Resources( 1414): Preloaded drawable resource #0x10800f2 (android:drawable/btn_check_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.151 W/Resources( 1414): Preloaded drawable resource #0x10800f1 (android:drawable/btn_check_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.153 W/Resources( 1414): Preloaded drawable resource #0x10800ed (android:drawable/btn_check_off_holo_light) that varies with configuration!!
+12-25 22:51:32.184 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 6% free 2547K/2696K, paused 3ms+2ms, total 30ms
+12-25 22:51:32.188 W/Resources( 1414): Preloaded drawable resource #0x10800ec (android:drawable/btn_check_off_holo_dark) that varies with configuration!!
+12-25 22:51:32.190 W/Resources( 1414): Preloaded drawable resource #0x10800ea (android:drawable/btn_check_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.193 W/Resources( 1414): Preloaded drawable resource #0x10800e9 (android:drawable/btn_check_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.225 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 6% free 2548K/2696K, paused 3ms+2ms, total 32ms
+12-25 22:51:32.229 W/Resources( 1414): Preloaded drawable resource #0x10800e8 (android:drawable/btn_check_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.232 W/Resources( 1414): Preloaded drawable resource #0x10800e7 (android:drawable/btn_check_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.234 W/Resources( 1414): Preloaded drawable resource #0x10800e6 (android:drawable/btn_check_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.266 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 6% free 2548K/2696K, paused 3ms+3ms, total 31ms
+12-25 22:51:32.270 W/Resources( 1414): Preloaded drawable resource #0x10800e5 (android:drawable/btn_check_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.282 W/Resources( 1414): Preloaded drawable resource #0x1080102 (android:drawable/btn_check_on_holo_light) that varies with configuration!!
+12-25 22:51:32.285 W/Resources( 1414): Preloaded drawable resource #0x10800ed (android:drawable/btn_check_off_holo_light) that varies with configuration!!
+12-25 22:51:32.288 W/Resources( 1414): Preloaded drawable resource #0x1080105 (android:drawable/btn_check_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.291 W/Resources( 1414): Preloaded drawable resource #0x10800f2 (android:drawable/btn_check_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.296 W/Resources( 1414): Preloaded drawable resource #0x10800ff (android:drawable/btn_check_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.299 W/Resources( 1414): Preloaded drawable resource #0x10800ea (android:drawable/btn_check_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.302 W/Resources( 1414): Preloaded drawable resource #0x10800ed (android:drawable/btn_check_off_holo_light) that varies with configuration!!
+12-25 22:51:32.307 W/Resources( 1414): Preloaded drawable resource #0x1080102 (android:drawable/btn_check_on_holo_light) that varies with configuration!!
+12-25 22:51:32.310 W/Resources( 1414): Preloaded drawable resource #0x10800fd (android:drawable/btn_check_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.313 W/Resources( 1414): Preloaded drawable resource #0x10800e8 (android:drawable/btn_check_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.316 W/Resources( 1414): Preloaded drawable resource #0x10800fb (android:drawable/btn_check_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.319 W/Resources( 1414): Preloaded drawable resource #0x10800e6 (android:drawable/btn_check_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.323 W/Resources( 1414): Preloaded drawable resource #0x10800e8 (android:drawable/btn_check_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.326 W/Resources( 1414): Preloaded drawable resource #0x10800fd (android:drawable/btn_check_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.327 W/Resources( 1414): Preloaded drawable resource #0x10800dc (android:drawable/btn_check_holo_light) that varies with configuration!!
+12-25 22:51:32.359 D/dalvikvm( 1414): GC_EXPLICIT freed 264K, 11% free 2553K/2856K, paused 3ms+2ms, total 32ms
+12-25 22:51:32.368 W/Resources( 1414): Preloaded drawable resource #0x1080101 (android:drawable/btn_check_on_holo_dark) that varies with configuration!!
+12-25 22:51:32.371 W/Resources( 1414): Preloaded drawable resource #0x10800ec (android:drawable/btn_check_off_holo_dark) that varies with configuration!!
+12-25 22:51:32.374 W/Resources( 1414): Preloaded drawable resource #0x1080104 (android:drawable/btn_check_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.377 W/Resources( 1414): Preloaded drawable resource #0x10800f1 (android:drawable/btn_check_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.382 W/Resources( 1414): Preloaded drawable resource #0x10800fe (android:drawable/btn_check_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.385 W/Resources( 1414): Preloaded drawable resource #0x10800e9 (android:drawable/btn_check_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.388 W/Resources( 1414): Preloaded drawable resource #0x10800ec (android:drawable/btn_check_off_holo_dark) that varies with configuration!!
+12-25 22:51:32.393 W/Resources( 1414): Preloaded drawable resource #0x1080101 (android:drawable/btn_check_on_holo_dark) that varies with configuration!!
+12-25 22:51:32.395 W/Resources( 1414): Preloaded drawable resource #0x10800fc (android:drawable/btn_check_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.398 W/Resources( 1414): Preloaded drawable resource #0x10800e7 (android:drawable/btn_check_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.401 W/Resources( 1414): Preloaded drawable resource #0x10800fa (android:drawable/btn_check_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.404 W/Resources( 1414): Preloaded drawable resource #0x10800e5 (android:drawable/btn_check_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.407 W/Resources( 1414): Preloaded drawable resource #0x10800e7 (android:drawable/btn_check_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.410 W/Resources( 1414): Preloaded drawable resource #0x10800fc (android:drawable/btn_check_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.410 W/Resources( 1414): Preloaded drawable resource #0x10800db (android:drawable/btn_check_holo_dark) that varies with configuration!!
+12-25 22:51:32.442 D/dalvikvm( 1414): GC_EXPLICIT freed 250K, 11% free 2553K/2856K, paused 3ms+3ms, total 31ms
+12-25 22:51:32.449 W/Resources( 1414): Preloaded drawable resource #0x1080195 (android:drawable/btn_radio_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.452 W/Resources( 1414): Preloaded drawable resource #0x1080194 (android:drawable/btn_radio_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.457 W/Resources( 1414): Preloaded drawable resource #0x1080192 (android:drawable/btn_radio_on_holo_light) that varies with configuration!!
+12-25 22:51:32.489 D/dalvikvm( 1414): GC_EXPLICIT freed 56K, 11% free 2550K/2856K, paused 3ms+3ms, total 33ms
+12-25 22:51:32.494 W/Resources( 1414): Preloaded drawable resource #0x1080191 (android:drawable/btn_radio_on_holo_dark) that varies with configuration!!
+12-25 22:51:32.499 W/Resources( 1414): Preloaded drawable resource #0x108018f (android:drawable/btn_radio_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.504 W/Resources( 1414): Preloaded drawable resource #0x108018e (android:drawable/btn_radio_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.535 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2550K/2856K, paused 3ms+3ms, total 31ms
+12-25 22:51:32.539 W/Resources( 1414): Preloaded drawable resource #0x108018d (android:drawable/btn_radio_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.542 W/Resources( 1414): Preloaded drawable resource #0x108018c (android:drawable/btn_radio_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.547 W/Resources( 1414): Preloaded drawable resource #0x108018b (android:drawable/btn_radio_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.579 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2551K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.587 W/Resources( 1414): Preloaded drawable resource #0x108018a (android:drawable/btn_radio_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.591 W/Resources( 1414): Preloaded drawable resource #0x1080187 (android:drawable/btn_radio_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.594 W/Resources( 1414): Preloaded drawable resource #0x1080186 (android:drawable/btn_radio_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.627 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2552K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.631 W/Resources( 1414): Preloaded drawable resource #0x1080184 (android:drawable/btn_radio_off_holo_light) that varies with configuration!!
+12-25 22:51:32.634 W/Resources( 1414): Preloaded drawable resource #0x1080183 (android:drawable/btn_radio_off_holo_dark) that varies with configuration!!
+12-25 22:51:32.637 W/Resources( 1414): Preloaded drawable resource #0x1080181 (android:drawable/btn_radio_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.670 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2552K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.677 W/Resources( 1414): Preloaded drawable resource #0x1080180 (android:drawable/btn_radio_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.681 W/Resources( 1414): Preloaded drawable resource #0x108017f (android:drawable/btn_radio_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.685 W/Resources( 1414): Preloaded drawable resource #0x108017e (android:drawable/btn_radio_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.722 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2553K/2856K, paused 5ms+3ms, total 36ms
+12-25 22:51:32.727 W/Resources( 1414): Preloaded drawable resource #0x108017d (android:drawable/btn_radio_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.730 W/Resources( 1414): Preloaded drawable resource #0x108017c (android:drawable/btn_radio_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.734 W/Resources( 1414): Preloaded drawable resource #0x1080128 (android:drawable/btn_default_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.767 D/dalvikvm( 1414): GC_EXPLICIT freed 37K, 11% free 2566K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.771 W/Resources( 1414): Preloaded drawable resource #0x1080127 (android:drawable/btn_default_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.774 W/Resources( 1414): Preloaded drawable resource #0x1080124 (android:drawable/btn_default_normal_holo_light) that varies with configuration!!
+12-25 22:51:32.777 W/Resources( 1414): Preloaded drawable resource #0x1080123 (android:drawable/btn_default_normal_holo_dark) that varies with configuration!!
+12-25 22:51:32.781 W/Resources( 1414): Preloaded drawable resource #0x108011c (android:drawable/btn_default_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.813 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 9% free 2607K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.817 W/Resources( 1414): Preloaded drawable resource #0x108011b (android:drawable/btn_default_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.820 W/Resources( 1414): Preloaded drawable resource #0x1080119 (android:drawable/btn_default_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.823 W/Resources( 1414): Preloaded drawable resource #0x1080118 (android:drawable/btn_default_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.826 W/Resources( 1414): Preloaded drawable resource #0x1080116 (android:drawable/btn_default_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.860 D/dalvikvm( 1414): GC_EXPLICIT freed 59K, 9% free 2608K/2856K, paused 3ms+3ms, total 33ms
+12-25 22:51:32.865 W/Resources( 1414): Preloaded drawable resource #0x1080115 (android:drawable/btn_default_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.869 W/Resources( 1414): Preloaded drawable resource #0x1080123 (android:drawable/btn_default_normal_holo_dark) that varies with configuration!!
+12-25 22:51:32.872 W/Resources( 1414): Preloaded drawable resource #0x1080118 (android:drawable/btn_default_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.875 W/Resources( 1414): Preloaded drawable resource #0x1080127 (android:drawable/btn_default_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:32.878 W/Resources( 1414): Preloaded drawable resource #0x108011b (android:drawable/btn_default_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.882 W/Resources( 1414): Preloaded drawable resource #0x1080123 (android:drawable/btn_default_normal_holo_dark) that varies with configuration!!
+12-25 22:51:32.885 W/Resources( 1414): Preloaded drawable resource #0x1080115 (android:drawable/btn_default_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:32.888 W/Resources( 1414): Preloaded drawable resource #0x1080118 (android:drawable/btn_default_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:32.889 W/Resources( 1414): Preloaded drawable resource #0x108011d (android:drawable/btn_default_holo_dark) that varies with configuration!!
+12-25 22:51:32.921 D/dalvikvm( 1414): GC_EXPLICIT freed 66K, 7% free 2662K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:32.927 W/Resources( 1414): Preloaded drawable resource #0x1080124 (android:drawable/btn_default_normal_holo_light) that varies with configuration!!
+12-25 22:51:32.930 W/Resources( 1414): Preloaded drawable resource #0x1080119 (android:drawable/btn_default_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.933 W/Resources( 1414): Preloaded drawable resource #0x1080128 (android:drawable/btn_default_pressed_holo_light) that varies with configuration!!
+12-25 22:51:32.937 W/Resources( 1414): Preloaded drawable resource #0x108011c (android:drawable/btn_default_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.940 W/Resources( 1414): Preloaded drawable resource #0x1080124 (android:drawable/btn_default_normal_holo_light) that varies with configuration!!
+12-25 22:51:32.943 W/Resources( 1414): Preloaded drawable resource #0x1080116 (android:drawable/btn_default_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:32.947 W/Resources( 1414): Preloaded drawable resource #0x1080119 (android:drawable/btn_default_disabled_holo_light) that varies with configuration!!
+12-25 22:51:32.947 W/Resources( 1414): Preloaded drawable resource #0x108011e (android:drawable/btn_default_holo_light) that varies with configuration!!
+12-25 22:51:32.981 D/dalvikvm( 1414): GC_EXPLICIT freed 119K, 8% free 2649K/2856K, paused 3ms+3ms, total 33ms
+12-25 22:51:32.989 W/Resources( 1414): Preloaded drawable resource #0x10801d1 (android:drawable/btn_star_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:32.996 W/Resources( 1414): Preloaded drawable resource #0x10801db (android:drawable/btn_star_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.003 W/Resources( 1414): Preloaded drawable resource #0x10801d7 (android:drawable/btn_star_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.037 D/dalvikvm( 1414): GC_EXPLICIT freed 146K, 11% free 2556K/2856K, paused 4ms+3ms, total 34ms
+12-25 22:51:33.045 W/Resources( 1414): Preloaded drawable resource #0x10801cd (android:drawable/btn_star_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.051 W/Resources( 1414): Preloaded drawable resource #0x10801dd (android:drawable/btn_star_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.056 W/Resources( 1414): Preloaded drawable resource #0x10801d3 (android:drawable/btn_star_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.090 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2557K/2856K, paused 3ms+3ms, total 33ms
+12-25 22:51:33.097 W/Resources( 1414): Preloaded drawable resource #0x10801d9 (android:drawable/btn_star_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.102 W/Resources( 1414): Preloaded drawable resource #0x10801cf (android:drawable/btn_star_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.107 W/Resources( 1414): Preloaded drawable resource #0x10801d5 (android:drawable/btn_star_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.138 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2558K/2856K, paused 3ms+3ms, total 31ms
+12-25 22:51:33.144 W/Resources( 1414): Preloaded drawable resource #0x10801cb (android:drawable/btn_star_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.150 W/Resources( 1414): Preloaded drawable resource #0x10801d1 (android:drawable/btn_star_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.155 W/Resources( 1414): Preloaded drawable resource #0x10801db (android:drawable/btn_star_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.159 W/Resources( 1414): Preloaded drawable resource #0x10801d7 (android:drawable/btn_star_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.163 W/Resources( 1414): Preloaded drawable resource #0x10801cd (android:drawable/btn_star_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.168 W/Resources( 1414): Preloaded drawable resource #0x10801dd (android:drawable/btn_star_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.173 W/Resources( 1414): Preloaded drawable resource #0x10801d3 (android:drawable/btn_star_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.178 W/Resources( 1414): Preloaded drawable resource #0x10801d9 (android:drawable/btn_star_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.183 W/Resources( 1414): Preloaded drawable resource #0x10801cf (android:drawable/btn_star_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.191 W/Resources( 1414): Preloaded drawable resource #0x10801d5 (android:drawable/btn_star_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.203 W/Resources( 1414): Preloaded drawable resource #0x10801d7 (android:drawable/btn_star_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.209 W/Resources( 1414): Preloaded drawable resource #0x10801cb (android:drawable/btn_star_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.225 W/Resources( 1414): Preloaded drawable resource #0x10801cd (android:drawable/btn_star_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.230 W/Resources( 1414): Preloaded drawable resource #0x10801d1 (android:drawable/btn_star_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.234 W/Resources( 1414): Preloaded drawable resource #0x10801db (android:drawable/btn_star_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.235 W/Resources( 1414): Preloaded drawable resource #0x10801c8 (android:drawable/btn_star_holo_light) that varies with configuration!!
+12-25 22:51:33.279 D/dalvikvm( 1414): GC_EXPLICIT freed 265K, 11% free 2562K/2856K, paused 4ms+11ms, total 44ms
+12-25 22:51:33.286 W/Resources( 1414): Preloaded drawable resource #0x10801d0 (android:drawable/btn_star_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.291 W/Resources( 1414): Preloaded drawable resource #0x10801da (android:drawable/btn_star_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.295 W/Resources( 1414): Preloaded drawable resource #0x10801d6 (android:drawable/btn_star_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.328 D/dalvikvm( 1414): GC_EXPLICIT freed 56K, 11% free 2558K/2856K, paused 4ms+2ms, total 33ms
+12-25 22:51:33.333 W/Resources( 1414): Preloaded drawable resource #0x10801cc (android:drawable/btn_star_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.338 W/Resources( 1414): Preloaded drawable resource #0x10801dc (android:drawable/btn_star_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.343 W/Resources( 1414): Preloaded drawable resource #0x10801d2 (android:drawable/btn_star_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.376 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2559K/2856K, paused 3ms+2ms, total 33ms
+12-25 22:51:33.384 W/Resources( 1414): Preloaded drawable resource #0x10801d8 (android:drawable/btn_star_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.393 W/Resources( 1414): Preloaded drawable resource #0x10801ce (android:drawable/btn_star_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.407 W/Resources( 1414): Preloaded drawable resource #0x10801d4 (android:drawable/btn_star_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.441 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 11% free 2559K/2856K, paused 4ms+2ms, total 34ms
+12-25 22:51:33.447 W/Resources( 1414): Preloaded drawable resource #0x10801ca (android:drawable/btn_star_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.452 W/Resources( 1414): Preloaded drawable resource #0x10801d0 (android:drawable/btn_star_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.457 W/Resources( 1414): Preloaded drawable resource #0x10801da (android:drawable/btn_star_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.461 W/Resources( 1414): Preloaded drawable resource #0x10801d6 (android:drawable/btn_star_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.465 W/Resources( 1414): Preloaded drawable resource #0x10801cc (android:drawable/btn_star_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.470 W/Resources( 1414): Preloaded drawable resource #0x10801dc (android:drawable/btn_star_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.475 W/Resources( 1414): Preloaded drawable resource #0x10801d2 (android:drawable/btn_star_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.481 W/Resources( 1414): Preloaded drawable resource #0x10801d8 (android:drawable/btn_star_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.486 W/Resources( 1414): Preloaded drawable resource #0x10801ce (android:drawable/btn_star_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.491 W/Resources( 1414): Preloaded drawable resource #0x10801d4 (android:drawable/btn_star_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.495 W/Resources( 1414): Preloaded drawable resource #0x10801d6 (android:drawable/btn_star_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.500 W/Resources( 1414): Preloaded drawable resource #0x10801ca (android:drawable/btn_star_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.503 W/Resources( 1414): Preloaded drawable resource #0x10801cc (android:drawable/btn_star_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.507 W/Resources( 1414): Preloaded drawable resource #0x10801d0 (android:drawable/btn_star_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.511 W/Resources( 1414): Preloaded drawable resource #0x10801da (android:drawable/btn_star_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.513 W/Resources( 1414): Preloaded drawable resource #0x10801c7 (android:drawable/btn_star_holo_dark) that varies with configuration!!
+12-25 22:51:33.549 D/dalvikvm( 1414): GC_EXPLICIT freed 264K, 11% free 2564K/2856K, paused 3ms+5ms, total 37ms
+12-25 22:51:33.558 W/Resources( 1414): Preloaded drawable resource #0x10801f7 (android:drawable/btn_toggle_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.562 W/Resources( 1414): Preloaded drawable resource #0x10801f6 (android:drawable/btn_toggle_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.565 W/Resources( 1414): Preloaded drawable resource #0x10801f5 (android:drawable/btn_toggle_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.568 W/Resources( 1414): Preloaded drawable resource #0x10801f4 (android:drawable/btn_toggle_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.603 D/dalvikvm( 1414): GC_EXPLICIT freed 10K, 9% free 2614K/2856K, paused 3ms+3ms, total 35ms
+12-25 22:51:33.608 W/Resources( 1414): Preloaded drawable resource #0x10801f3 (android:drawable/btn_toggle_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.611 W/Resources( 1414): Preloaded drawable resource #0x10801f2 (android:drawable/btn_toggle_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.614 W/Resources( 1414): Preloaded drawable resource #0x10801f1 (android:drawable/btn_toggle_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.618 W/Resources( 1414): Preloaded drawable resource #0x10801f0 (android:drawable/btn_toggle_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.664 D/dalvikvm( 1414): GC_EXPLICIT freed 59K, 9% free 2614K/2856K, paused 3ms+5ms, total 45ms
+12-25 22:51:33.670 W/Resources( 1414): Preloaded drawable resource #0x10801ef (android:drawable/btn_toggle_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.673 W/Resources( 1414): Preloaded drawable resource #0x10801ee (android:drawable/btn_toggle_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.677 W/Resources( 1414): Preloaded drawable resource #0x10801ec (android:drawable/btn_toggle_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.680 W/Resources( 1414): Preloaded drawable resource #0x10801eb (android:drawable/btn_toggle_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.711 D/dalvikvm( 1414): GC_EXPLICIT freed 59K, 9% free 2615K/2856K, paused 3ms+2ms, total 31ms
+12-25 22:51:33.716 W/Resources( 1414): Preloaded drawable resource #0x10801ea (android:drawable/btn_toggle_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.719 W/Resources( 1414): Preloaded drawable resource #0x10801e9 (android:drawable/btn_toggle_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.722 W/Resources( 1414): Preloaded drawable resource #0x10801e8 (android:drawable/btn_toggle_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.725 W/Resources( 1414): Preloaded drawable resource #0x10801e7 (android:drawable/btn_toggle_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.759 D/dalvikvm( 1414): GC_EXPLICIT freed 59K, 9% free 2616K/2856K, paused 3ms+3ms, total 33ms
+12-25 22:51:33.763 W/Resources( 1414): Preloaded drawable resource #0x10801e6 (android:drawable/btn_toggle_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.767 W/Resources( 1414): Preloaded drawable resource #0x10801e5 (android:drawable/btn_toggle_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.770 W/Resources( 1414): Preloaded drawable resource #0x10801e4 (android:drawable/btn_toggle_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.773 W/Resources( 1414): Preloaded drawable resource #0x10801e3 (android:drawable/btn_toggle_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.805 D/dalvikvm( 1414): GC_EXPLICIT freed 59K, 9% free 2616K/2856K, paused 3ms+2ms, total 32ms
+12-25 22:51:33.811 W/Resources( 1414): Preloaded drawable resource #0x10801f5 (android:drawable/btn_toggle_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.814 W/Resources( 1414): Preloaded drawable resource #0x10801f1 (android:drawable/btn_toggle_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.818 W/Resources( 1414): Preloaded drawable resource #0x10801f7 (android:drawable/btn_toggle_on_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.821 W/Resources( 1414): Preloaded drawable resource #0x10801f3 (android:drawable/btn_toggle_on_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.825 W/Resources( 1414): Preloaded drawable resource #0x10801f5 (android:drawable/btn_toggle_on_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.828 W/Resources( 1414): Preloaded drawable resource #0x10801ef (android:drawable/btn_toggle_on_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.831 W/Resources( 1414): Preloaded drawable resource #0x10801f1 (android:drawable/btn_toggle_on_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.835 W/Resources( 1414): Preloaded drawable resource #0x10801ea (android:drawable/btn_toggle_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.838 W/Resources( 1414): Preloaded drawable resource #0x10801e6 (android:drawable/btn_toggle_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.841 W/Resources( 1414): Preloaded drawable resource #0x10801ec (android:drawable/btn_toggle_off_pressed_holo_light) that varies with configuration!!
+12-25 22:51:33.845 W/Resources( 1414): Preloaded drawable resource #0x10801e8 (android:drawable/btn_toggle_off_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.848 W/Resources( 1414): Preloaded drawable resource #0x10801ea (android:drawable/btn_toggle_off_normal_holo_light) that varies with configuration!!
+12-25 22:51:33.851 W/Resources( 1414): Preloaded drawable resource #0x10801e4 (android:drawable/btn_toggle_off_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:33.854 W/Resources( 1414): Preloaded drawable resource #0x10801e6 (android:drawable/btn_toggle_off_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.855 W/Resources( 1414): Preloaded drawable resource #0x10801e1 (android:drawable/btn_toggle_holo_light) that varies with configuration!!
+12-25 22:51:33.888 D/dalvikvm( 1414): GC_EXPLICIT freed 76K, 4% free 2752K/2856K, paused 3ms+3ms, total 32ms
+12-25 22:51:33.895 W/Resources( 1414): Preloaded drawable resource #0x10801f4 (android:drawable/btn_toggle_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.898 W/Resources( 1414): Preloaded drawable resource #0x10801f0 (android:drawable/btn_toggle_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.901 W/Resources( 1414): Preloaded drawable resource #0x10801f6 (android:drawable/btn_toggle_on_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.905 W/Resources( 1414): Preloaded drawable resource #0x10801f2 (android:drawable/btn_toggle_on_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.908 W/Resources( 1414): Preloaded drawable resource #0x10801f4 (android:drawable/btn_toggle_on_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.912 W/Resources( 1414): Preloaded drawable resource #0x10801ee (android:drawable/btn_toggle_on_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.916 W/Resources( 1414): Preloaded drawable resource #0x10801f0 (android:drawable/btn_toggle_on_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.919 W/Resources( 1414): Preloaded drawable resource #0x10801e9 (android:drawable/btn_toggle_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.923 W/Resources( 1414): Preloaded drawable resource #0x10801e5 (android:drawable/btn_toggle_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.927 W/Resources( 1414): Preloaded drawable resource #0x10801eb (android:drawable/btn_toggle_off_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:33.931 W/Resources( 1414): Preloaded drawable resource #0x10801e7 (android:drawable/btn_toggle_off_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.934 W/Resources( 1414): Preloaded drawable resource #0x10801e9 (android:drawable/btn_toggle_off_normal_holo_dark) that varies with configuration!!
+12-25 22:51:33.938 W/Resources( 1414): Preloaded drawable resource #0x10801e3 (android:drawable/btn_toggle_off_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:33.942 W/Resources( 1414): Preloaded drawable resource #0x10801e5 (android:drawable/btn_toggle_off_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:33.942 W/Resources( 1414): Preloaded drawable resource #0x10801e0 (android:drawable/btn_toggle_holo_dark) that varies with configuration!!
+12-25 22:51:33.975 D/dalvikvm( 1414): GC_EXPLICIT freed 211K, 8% free 2752K/2984K, paused 3ms+3ms, total 32ms
+12-25 22:51:33.985 W/Resources( 1414): Preloaded drawable resource #0x108064c (android:drawable/textfield_multiline_default_holo_light) that varies with configuration!!
+12-25 22:51:33.989 W/Resources( 1414): Preloaded drawable resource #0x1080650 (android:drawable/textfield_multiline_disabled_holo_light) that varies with configuration!!
+12-25 22:51:33.993 W/Resources( 1414): Preloaded drawable resource #0x108064a (android:drawable/textfield_multiline_activated_holo_light) that varies with configuration!!
+12-25 22:51:33.998 W/Resources( 1414): Preloaded drawable resource #0x1080652 (android:drawable/textfield_multiline_focused_holo_light) that varies with configuration!!
+12-25 22:51:34.000 W/Resources( 1414): Preloaded drawable resource #0x108064c (android:drawable/textfield_multiline_default_holo_light) that varies with configuration!!
+12-25 22:51:34.003 W/Resources( 1414): Preloaded drawable resource #0x108064e (android:drawable/textfield_multiline_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:34.006 W/Resources( 1414): Preloaded drawable resource #0x1080650 (android:drawable/textfield_multiline_disabled_holo_light) that varies with configuration!!
+12-25 22:51:34.011 W/Resources( 1414): Preloaded drawable resource #0x108063f (android:drawable/textfield_default_holo_light) that varies with configuration!!
+12-25 22:51:34.017 W/Resources( 1414): Preloaded drawable resource #0x1080644 (android:drawable/textfield_disabled_holo_light) that varies with configuration!!
+12-25 22:51:34.022 W/Resources( 1414): Preloaded drawable resource #0x1080637 (android:drawable/textfield_activated_holo_light) that varies with configuration!!
+12-25 22:51:34.025 W/Resources( 1414): Preloaded drawable resource #0x1080647 (android:drawable/textfield_focused_holo_light) that varies with configuration!!
+12-25 22:51:34.028 W/Resources( 1414): Preloaded drawable resource #0x108063f (android:drawable/textfield_default_holo_light) that varies with configuration!!
+12-25 22:51:34.031 W/Resources( 1414): Preloaded drawable resource #0x1080642 (android:drawable/textfield_disabled_focused_holo_light) that varies with configuration!!
+12-25 22:51:34.034 W/Resources( 1414): Preloaded drawable resource #0x1080644 (android:drawable/textfield_disabled_holo_light) that varies with configuration!!
+12-25 22:51:34.035 W/Resources( 1414): Preloaded drawable resource #0x1080258 (android:drawable/edit_text_holo_light) that varies with configuration!!
+12-25 22:51:34.067 D/dalvikvm( 1414): GC_EXPLICIT freed 211K, 8% free 2753K/2984K, paused 3ms+3ms, total 33ms
+12-25 22:51:34.074 W/Resources( 1414): Preloaded drawable resource #0x108064b (android:drawable/textfield_multiline_default_holo_dark) that varies with configuration!!
+12-25 22:51:34.077 W/Resources( 1414): Preloaded drawable resource #0x108064f (android:drawable/textfield_multiline_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.079 W/Resources( 1414): Preloaded drawable resource #0x1080649 (android:drawable/textfield_multiline_activated_holo_dark) that varies with configuration!!
+12-25 22:51:34.083 W/Resources( 1414): Preloaded drawable resource #0x1080651 (android:drawable/textfield_multiline_focused_holo_dark) that varies with configuration!!
+12-25 22:51:34.085 W/Resources( 1414): Preloaded drawable resource #0x108064b (android:drawable/textfield_multiline_default_holo_dark) that varies with configuration!!
+12-25 22:51:34.088 W/Resources( 1414): Preloaded drawable resource #0x108064d (android:drawable/textfield_multiline_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:34.091 W/Resources( 1414): Preloaded drawable resource #0x108064f (android:drawable/textfield_multiline_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.094 W/Resources( 1414): Preloaded drawable resource #0x108063e (android:drawable/textfield_default_holo_dark) that varies with configuration!!
+12-25 22:51:34.097 W/Resources( 1414): Preloaded drawable resource #0x1080643 (android:drawable/textfield_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.099 W/Resources( 1414): Preloaded drawable resource #0x1080636 (android:drawable/textfield_activated_holo_dark) that varies with configuration!!
+12-25 22:51:34.102 W/Resources( 1414): Preloaded drawable resource #0x1080646 (android:drawable/textfield_focused_holo_dark) that varies with configuration!!
+12-25 22:51:34.105 W/Resources( 1414): Preloaded drawable resource #0x108063e (android:drawable/textfield_default_holo_dark) that varies with configuration!!
+12-25 22:51:34.108 W/Resources( 1414): Preloaded drawable resource #0x1080641 (android:drawable/textfield_disabled_focused_holo_dark) that varies with configuration!!
+12-25 22:51:34.111 W/Resources( 1414): Preloaded drawable resource #0x1080643 (android:drawable/textfield_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.111 W/Resources( 1414): Preloaded drawable resource #0x1080257 (android:drawable/edit_text_holo_dark) that varies with configuration!!
+12-25 22:51:34.143 D/dalvikvm( 1414): GC_EXPLICIT freed 210K, 8% free 2755K/2984K, paused 3ms+2ms, total 32ms
+12-25 22:51:34.159 W/Resources( 1414): Preloaded drawable resource #0x1080633 (android:drawable/text_select_handle_left) that varies with configuration!!
+12-25 22:51:34.165 W/Resources( 1414): Preloaded drawable resource #0x1080635 (android:drawable/text_select_handle_right) that varies with configuration!!
+12-25 22:51:34.197 D/dalvikvm( 1414): GC_EXPLICIT freed 277K, 14% free 2568K/2984K, paused 3ms+3ms, total 32ms
+12-25 22:51:34.202 W/Resources( 1414): Preloaded drawable resource #0x1080630 (android:drawable/text_edit_paste_window) that varies with configuration!!
+12-25 22:51:34.204 W/Resources( 1414): Preloaded drawable resource #0x108026d (android:drawable/expander_close_holo_dark) that varies with configuration!!
+12-25 22:51:34.207 W/Resources( 1414): Preloaded drawable resource #0x108026e (android:drawable/expander_close_holo_light) that varies with configuration!!
+12-25 22:51:34.238 D/dalvikvm( 1414): GC_EXPLICIT freed 5K, 13% free 2615K/2984K, paused 3ms+2ms, total 31ms
+12-25 22:51:34.243 W/Resources( 1414): Preloaded drawable resource #0x108026d (android:drawable/expander_close_holo_dark) that varies with configuration!!
+12-25 22:51:34.246 W/Resources( 1414): Preloaded drawable resource #0x1080274 (android:drawable/expander_open_holo_dark) that varies with configuration!!
+12-25 22:51:34.247 W/Resources( 1414): Preloaded drawable resource #0x1080270 (android:drawable/expander_group_holo_dark) that varies with configuration!!
+12-25 22:51:34.252 W/Resources( 1414): Preloaded drawable resource #0x108026e (android:drawable/expander_close_holo_light) that varies with configuration!!
+12-25 22:51:34.255 W/Resources( 1414): Preloaded drawable resource #0x1080275 (android:drawable/expander_open_holo_light) that varies with configuration!!
+12-25 22:51:34.255 W/Resources( 1414): Preloaded drawable resource #0x1080271 (android:drawable/expander_group_holo_light) that varies with configuration!!
+12-25 22:51:34.288 D/dalvikvm( 1414): GC_EXPLICIT freed 54K, 12% free 2634K/2984K, paused 3ms+3ms, total 32ms
+12-25 22:51:34.299 W/Resources( 1414): Preloaded drawable resource #0x108041d (android:drawable/list_selector_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.304 W/Resources( 1414): Preloaded drawable resource #0x108041d (android:drawable/list_selector_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:34.312 W/Resources( 1414): Preloaded drawable resource #0x10803fe (android:drawable/list_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:34.314 W/Resources( 1414): Preloaded drawable resource #0x10803fc (android:drawable/list_longpressed_holo_dark) that varies with configuration!!
+12-25 22:51:34.315 W/Resources( 1414): Preloaded drawable resource #0x108041a (android:drawable/list_selector_background_transition_holo_dark) that varies with configuration!!
+12-25 22:51:34.317 W/Resources( 1414): Preloaded drawable resource #0x10803fe (android:drawable/list_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:34.319 W/Resources( 1414): Preloaded drawable resource #0x10803fc (android:drawable/list_longpressed_holo_dark) that varies with configuration!!
+12-25 22:51:34.319 W/Resources( 1414): Preloaded drawable resource #0x108041a (android:drawable/list_selector_background_transition_holo_dark) that varies with configuration!!
+12-25 22:51:34.321 W/Resources( 1414): Preloaded drawable resource #0x10803f7 (android:drawable/list_focused_holo) that varies with configuration!!
+12-25 22:51:34.322 W/Resources( 1414): Preloaded drawable resource #0x1080421 (android:drawable/list_selector_holo_dark) that varies with configuration!!
+12-25 22:51:34.327 W/Resources( 1414): Preloaded drawable resource #0x108041e (android:drawable/list_selector_disabled_holo_light) that varies with configuration!!
+12-25 22:51:34.330 W/Resources( 1414): Preloaded drawable resource #0x108041e (android:drawable/list_selector_disabled_holo_light) that varies with configuration!!
+12-25 22:51:34.333 W/Resources( 1414): Preloaded drawable resource #0x10803ff (android:drawable/list_pressed_holo_light) that varies with configuration!!
+12-25 22:51:34.335 W/Resources( 1414): Preloaded drawable resource #0x10803fd (android:drawable/list_longpressed_holo_light) that varies with configuration!!
+12-25 22:51:34.335 W/Resources( 1414): Preloaded drawable resource #0x108041b (android:drawable/list_selector_background_transition_holo_light) that varies with configuration!!
+12-25 22:51:34.337 W/Resources( 1414): Preloaded drawable resource #0x10803ff (android:drawable/list_pressed_holo_light) that varies with configuration!!
+12-25 22:51:34.339 W/Resources( 1414): Preloaded drawable resource #0x10803fd (android:drawable/list_longpressed_holo_light) that varies with configuration!!
+12-25 22:51:34.339 W/Resources( 1414): Preloaded drawable resource #0x108041b (android:drawable/list_selector_background_transition_holo_light) that varies with configuration!!
+12-25 22:51:34.341 W/Resources( 1414): Preloaded drawable resource #0x10803f7 (android:drawable/list_focused_holo) that varies with configuration!!
+12-25 22:51:34.342 W/Resources( 1414): Preloaded drawable resource #0x1080422 (android:drawable/list_selector_holo_light) that varies with configuration!!
+12-25 22:51:34.374 D/dalvikvm( 1414): GC_EXPLICIT freed 93K, 13% free 2622K/2984K, paused 3ms+3ms, total 32ms
+12-25 22:51:34.379 W/Resources( 1414): Preloaded drawable resource #0x1080401 (android:drawable/list_section_divider_holo_light) that varies with configuration!!
+12-25 22:51:34.381 W/Resources( 1414): Preloaded drawable resource #0x1080400 (android:drawable/list_section_divider_holo_dark) that varies with configuration!!
+12-25 22:51:34.388 W/Resources( 1414): Preloaded drawable resource #0x1080432 (android:drawable/menu_hardkey_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.392 W/Resources( 1414): Preloaded drawable resource #0x1080433 (android:drawable/menu_hardkey_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.424 D/dalvikvm( 1414): GC_EXPLICIT freed 55K, 12% free 2628K/2984K, paused 3ms+2ms, total 32ms
+12-25 22:51:34.430 W/Resources( 1414): Preloaded drawable resource #0x108043a (android:drawable/menu_submenu_background) that varies with configuration!!
+12-25 22:51:34.436 W/Resources( 1414): Preloaded drawable resource #0x1080431 (android:drawable/menu_dropdown_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.467 D/dalvikvm( 1414): GC_EXPLICIT freed 58K, 12% free 2642K/2984K, paused 3ms+3ms, total 31ms
+12-25 22:51:34.474 W/Resources( 1414): Preloaded drawable resource #0x1080430 (android:drawable/menu_dropdown_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.480 W/Resources( 1414): Preloaded drawable resource #0x1080437 (android:drawable/menu_popup_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.512 D/dalvikvm( 1414): GC_EXPLICIT freed 72K, 12% free 2638K/2984K, paused 3ms+3ms, total 31ms
+12-25 22:51:34.519 W/Resources( 1414): Preloaded drawable resource #0x1080436 (android:drawable/menu_popup_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.526 W/Resources( 1414): Preloaded drawable resource #0x1080437 (android:drawable/menu_popup_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.532 W/Resources( 1414): Preloaded drawable resource #0x1080431 (android:drawable/menu_dropdown_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.533 W/Resources( 1414): Preloaded drawable resource #0x1080435 (android:drawable/menu_panel_holo_light) that varies with configuration!!
+12-25 22:51:34.565 D/dalvikvm( 1414): GC_EXPLICIT freed 70K, 11% free 2671K/2984K, paused 2ms+3ms, total 32ms
+12-25 22:51:34.578 W/Resources( 1414): Preloaded drawable resource #0x1080436 (android:drawable/menu_popup_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.584 W/Resources( 1414): Preloaded drawable resource #0x1080430 (android:drawable/menu_dropdown_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.585 W/Resources( 1414): Preloaded drawable resource #0x1080434 (android:drawable/menu_panel_holo_dark) that varies with configuration!!
+12-25 22:51:34.618 D/dalvikvm( 1414): GC_EXPLICIT freed 102K, 12% free 2639K/2984K, paused 3ms+3ms, total 33ms
+12-25 22:51:34.623 W/Resources( 1414): Preloaded drawable resource #0x108047c (android:drawable/overscroll_edge) that varies with configuration!!
+12-25 22:51:34.654 D/dalvikvm( 1414): GC_EXPLICIT freed 164K, 14% free 2574K/2984K, paused 3ms+2ms, total 32ms
+12-25 22:51:34.747 W/Resources( 1414): Preloaded drawable resource #0x108047d (android:drawable/overscroll_glow) that varies with configuration!!
+12-25 22:51:34.780 D/dalvikvm( 1414): GC_EXPLICIT freed 1102K, 38% free 2574K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:34.785 W/Resources( 1414): Preloaded drawable resource #0x1080545 (android:drawable/spinner_16_outer_holo) that varies with configuration!!
+12-25 22:51:34.788 W/Resources( 1414): Preloaded drawable resource #0x1080544 (android:drawable/spinner_16_inner_holo) that varies with configuration!!
+12-25 22:51:34.792 W/Resources( 1414): Preloaded drawable resource #0x1080549 (android:drawable/spinner_48_outer_holo) that varies with configuration!!
+12-25 22:51:34.797 W/Resources( 1414): Preloaded drawable resource #0x1080548 (android:drawable/spinner_48_inner_holo) that varies with configuration!!
+12-25 22:51:34.829 D/dalvikvm( 1414): GC_EXPLICIT freed 85K, 37% free 2575K/4088K, paused 3ms+3ms, total 31ms
+12-25 22:51:34.839 W/Resources( 1414): Preloaded drawable resource #0x108054b (android:drawable/spinner_76_outer_holo) that varies with configuration!!
+12-25 22:51:34.872 D/dalvikvm( 1414): GC_EXPLICIT freed 92K, 38% free 2575K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:34.881 W/Resources( 1414): Preloaded drawable resource #0x108054a (android:drawable/spinner_76_inner_holo) that varies with configuration!!
+12-25 22:51:34.912 D/dalvikvm( 1414): GC_EXPLICIT freed 92K, 38% free 2575K/4088K, paused 2ms+3ms, total 30ms
+12-25 22:51:34.915 W/Resources( 1414): Preloaded drawable resource #0x10804c5 (android:drawable/progress_bg_holo_dark) that varies with configuration!!
+12-25 22:51:34.917 W/Resources( 1414): Preloaded drawable resource #0x10804c6 (android:drawable/progress_bg_holo_light) that varies with configuration!!
+12-25 22:51:34.920 W/Resources( 1414): Preloaded drawable resource #0x10804c5 (android:drawable/progress_bg_holo_dark) that varies with configuration!!
+12-25 22:51:34.924 W/Resources( 1414): Preloaded drawable resource #0x10804d2 (android:drawable/progress_secondary_holo_dark) that varies with configuration!!
+12-25 22:51:34.927 W/Resources( 1414): Preloaded drawable resource #0x10804d0 (android:drawable/progress_primary_holo_dark) that varies with configuration!!
+12-25 22:51:34.927 W/Resources( 1414): Preloaded drawable resource #0x10804c7 (android:drawable/progress_horizontal_holo_dark) that varies with configuration!!
+12-25 22:51:34.931 W/Resources( 1414): Preloaded drawable resource #0x10804c6 (android:drawable/progress_bg_holo_light) that varies with configuration!!
+12-25 22:51:34.933 W/Resources( 1414): Preloaded drawable resource #0x10804d3 (android:drawable/progress_secondary_holo_light) that varies with configuration!!
+12-25 22:51:34.936 W/Resources( 1414): Preloaded drawable resource #0x10804d1 (android:drawable/progress_primary_holo_light) that varies with configuration!!
+12-25 22:51:34.937 W/Resources( 1414): Preloaded drawable resource #0x10804c8 (android:drawable/progress_horizontal_holo_light) that varies with configuration!!
+12-25 22:51:34.942 W/Resources( 1414): Preloaded drawable resource #0x10804db (android:drawable/progressbar_indeterminate_holo1) that varies with configuration!!
+12-25 22:51:34.945 W/Resources( 1414): Preloaded drawable resource #0x10804dc (android:drawable/progressbar_indeterminate_holo2) that varies with configuration!!
+12-25 22:51:34.949 W/Resources( 1414): Preloaded drawable resource #0x10804dd (android:drawable/progressbar_indeterminate_holo3) that varies with configuration!!
+12-25 22:51:34.953 W/Resources( 1414): Preloaded drawable resource #0x10804de (android:drawable/progressbar_indeterminate_holo4) that varies with configuration!!
+12-25 22:51:34.957 W/Resources( 1414): Preloaded drawable resource #0x10804df (android:drawable/progressbar_indeterminate_holo5) that varies with configuration!!
+12-25 22:51:34.961 W/Resources( 1414): Preloaded drawable resource #0x10804e0 (android:drawable/progressbar_indeterminate_holo6) that varies with configuration!!
+12-25 22:51:34.966 W/Resources( 1414): Preloaded drawable resource #0x10804e1 (android:drawable/progressbar_indeterminate_holo7) that varies with configuration!!
+12-25 22:51:34.971 W/Resources( 1414): Preloaded drawable resource #0x10804e2 (android:drawable/progressbar_indeterminate_holo8) that varies with configuration!!
+12-25 22:51:34.971 W/Resources( 1414): Preloaded drawable resource #0x10804c9 (android:drawable/progress_indeterminate_horizontal_holo) that varies with configuration!!
+12-25 22:51:35.005 D/dalvikvm( 1414): GC_EXPLICIT freed 1239K, 37% free 2602K/4088K, paused 3ms+4ms, total 34ms
+12-25 22:51:35.023 W/Resources( 1414): Preloaded drawable resource #0x108054b (android:drawable/spinner_76_outer_holo) that varies with configuration!!
+12-25 22:51:35.032 W/Resources( 1414): Preloaded drawable resource #0x108054a (android:drawable/spinner_76_inner_holo) that varies with configuration!!
+12-25 22:51:35.033 W/Resources( 1414): Preloaded drawable resource #0x10804cb (android:drawable/progress_large_holo) that varies with configuration!!
+12-25 22:51:35.065 D/dalvikvm( 1414): GC_EXPLICIT freed 208K, 37% free 2579K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.071 W/Resources( 1414): Preloaded drawable resource #0x1080549 (android:drawable/spinner_48_outer_holo) that varies with configuration!!
+12-25 22:51:35.077 W/Resources( 1414): Preloaded drawable resource #0x1080548 (android:drawable/spinner_48_inner_holo) that varies with configuration!!
+12-25 22:51:35.077 W/Resources( 1414): Preloaded drawable resource #0x10804ce (android:drawable/progress_medium_holo) that varies with configuration!!
+12-25 22:51:35.109 D/dalvikvm( 1414): GC_EXPLICIT freed 77K, 37% free 2579K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.113 W/Resources( 1414): Preloaded drawable resource #0x10804d0 (android:drawable/progress_primary_holo_dark) that varies with configuration!!
+12-25 22:51:35.116 W/Resources( 1414): Preloaded drawable resource #0x10804d1 (android:drawable/progress_primary_holo_light) that varies with configuration!!
+12-25 22:51:35.118 W/Resources( 1414): Preloaded drawable resource #0x10804d2 (android:drawable/progress_secondary_holo_dark) that varies with configuration!!
+12-25 22:51:35.119 W/Resources( 1414): Preloaded drawable resource #0x10804d3 (android:drawable/progress_secondary_holo_light) that varies with configuration!!
+12-25 22:51:35.123 W/Resources( 1414): Preloaded drawable resource #0x1080545 (android:drawable/spinner_16_outer_holo) that varies with configuration!!
+12-25 22:51:35.127 W/Resources( 1414): Preloaded drawable resource #0x1080544 (android:drawable/spinner_16_inner_holo) that varies with configuration!!
+12-25 22:51:35.127 W/Resources( 1414): Preloaded drawable resource #0x10804d5 (android:drawable/progress_small_holo) that varies with configuration!!
+12-25 22:51:35.130 W/Resources( 1414): Preloaded drawable resource #0x1080535 (android:drawable/scrubber_track_holo_dark) that varies with configuration!!
+12-25 22:51:35.133 W/Resources( 1414): Preloaded drawable resource #0x1080534 (android:drawable/scrubber_secondary_holo) that varies with configuration!!
+12-25 22:51:35.135 W/Resources( 1414): Preloaded drawable resource #0x1080531 (android:drawable/scrubber_primary_holo) that varies with configuration!!
+12-25 22:51:35.135 W/Resources( 1414): Preloaded drawable resource #0x1080532 (android:drawable/scrubber_progress_horizontal_holo_dark) that varies with configuration!!
+12-25 22:51:35.138 W/Resources( 1414): Preloaded drawable resource #0x1080536 (android:drawable/scrubber_track_holo_light) that varies with configuration!!
+12-25 22:51:35.141 W/Resources( 1414): Preloaded drawable resource #0x1080534 (android:drawable/scrubber_secondary_holo) that varies with configuration!!
+12-25 22:51:35.143 W/Resources( 1414): Preloaded drawable resource #0x1080531 (android:drawable/scrubber_primary_holo) that varies with configuration!!
+12-25 22:51:35.143 W/Resources( 1414): Preloaded drawable resource #0x1080533 (android:drawable/scrubber_progress_horizontal_holo_light) that varies with configuration!!
+12-25 22:51:35.175 D/dalvikvm( 1414): GC_EXPLICIT freed 30K, 37% free 2609K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.190 W/Resources( 1414): Preloaded drawable resource #0x1080528 (android:drawable/scrollbar_handle_holo_dark) that varies with configuration!!
+12-25 22:51:35.192 W/Resources( 1414): Preloaded drawable resource #0x1080529 (android:drawable/scrollbar_handle_holo_light) that varies with configuration!!
+12-25 22:51:35.249 D/dalvikvm( 1414): GC_EXPLICIT freed 35K, 36% free 2640K/4088K, paused 3ms+3ms, total 33ms
+12-25 22:51:35.301 D/dalvikvm( 1414): GC_EXPLICIT freed 11K, 35% free 2681K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.350 D/dalvikvm( 1414): GC_EXPLICIT freed 3K, 34% free 2728K/4088K, paused 3ms+3ms, total 33ms
+12-25 22:51:35.407 D/dalvikvm( 1414): GC_EXPLICIT freed 3K, 33% free 2775K/4088K, paused 3ms+3ms, total 39ms
+12-25 22:51:35.417 W/Resources( 1414): Preloaded drawable resource #0x1080208 (android:drawable/cab_background_bottom_holo_dark) that varies with configuration!!
+12-25 22:51:35.419 W/Resources( 1414): Preloaded drawable resource #0x108020b (android:drawable/cab_background_top_holo_light) that varies with configuration!!
+12-25 22:51:35.422 W/Resources( 1414): Preloaded drawable resource #0x1080209 (android:drawable/cab_background_bottom_holo_light) that varies with configuration!!
+12-25 22:51:35.427 W/Resources( 1414): Preloaded drawable resource #0x10802bc (android:drawable/ic_cab_done_holo_dark) that varies with configuration!!
+12-25 22:51:35.465 D/dalvikvm( 1414): GC_EXPLICIT freed 24K, 32% free 2806K/4088K, paused 5ms+3ms, total 38ms
+12-25 22:51:35.472 W/Resources( 1414): Preloaded drawable resource #0x108020a (android:drawable/cab_background_top_holo_dark) that varies with configuration!!
+12-25 22:51:35.477 W/Resources( 1414): Preloaded drawable resource #0x10802bd (android:drawable/ic_cab_done_holo_light) that varies with configuration!!
+12-25 22:51:35.480 W/Resources( 1414): Preloaded drawable resource #0x10800d0 (android:drawable/btn_cab_done_default_holo_dark) that varies with configuration!!
+12-25 22:51:35.484 W/Resources( 1414): Preloaded drawable resource #0x10800d3 (android:drawable/btn_cab_done_focused_holo_light) that varies with configuration!!
+12-25 22:51:35.487 W/Resources( 1414): Preloaded drawable resource #0x10800d1 (android:drawable/btn_cab_done_default_holo_light) that varies with configuration!!
+12-25 22:51:35.490 W/Resources( 1414): Preloaded drawable resource #0x10800d6 (android:drawable/btn_cab_done_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:35.494 W/Resources( 1414): Preloaded drawable resource #0x10800d2 (android:drawable/btn_cab_done_focused_holo_dark) that varies with configuration!!
+12-25 22:51:35.497 W/Resources( 1414): Preloaded drawable resource #0x10800d7 (android:drawable/btn_cab_done_pressed_holo_light) that varies with configuration!!
+12-25 22:51:35.501 W/Resources( 1414): Preloaded drawable resource #0x10803ff (android:drawable/list_pressed_holo_light) that varies with configuration!!
+12-25 22:51:35.503 W/Resources( 1414): Preloaded drawable resource #0x10800d3 (android:drawable/btn_cab_done_focused_holo_light) that varies with configuration!!
+12-25 22:51:35.505 W/Resources( 1414): Preloaded drawable resource #0x10800d1 (android:drawable/btn_cab_done_default_holo_light) that varies with configuration!!
+12-25 22:51:35.505 W/Resources( 1414): Preloaded drawable resource #0x10800d5 (android:drawable/btn_cab_done_holo_light) that varies with configuration!!
+12-25 22:51:35.538 D/dalvikvm( 1414): GC_EXPLICIT freed 61K, 32% free 2797K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.543 W/Resources( 1414): Preloaded drawable resource #0x10803fe (android:drawable/list_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:35.545 W/Resources( 1414): Preloaded drawable resource #0x10800d2 (android:drawable/btn_cab_done_focused_holo_dark) that varies with configuration!!
+12-25 22:51:35.547 W/Resources( 1414): Preloaded drawable resource #0x10800d0 (android:drawable/btn_cab_done_default_holo_dark) that varies with configuration!!
+12-25 22:51:35.547 W/Resources( 1414): Preloaded drawable resource #0x10800d4 (android:drawable/btn_cab_done_holo_dark) that varies with configuration!!
+12-25 22:51:35.555 W/Resources( 1414): Preloaded drawable resource #0x1080038 (android:drawable/ic_menu_close_clear_cancel) that varies with configuration!!
+12-25 22:51:35.563 W/Resources( 1414): Preloaded drawable resource #0x108033e (android:drawable/ic_menu_copy_holo_dark) that varies with configuration!!
+12-25 22:51:35.566 W/Resources( 1414): Preloaded drawable resource #0x108033f (android:drawable/ic_menu_copy_holo_light) that varies with configuration!!
+12-25 22:51:35.627 D/dalvikvm( 1414): GC_EXPLICIT freed 76K, 32% free 2783K/4088K, paused 3ms+3ms, total 61ms
+12-25 22:51:35.634 W/Resources( 1414): Preloaded drawable resource #0x1080341 (android:drawable/ic_menu_cut_holo_dark) that varies with configuration!!
+12-25 22:51:35.638 W/Resources( 1414): Preloaded drawable resource #0x1080342 (android:drawable/ic_menu_cut_holo_light) that varies with configuration!!
+12-25 22:51:35.655 W/Resources( 1414): Preloaded drawable resource #0x1080045 (android:drawable/ic_menu_more) that varies with configuration!!
+12-25 22:51:35.688 D/dalvikvm( 1414): GC_EXPLICIT freed 56K, 32% free 2780K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:35.693 W/Resources( 1414): Preloaded drawable resource #0x1080355 (android:drawable/ic_menu_moreoverflow_normal_holo_dark) that varies with configuration!!
+12-25 22:51:35.694 W/Resources( 1414): Preloaded drawable resource #0x1080353 (android:drawable/ic_menu_moreoverflow_holo_dark) that varies with configuration!!
+12-25 22:51:35.697 W/Resources( 1414): Preloaded drawable resource #0x1080356 (android:drawable/ic_menu_moreoverflow_normal_holo_light) that varies with configuration!!
+12-25 22:51:35.698 W/Resources( 1414): Preloaded drawable resource #0x1080354 (android:drawable/ic_menu_moreoverflow_holo_light) that varies with configuration!!
+12-25 22:51:35.701 W/Resources( 1414): Preloaded drawable resource #0x1080359 (android:drawable/ic_menu_paste_holo_dark) that varies with configuration!!
+12-25 22:51:35.758 D/dalvikvm( 1414): GC_EXPLICIT freed 58K, 32% free 2784K/4088K, paused 3ms+6ms, total 57ms
+12-25 22:51:35.765 W/Resources( 1414): Preloaded drawable resource #0x108035a (android:drawable/ic_menu_paste_holo_light) that varies with configuration!!
+12-25 22:51:35.768 W/Resources( 1414): Preloaded drawable resource #0x1080360 (android:drawable/ic_menu_selectall_holo_light) that varies with configuration!!
+12-25 22:51:35.771 W/Resources( 1414): Preloaded drawable resource #0x108035f (android:drawable/ic_menu_selectall_holo_dark) that varies with configuration!!
+12-25 22:51:35.810 D/dalvikvm( 1414): GC_EXPLICIT freed 54K, 32% free 2783K/4088K, paused 3ms+3ms, total 39ms
+12-25 22:51:35.825 W/Resources( 1414): Preloaded drawable resource #0x10802c0 (android:drawable/ic_clear_disabled) that varies with configuration!!
+12-25 22:51:35.879 W/Resources( 1414): Preloaded drawable resource #0x10802c2 (android:drawable/ic_clear_normal) that varies with configuration!!
+12-25 22:51:35.889 W/Resources( 1414): Preloaded drawable resource #0x10802bf (android:drawable/ic_clear) that varies with configuration!!
+12-25 22:51:35.893 W/Resources( 1414): Preloaded drawable resource #0x10802c0 (android:drawable/ic_clear_disabled) that varies with configuration!!
+12-25 22:51:35.938 D/dalvikvm( 1414): GC_EXPLICIT freed 54K, 32% free 2784K/4088K, paused 2ms+4ms, total 45ms
+12-25 22:51:35.945 W/Resources( 1414): Preloaded drawable resource #0x10802c2 (android:drawable/ic_clear_normal) that varies with configuration!!
+12-25 22:51:35.954 W/Resources( 1414): Preloaded drawable resource #0x1080392 (android:drawable/ic_search) that varies with configuration!!
+12-25 22:51:35.958 W/Resources( 1414): Preloaded drawable resource #0x10802dd (android:drawable/ic_go) that varies with configuration!!
+12-25 22:51:36.006 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 32% free 2784K/4088K, paused 3ms+3ms, total 48ms
+12-25 22:51:36.015 W/Resources( 1414): Preloaded drawable resource #0x108039b (android:drawable/ic_voice_search) that varies with configuration!!
+12-25 22:51:36.021 W/Resources( 1414): Preloaded drawable resource #0x1080221 (android:drawable/dialog_bottom_holo_dark) that varies with configuration!!
+12-25 22:51:36.056 D/dalvikvm( 1414): GC_EXPLICIT freed 19K, 32% free 2817K/4088K, paused 3ms+3ms, total 35ms
+12-25 22:51:36.063 W/Resources( 1414): Preloaded drawable resource #0x1080222 (android:drawable/dialog_bottom_holo_light) that varies with configuration!!
+12-25 22:51:36.073 W/Resources( 1414): Preloaded drawable resource #0x1080226 (android:drawable/dialog_full_holo_dark) that varies with configuration!!
+12-25 22:51:36.105 D/dalvikvm( 1414): GC_EXPLICIT freed 36K, 30% free 2877K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.114 W/Resources( 1414): Preloaded drawable resource #0x1080227 (android:drawable/dialog_full_holo_light) that varies with configuration!!
+12-25 22:51:36.147 D/dalvikvm( 1414): GC_EXPLICIT freed 95K, 31% free 2844K/4088K, paused 3ms+3ms, total 33ms
+12-25 22:51:36.152 W/Resources( 1414): Preloaded drawable resource #0x108022f (android:drawable/dialog_middle_holo_dark) that varies with configuration!!
+12-25 22:51:36.156 W/Resources( 1414): Preloaded drawable resource #0x1080230 (android:drawable/dialog_middle_holo_light) that varies with configuration!!
+12-25 22:51:36.196 D/dalvikvm( 1414): GC_EXPLICIT freed 63K, 31% free 2833K/4088K, paused 4ms+3ms, total 40ms
+12-25 22:51:36.202 W/Resources( 1414): Preloaded drawable resource #0x1080231 (android:drawable/dialog_top_holo_dark) that varies with configuration!!
+12-25 22:51:36.207 W/Resources( 1414): Preloaded drawable resource #0x1080232 (android:drawable/dialog_top_holo_light) that varies with configuration!!
+12-25 22:51:36.239 D/dalvikvm( 1414): GC_EXPLICIT freed 51K, 31% free 2851K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.243 W/Resources( 1414): Preloaded drawable resource #0x10802d1 (android:drawable/ic_dialog_alert_holo_dark) that varies with configuration!!
+12-25 22:51:36.246 W/Resources( 1414): Preloaded drawable resource #0x10802d2 (android:drawable/ic_dialog_alert_holo_light) that varies with configuration!!
+12-25 22:51:36.248 W/Resources( 1414): Preloaded drawable resource #0x10803f4 (android:drawable/list_divider_holo_dark) that varies with configuration!!
+12-25 22:51:36.250 W/Resources( 1414): Preloaded drawable resource #0x10803f5 (android:drawable/list_divider_holo_light) that varies with configuration!!
+12-25 22:51:36.252 W/Resources( 1414): Preloaded drawable resource #0x10803f5 (android:drawable/list_divider_holo_light) that varies with configuration!!
+12-25 22:51:36.254 W/Resources( 1414): Preloaded drawable resource #0x10800bd (android:drawable/ab_transparent_dark_holo) that varies with configuration!!
+12-25 22:51:36.311 D/dalvikvm( 1414): GC_EXPLICIT freed 106K, 32% free 2796K/4088K, paused 3ms+15ms, total 56ms
+12-25 22:51:36.316 W/Resources( 1414): Preloaded drawable resource #0x10800bb (android:drawable/ab_stacked_transparent_dark_holo) that varies with configuration!!
+12-25 22:51:36.327 W/Resources( 1414): Preloaded drawable resource #0x10800a1 (android:drawable/ab_bottom_transparent_dark_holo) that varies with configuration!!
+12-25 22:51:36.330 W/Resources( 1414): Preloaded drawable resource #0x10800b5 (android:drawable/ab_solid_dark_holo) that varies with configuration!!
+12-25 22:51:36.333 W/Resources( 1414): Preloaded drawable resource #0x10800b8 (android:drawable/ab_stacked_solid_dark_holo) that varies with configuration!!
+12-25 22:51:36.336 W/Resources( 1414): Preloaded drawable resource #0x108009e (android:drawable/ab_bottom_solid_dark_holo) that varies with configuration!!
+12-25 22:51:36.383 D/dalvikvm( 1414): GC_EXPLICIT freed 17K, 31% free 2833K/4088K, paused 4ms+4ms, total 48ms
+12-25 22:51:36.388 W/Resources( 1414): Preloaded drawable resource #0x10800be (android:drawable/ab_transparent_light_holo) that varies with configuration!!
+12-25 22:51:36.391 W/Resources( 1414): Preloaded drawable resource #0x10800bc (android:drawable/ab_stacked_transparent_light_holo) that varies with configuration!!
+12-25 22:51:36.394 W/Resources( 1414): Preloaded drawable resource #0x10800a2 (android:drawable/ab_bottom_transparent_light_holo) that varies with configuration!!
+12-25 22:51:36.397 W/Resources( 1414): Preloaded drawable resource #0x10800b6 (android:drawable/ab_solid_light_holo) that varies with configuration!!
+12-25 22:51:36.399 W/Resources( 1414): Preloaded drawable resource #0x10800ba (android:drawable/ab_stacked_solid_light_holo) that varies with configuration!!
+12-25 22:51:36.431 D/dalvikvm( 1414): GC_EXPLICIT freed 53K, 31% free 2833K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.436 W/Resources( 1414): Preloaded drawable resource #0x10800a0 (android:drawable/ab_bottom_solid_light_holo) that varies with configuration!!
+12-25 22:51:36.438 W/Resources( 1414): Preloaded drawable resource #0x10800b7 (android:drawable/ab_solid_shadow_holo) that varies with configuration!!
+12-25 22:51:36.442 W/Resources( 1414): Preloaded drawable resource #0x108041d (android:drawable/list_selector_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:36.445 W/Resources( 1414): Preloaded drawable resource #0x108041d (android:drawable/list_selector_disabled_holo_dark) that varies with configuration!!
+12-25 22:51:36.448 W/Resources( 1414): Preloaded drawable resource #0x10803fe (android:drawable/list_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.450 W/Resources( 1414): Preloaded drawable resource #0x10803fc (android:drawable/list_longpressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.450 W/Resources( 1414): Preloaded drawable resource #0x108041a (android:drawable/list_selector_background_transition_holo_dark) that varies with configuration!!
+12-25 22:51:36.453 W/Resources( 1414): Preloaded drawable resource #0x10803fe (android:drawable/list_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.455 W/Resources( 1414): Preloaded drawable resource #0x10803fc (android:drawable/list_longpressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.455 W/Resources( 1414): Preloaded drawable resource #0x108041a (android:drawable/list_selector_background_transition_holo_dark) that varies with configuration!!
+12-25 22:51:36.457 W/Resources( 1414): Preloaded drawable resource #0x10803f7 (android:drawable/list_focused_holo) that varies with configuration!!
+12-25 22:51:36.458 W/Resources( 1414): Preloaded drawable resource #0x10803b3 (android:drawable/item_background_holo_dark) that varies with configuration!!
+12-25 22:51:36.491 D/dalvikvm( 1414): GC_EXPLICIT freed 63K, 31% free 2826K/4088K, paused 3ms+3ms, total 33ms
+12-25 22:51:36.498 W/Resources( 1414): Preloaded drawable resource #0x108041e (android:drawable/list_selector_disabled_holo_light) that varies with configuration!!
+12-25 22:51:36.501 W/Resources( 1414): Preloaded drawable resource #0x108041e (android:drawable/list_selector_disabled_holo_light) that varies with configuration!!
+12-25 22:51:36.503 W/Resources( 1414): Preloaded drawable resource #0x10803ff (android:drawable/list_pressed_holo_light) that varies with configuration!!
+12-25 22:51:36.506 W/Resources( 1414): Preloaded drawable resource #0x10803fd (android:drawable/list_longpressed_holo_light) that varies with configuration!!
+12-25 22:51:36.506 W/Resources( 1414): Preloaded drawable resource #0x108041b (android:drawable/list_selector_background_transition_holo_light) that varies with configuration!!
+12-25 22:51:36.508 W/Resources( 1414): Preloaded drawable resource #0x10803ff (android:drawable/list_pressed_holo_light) that varies with configuration!!
+12-25 22:51:36.510 W/Resources( 1414): Preloaded drawable resource #0x10803fd (android:drawable/list_longpressed_holo_light) that varies with configuration!!
+12-25 22:51:36.511 W/Resources( 1414): Preloaded drawable resource #0x108041b (android:drawable/list_selector_background_transition_holo_light) that varies with configuration!!
+12-25 22:51:36.513 W/Resources( 1414): Preloaded drawable resource #0x10803f7 (android:drawable/list_focused_holo) that varies with configuration!!
+12-25 22:51:36.514 W/Resources( 1414): Preloaded drawable resource #0x10803b4 (android:drawable/item_background_holo_light) that varies with configuration!!
+12-25 22:51:36.518 W/Resources( 1414): Preloaded drawable resource #0x108027c (android:drawable/fastscroll_thumb_pressed_holo) that varies with configuration!!
+12-25 22:51:36.521 W/Resources( 1414): Preloaded drawable resource #0x108027a (android:drawable/fastscroll_thumb_default_holo) that varies with configuration!!
+12-25 22:51:36.522 W/Resources( 1414): Preloaded drawable resource #0x108027b (android:drawable/fastscroll_thumb_holo) that varies with configuration!!
+12-25 22:51:36.554 D/dalvikvm( 1414): GC_EXPLICIT freed 108K, 32% free 2813K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.559 W/Resources( 1414): Preloaded drawable resource #0x108027c (android:drawable/fastscroll_thumb_pressed_holo) that varies with configuration!!
+12-25 22:51:36.562 W/Resources( 1414): Preloaded drawable resource #0x108027a (android:drawable/fastscroll_thumb_default_holo) that varies with configuration!!
+12-25 22:51:36.608 D/dalvikvm( 1414): GC_EXPLICIT freed 79K, 32% free 2788K/4088K, paused 3ms+5ms, total 46ms
+12-25 22:51:36.614 W/Resources( 1414): Preloaded drawable resource #0x1080281 (android:drawable/fastscroll_track_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.617 W/Resources( 1414): Preloaded drawable resource #0x108027d (android:drawable/fastscroll_track_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.618 W/Resources( 1414): Preloaded drawable resource #0x108027f (android:drawable/fastscroll_track_holo_dark) that varies with configuration!!
+12-25 22:51:36.619 W/Resources( 1414): Preloaded drawable resource #0x1080281 (android:drawable/fastscroll_track_pressed_holo_dark) that varies with configuration!!
+12-25 22:51:36.621 W/Resources( 1414): Preloaded drawable resource #0x108027d (android:drawable/fastscroll_track_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.628 W/Resources( 1414): Preloaded drawable resource #0x1080276 (android:drawable/fastscroll_label_left_holo_dark) that varies with configuration!!
+12-25 22:51:36.661 D/dalvikvm( 1414): GC_EXPLICIT freed 8K, 30% free 2876K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.669 W/Resources( 1414): Preloaded drawable resource #0x1080278 (android:drawable/fastscroll_label_right_holo_dark) that varies with configuration!!
+12-25 22:51:36.708 D/dalvikvm( 1414): GC_EXPLICIT freed 89K, 30% free 2873K/4088K, paused 3ms+3ms, total 38ms
+12-25 22:51:36.712 W/Resources( 1414): Preloaded drawable resource #0x1080282 (android:drawable/fastscroll_track_pressed_holo_light) that varies with configuration!!
+12-25 22:51:36.714 W/Resources( 1414): Preloaded drawable resource #0x108027e (android:drawable/fastscroll_track_default_holo_light) that varies with configuration!!
+12-25 22:51:36.715 W/Resources( 1414): Preloaded drawable resource #0x1080280 (android:drawable/fastscroll_track_holo_light) that varies with configuration!!
+12-25 22:51:36.717 W/Resources( 1414): Preloaded drawable resource #0x1080282 (android:drawable/fastscroll_track_pressed_holo_light) that varies with configuration!!
+12-25 22:51:36.718 W/Resources( 1414): Preloaded drawable resource #0x108027e (android:drawable/fastscroll_track_default_holo_light) that varies with configuration!!
+12-25 22:51:36.725 W/Resources( 1414): Preloaded drawable resource #0x1080277 (android:drawable/fastscroll_label_left_holo_light) that varies with configuration!!
+12-25 22:51:36.758 D/dalvikvm( 1414): GC_EXPLICIT freed 92K, 30% free 2877K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:36.766 W/Resources( 1414): Preloaded drawable resource #0x1080279 (android:drawable/fastscroll_label_right_holo_light) that varies with configuration!!
+12-25 22:51:36.799 D/dalvikvm( 1414): GC_EXPLICIT freed 89K, 30% free 2873K/4088K, paused 3ms+3ms, total 33ms
+12-25 22:51:36.803 W/Resources( 1414): Preloaded drawable resource #0x108025b (android:drawable/editbox_dropdown_background_dark) that varies with configuration!!
+12-25 22:51:36.807 W/Resources( 1414): Preloaded drawable resource #0x1080662 (android:drawable/textfield_search_selected_holo_dark) that varies with configuration!!
+12-25 22:51:36.809 W/Resources( 1414): Preloaded drawable resource #0x1080656 (android:drawable/textfield_search_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.810 W/Resources( 1414): Preloaded drawable resource #0x1080664 (android:drawable/textfield_searchview_holo_dark) that varies with configuration!!
+12-25 22:51:36.813 W/Resources( 1414): Preloaded drawable resource #0x108065f (android:drawable/textfield_search_right_selected_holo_dark) that varies with configuration!!
+12-25 22:51:36.815 W/Resources( 1414): Preloaded drawable resource #0x108065d (android:drawable/textfield_search_right_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.815 W/Resources( 1414): Preloaded drawable resource #0x1080666 (android:drawable/textfield_searchview_right_holo_dark) that varies with configuration!!
+12-25 22:51:36.819 W/Resources( 1414): Preloaded drawable resource #0x1080663 (android:drawable/textfield_search_selected_holo_light) that varies with configuration!!
+12-25 22:51:36.821 W/Resources( 1414): Preloaded drawable resource #0x1080657 (android:drawable/textfield_search_default_holo_light) that varies with configuration!!
+12-25 22:51:36.822 W/Resources( 1414): Preloaded drawable resource #0x1080665 (android:drawable/textfield_searchview_holo_light) that varies with configuration!!
+12-25 22:51:36.825 W/Resources( 1414): Preloaded drawable resource #0x1080660 (android:drawable/textfield_search_right_selected_holo_light) that varies with configuration!!
+12-25 22:51:36.826 W/Resources( 1414): Preloaded drawable resource #0x108065e (android:drawable/textfield_search_right_default_holo_light) that varies with configuration!!
+12-25 22:51:36.827 W/Resources( 1414): Preloaded drawable resource #0x1080667 (android:drawable/textfield_searchview_right_holo_light) that varies with configuration!!
+12-25 22:51:36.829 W/Resources( 1414): Preloaded drawable resource #0x1080662 (android:drawable/textfield_search_selected_holo_dark) that varies with configuration!!
+12-25 22:51:36.831 W/Resources( 1414): Preloaded drawable resource #0x1080656 (android:drawable/textfield_search_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.833 W/Resources( 1414): Preloaded drawable resource #0x108065f (android:drawable/textfield_search_right_selected_holo_dark) that varies with configuration!!
+12-25 22:51:36.867 D/dalvikvm( 1414): GC_EXPLICIT freed 107K, 32% free 2819K/4088K, paused 4ms+3ms, total 34ms
+12-25 22:51:36.871 W/Resources( 1414): Preloaded drawable resource #0x108065d (android:drawable/textfield_search_right_default_holo_dark) that varies with configuration!!
+12-25 22:51:36.873 W/Resources( 1414): Preloaded drawable resource #0x1080663 (android:drawable/textfield_search_selected_holo_light) that varies with configuration!!
+12-25 22:51:36.875 W/Resources( 1414): Preloaded drawable resource #0x1080657 (android:drawable/textfield_search_default_holo_light) that varies with configuration!!
+12-25 22:51:36.877 W/Resources( 1414): Preloaded drawable resource #0x1080660 (android:drawable/textfield_search_right_selected_holo_light) that varies with configuration!!
+12-25 22:51:36.880 W/Resources( 1414): Preloaded drawable resource #0x108065e (android:drawable/textfield_search_right_default_holo_light) that varies with configuration!!
+12-25 22:51:36.883 W/Resources( 1414): Preloaded drawable resource #0x108062b (android:drawable/tab_unselected_holo) that varies with configuration!!
+12-25 22:51:36.885 W/Resources( 1414): Preloaded drawable resource #0x1080626 (android:drawable/tab_selected_holo) that varies with configuration!!
+12-25 22:51:36.887 W/Resources( 1414): Preloaded drawable resource #0x108062a (android:drawable/tab_unselected_focused_holo) that varies with configuration!!
+12-25 22:51:36.889 W/Resources( 1414): Preloaded drawable resource #0x1080625 (android:drawable/tab_selected_focused_holo) that varies with configuration!!
+12-25 22:51:36.891 W/Resources( 1414): Preloaded drawable resource #0x108062c (android:drawable/tab_unselected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.895 W/Resources( 1414): Preloaded drawable resource #0x1080627 (android:drawable/tab_selected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.897 W/Resources( 1414): Preloaded drawable resource #0x108062c (android:drawable/tab_unselected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.901 W/Resources( 1414): Preloaded drawable resource #0x1080627 (android:drawable/tab_selected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.902 W/Resources( 1414): Preloaded drawable resource #0x108061a (android:drawable/tab_indicator_holo) that varies with configuration!!
+12-25 22:51:36.904 W/Resources( 1414): Preloaded drawable resource #0x108062b (android:drawable/tab_unselected_holo) that varies with configuration!!
+12-25 22:51:36.906 W/Resources( 1414): Preloaded drawable resource #0x1080626 (android:drawable/tab_selected_holo) that varies with configuration!!
+12-25 22:51:36.908 W/Resources( 1414): Preloaded drawable resource #0x108062a (android:drawable/tab_unselected_focused_holo) that varies with configuration!!
+12-25 22:51:36.911 W/Resources( 1414): Preloaded drawable resource #0x1080625 (android:drawable/tab_selected_focused_holo) that varies with configuration!!
+12-25 22:51:36.913 W/Resources( 1414): Preloaded drawable resource #0x108062c (android:drawable/tab_unselected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.914 W/Resources( 1414): Preloaded drawable resource #0x1080627 (android:drawable/tab_selected_pressed_holo) that varies with configuration!!
+12-25 22:51:36.965 D/dalvikvm( 1414): GC_EXPLICIT freed 55K, 31% free 2838K/4088K, paused 3ms+3ms, total 34ms
+12-25 22:51:36.981 I/Zygote  ( 1414): ...preloaded 274 resources in 5042ms.
+12-25 22:51:37.010 D/dalvikvm( 1414): WAIT_FOR_CONCURRENT_GC blocked 1ms
+12-25 22:51:37.045 D/dalvikvm( 1414): GC_EXPLICIT freed 23K, 30% free 2867K/4088K, paused 3ms+3ms, total 35ms
+12-25 22:51:37.062 I/Zygote  ( 1414): ...preloaded 31 resources in 81ms.
+12-25 22:51:37.100 D/libEGL  ( 1414): loaded /system/lib/egl/libEGL_swiftshader.so
+12-25 22:51:37.181 D/libEGL  ( 1414): loaded /system/lib/egl/libGLESv1_CM_swiftshader.so
+12-25 22:51:37.187 D/libEGL  ( 1414): loaded /system/lib/egl/libGLESv2_swiftshader.so
+12-25 22:51:37.235 D/dalvikvm( 1414): GC_EXPLICIT freed 10K, 30% free 2864K/4088K, paused 3ms+5ms, total 42ms
+12-25 22:51:37.269 D/dalvikvm( 1414): GC_EXPLICIT freed 4K, 31% free 2860K/4088K, paused 3ms+3ms, total 32ms
+12-25 22:51:37.311 D/dalvikvm( 1414): GC_EXPLICIT freed <1K, 31% free 2860K/4088K, paused 3ms+6ms, total 42ms
+12-25 22:51:37.346 I/dalvikvm( 1414): System server process 2085 has been created
+12-25 22:51:37.370 I/Zygote  ( 1414): Accepting command socket connections
+12-25 22:51:37.747 I/SystemServer( 2085): Entered the Android system server!
+12-25 22:51:37.754 D/SensorService( 2085): nuSensorService starting...
+12-25 22:51:37.757 E/SensorService( 2085): couldn't load sensors module (No such file or directory)
+12-25 22:51:37.778 I/SystemServer( 2085): Waiting for installd to be ready.
+12-25 22:51:37.779 I/Installer( 2085): connecting...
+12-25 22:51:37.786 I/installd( 1417): new connection
+12-25 22:51:37.790 I/SystemServer( 2085): Enabled StrictMode logging for WM Looper
+12-25 22:51:37.794 I/SystemServer( 2085): Power Manager
+12-25 22:51:37.897 I/SystemServer( 2085): Activity Manager
+12-25 22:51:38.130 I/ActivityManager( 2085): Memory class: 96
+12-25 22:51:38.335 W/BatteryStatsImpl( 2085): Couldn't get kernel wake lock stats
+12-25 22:51:38.370 W/UsageStats( 2085): Usage stats version changed; dropping
+12-25 22:51:39.655 I/UiThread( 2085): Enabled StrictMode logging for UI thread
+12-25 22:51:39.689 I/IntentFirewall( 2085): Read new rules (A:0 B:0 S:0)
+12-25 22:51:39.734 I/ActivityManager( 2085): Enabled StrictMode logging for AThread's Looper
+12-25 22:51:39.735 I/SystemServer( 2085): Display Manager
+12-25 22:51:39.742 I/SystemServer( 2085): Telephony Registry
+12-25 22:51:39.778 I/DisplayManagerService( 2085): Display device added: DisplayDeviceInfo{"Built-in Screen": 720 x 1440, 60.000004 fps, density 320, 160.42105 x 159.72052 dpi, touch INTERNAL, rotation 0, type BUILT_IN, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+12-25 22:51:39.844 I/SystemServer( 2085): Scheduling Policy
+12-25 22:51:39.849 I/SystemServer( 2085): Package Manager
+12-25 22:51:39.930 D/dalvikvm( 2085): GC_CONCURRENT freed 214K, 9% free 3119K/3400K, paused 5ms+63ms, total 388ms
+12-25 22:51:40.400 D/SELinuxMMAC( 2085): Couldn't find install policy /data/security/mac_permissions.xml
+12-25 22:51:40.402 D/SELinuxMMAC( 2085): Using install policy file /system/etc/security/mac_permissions.xml
+12-25 22:51:40.638 D/dalvikvm( 2085): GC_CONCURRENT freed 361K, 14% free 3175K/3692K, paused 3ms+16ms, total 235ms
+12-25 22:51:40.639 D/dalvikvm( 2085): WAIT_FOR_CONCURRENT_GC blocked 34ms
+12-25 22:51:42.909 W/PackageManager( 2085): Running ENG build: no pre-dexopt!
+12-25 22:51:43.014 W/PackageManager( 2085): Library not found: /system/framework/com.android.future.usb.accessory.jar
+12-25 22:51:43.622 D/dalvikvm( 2085): GC_CONCURRENT freed 265K, 10% free 3339K/3692K, paused 4ms+17ms, total 158ms
+12-25 22:51:44.792 W/PackageParser( 2085): No actions in intent filter at /system/priv-app/Contacts.apk Binary XML file line #375
+12-25 22:51:45.210 W/PackageParser( 2085): No actions in intent filter at /system/priv-app/Dialer.apk Binary XML file line #162
+12-25 22:51:45.678 W/ResourceType( 2085): Failure getting entry for 0x7f050000 (t=4 e=0) in package 0 (error -75)
+12-25 22:51:45.760 D/dalvikvm( 2085): GC_CONCURRENT freed 124K, 5% free 3649K/3836K, paused 5ms+9ms, total 123ms
+12-25 22:51:47.381 D/dalvikvm( 2085): GC_CONCURRENT freed 220K, 7% free 3868K/4152K, paused 5ms+46ms, total 306ms
+12-25 22:51:50.319 D/dalvikvm( 2085): GC_CONCURRENT freed 209K, 7% free 4063K/4336K, paused 4ms+40ms, total 334ms
+12-25 22:51:51.332 D/PackageManager( 2085): No files in app dir /vendor/app
+12-25 22:51:51.351 W/PackageManager( 2085): Package com.android.camera desires unavailable shared library com.google.android.media.effects; ignoring!
+12-25 22:51:51.352 I/PackageManager( 2085): Time to scan packages: 8.442 seconds
+12-25 22:51:51.356 W/PackageManager( 2085): Not granting permission android.permission.GLOBAL_SEARCH to package com.android.quicksearchbox (protectionLevel=18 flags=0x8be45)
+12-25 22:51:51.418 W/PackageManager( 2085): Unknown permission com.android.smspush.WAPPUSH_MANAGER_BIND in package com.android.phone
+12-25 22:51:51.419 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.providers.calendar
+12-25 22:51:51.419 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl in package com.android.providers.calendar
+12-25 22:51:51.420 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.mail in package com.android.calendar
+12-25 22:51:51.445 W/PackageManager( 2085): Not granting permission android.permission.ACCESS_DOWNLOAD_MANAGER to package com.android.browser (protectionLevel=18 flags=0x9be45)
+12-25 22:51:51.445 W/PackageManager( 2085): Not granting permission android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS to package com.android.browser (protectionLevel=2 flags=0x9be45)
+12-25 22:51:51.447 W/PackageManager( 2085): Unknown permission android.permission.INSTALL_DRM in package com.android.mms
+12-25 22:51:51.462 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.settings
+12-25 22:51:51.516 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.ACCESS_GOOGLE_PASSWORD in package com.android.development
+12-25 22:51:51.516 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.development
+12-25 22:51:51.517 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.ALL_SERVICES in package com.android.development
+12-25 22:51:51.517 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.YouTubeUser in package com.android.development
+12-25 22:51:51.517 W/PackageManager( 2085): Not granting permission android.permission.DELETE_PACKAGES to package com.svox.pico (protectionLevel=18 flags=0x8be45)
+12-25 22:51:51.537 W/PackageManager( 2085): Not granting permission android.permission.DEVICE_POWER to package com.android.deskclock (protectionLevel=2 flags=0x48be45)
+12-25 22:51:51.928 D/dalvikvm( 2085): GC_CONCURRENT freed 355K, 10% free 4156K/4572K, paused 3ms+40ms, total 347ms
+12-25 22:51:52.536 D/dalvikvm( 2085): WAIT_FOR_CONCURRENT_GC blocked 1ms
+12-25 22:51:52.899 D/dalvikvm( 2085): GC_EXPLICIT freed 213K, 12% free 4036K/4584K, paused 65ms+16ms, total 362ms
+12-25 22:51:53.119 I/SystemServer( 2085): Entropy Mixer
+12-25 22:51:53.129 I/EntropyMixer( 2085): Writing entropy...
+12-25 22:51:53.225 I/SystemServer( 2085): User Service
+12-25 22:51:53.237 I/SystemServer( 2085): Account Manager
+12-25 22:51:53.465 I/SystemServer( 2085): Content Manager
+12-25 22:51:53.481 I/SystemServer( 2085): System Content Providers
+12-25 22:51:54.386 I/SystemServer( 2085): Lights Service
+12-25 22:51:54.396 I/SystemServer( 2085): Battery Service
+12-25 22:51:54.417 W/BatteryStatsImpl( 2085): Couldn't get kernel wake lock stats
+12-25 22:51:54.433 I/SystemServer( 2085): Vibrator Service
+12-25 22:51:54.453 I/SystemServer( 2085): Consumer IR Service
+12-25 22:51:54.454 E/ConsumerIrService( 2085): Can't open consumer IR HW Module, error: -2
+12-25 22:51:54.487 W/libsuspend( 2085): Error writing 'on' to /sys/power/state: Invalid argument
+12-25 22:51:54.502 E/libsuspend( 2085): Error opening /sys/power/autosleep: No such file or directory
+12-25 22:51:54.503 I/libsuspend( 2085): Selected wakeup count
+12-25 22:51:54.538 D/PermissionCache( 1413): checking android.permission.ACCESS_SURFACE_FLINGER for uid=1000 => granted (19811 us)
+12-25 22:51:54.551 W/ProcessCpuTracker( 2085): Skipping unknown process pid 2132
+12-25 22:51:55.098 D/SurfaceFlinger( 1413): Screen acquired, type=0 flinger=0x21da450
+12-25 22:51:55.098 D/SurfaceFlinger( 1413):  screen was previously acquired
+12-25 22:51:55.100 D/SurfaceControl( 2085): Excessive delay in unblankDisplay() while turning screen on: 586ms
+12-25 22:51:55.100 I/SystemServer( 2085): Alarm Manager
+12-25 22:51:55.142 I/SystemServer( 2085): Init Watchdog
+12-25 22:51:55.143 I/SystemServer( 2085): Input Manager
+12-25 22:51:55.144 I/InputManager( 2085): Initializing input manager, mUseDevInputEventForAudioJack=false
+12-25 22:51:55.214 I/SystemServer( 2085): Window Manager
+12-25 22:51:55.326 I/WindowManager( 2085): No existing display settings /data/system/display_settings.xml; starting empty
+12-25 22:51:56.634 I/WindowManager( 2085): No keyguard interface!
+12-25 22:51:56.885 D/dalvikvm( 2085): GC_CONCURRENT freed 232K, 9% free 4204K/4584K, paused 23ms+3ms, total 245ms
+12-25 22:51:56.926 I/InputManager( 2085): Starting input manager
+12-25 22:51:56.969 I/SystemServer( 2085): Bluetooth Manager Service
+12-25 22:51:57.002 E/EventHub( 2085): could not get driver version for /dev/input/mice, Not a typewriter
+12-25 22:51:57.016 D/BluetoothManagerService( 2085): Loading stored name and address
+12-25 22:51:57.022 D/BluetoothManagerService( 2085): Stored bluetooth Name=null,Address=null
+12-25 22:51:57.029 I/SystemServer( 2085): Input Method Service
+12-25 22:51:57.045 D/EventHub( 2085): No input device configuration file found for device 'QEMU Virtio Keyboard'.
+12-25 22:51:57.108 W/InputMethodManagerService( 2085): Couldn't create dir.: /data/system/inputmethod
+12-25 22:51:57.140 I/EventHub( 2085): New device: id=1, fd=87, path='/dev/input/event0', name='QEMU Virtio Keyboard', classes=0x3, configuration='', keyLayout='/system/usr/keylayout/Generic.kl', keyCharacterMap='/system/usr/keychars/Generic.kcm', builtinKeyboard=false, usingSuspendBlockIoctl=false, usingClockIoctl=true
+12-25 22:51:57.141 E/EventHub( 2085): could not get driver version for /dev/input/mouse0, Not a typewriter
+12-25 22:51:57.174 D/EventHub( 2085): No input device configuration file found for device 'QEMU Virtio Tablet'.
+12-25 22:51:57.175 I/EventHub( 2085): New device: id=2, fd=88, path='/dev/input/event1', name='QEMU Virtio Tablet', classes=0x4, configuration='', keyLayout='', keyCharacterMap='', builtinKeyboard=false, usingSuspendBlockIoctl=false, usingClockIoctl=true
+12-25 22:51:57.176 D/EventHub( 2085): No input device configuration file found for device 'gpio-keys'.
+12-25 22:51:57.208 W/EventHub( 2085): Unable to disable kernel key repeat for /dev/input/event2: Function not implemented
+12-25 22:51:57.216 I/EventHub( 2085): New device: id=3, fd=89, path='/dev/input/event2', name='gpio-keys', classes=0x1, configuration='', keyLayout='/system/usr/keylayout/Generic.kl', keyCharacterMap='/system/usr/keychars/Generic.kcm', builtinKeyboard=false, usingSuspendBlockIoctl=false, usingClockIoctl=true
+12-25 22:51:57.284 I/InputReader( 2085): Device added: id=-1, name='Virtual', sources=0x00000301
+12-25 22:51:57.287 I/InputReader( 2085): Device added: id=3, name='gpio-keys', sources=0x00000101
+12-25 22:51:57.302 I/InputReader( 2085):   Touch device 'QEMU Virtio Tablet' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-25 22:51:57.313 I/InputReader( 2085): Device added: id=2, name='QEMU Virtio Tablet', sources=0x00002002
+12-25 22:51:57.314 I/InputReader( 2085): Device added: id=1, name='QEMU Virtio Keyboard', sources=0x00000101
+12-25 22:51:57.579 I/SystemServer( 2085): Accessibility Manager
+12-25 22:51:57.605 I/ActivityManager( 2085): Config changes=1df8 {1.0 ?mcc?mnc en_US ldltr sw360dp w360dp h720dp 320dpi nrml long port ?uimode ?night -touch qwerty/v/v -nav/h s.2}
+12-25 22:51:57.615 I/InputReader( 2085): Reconfiguring input devices.  changes=0x00000004
+12-25 22:51:57.752 I/InputReader( 2085): Device reconfigured: id=2, name='QEMU Virtio Tablet', size 720x1440, orientation 0, mode 4, display id 0
+12-25 22:51:57.770 I/InputReader( 2085): Reconfiguring input devices.  changes=0x00000004
+12-25 22:51:57.772 I/ActivityManager( 2085): Config changes=400 {1.0 ?mcc?mnc en_US ldltr sw360dp w360dp h695dp 320dpi nrml long port ?uimode ?night -touch qwerty/v/v -nav/h s.3}
+12-25 22:51:57.788 I/SystemServer( 2085): Mount Service
+12-25 22:51:57.813 D/MountService( 2085): got storage path: /storage/sdcard description: USB storage primary: true removable: false emulated: false mtpReserve: 0 allowMassStorage: false maxFileSize: 0
+12-25 22:51:57.832 D/MountService( 2085): addVolumeLocked() StorageVolume:
+12-25 22:51:57.832 D/MountService( 2085):     mStorageId=0 mPath=/storage/sdcard mDescriptionId=17040664 mPrimary=true 
+12-25 22:51:57.832 D/MountService( 2085):     mRemovable=false mEmulated=false mMtpReserveSpace=0 
+12-25 22:51:57.832 D/MountService( 2085):     mAllowMassStorage=false mMaxFileSize=0 mOwner=null mUuid=null 
+12-25 22:51:57.832 D/MountService( 2085):     mUserLabel=null mState=null 
+12-25 22:51:57.898 I/SystemServer( 2085): LockSettingsService
+12-25 22:51:57.917 I/SystemServer( 2085): Device Policy
+12-25 22:51:57.944 I/SystemServer( 2085): Status Bar
+12-25 22:51:57.977 I/SystemServer( 2085): Clipboard Service
+12-25 22:51:57.992 I/SystemServer( 2085): NetworkManagement Service
+12-25 22:51:58.044 I/SystemServer( 2085): Text Service Manager Service
+12-25 22:51:58.097 W/MountService( 2085): getSecureContainerList() called when storage not mounted
+12-25 22:51:58.119 I/PackageManager( 2085): No secure containers on sdcard
+12-25 22:51:58.132 I/SystemServer( 2085): NetworkStats Service
+12-25 22:51:58.135 W/PackageManager( 2085): Not granting permission android.permission.GLOBAL_SEARCH to package com.android.quicksearchbox (protectionLevel=18 flags=0x8be45)
+12-25 22:51:58.181 W/PackageManager( 2085): Unknown permission com.android.smspush.WAPPUSH_MANAGER_BIND in package com.android.phone
+12-25 22:51:58.182 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.providers.calendar
+12-25 22:51:58.182 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.cl in package com.android.providers.calendar
+12-25 22:51:58.183 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.mail in package com.android.calendar
+12-25 22:51:58.183 W/PackageManager( 2085): Not granting permission android.permission.ACCESS_DOWNLOAD_MANAGER to package com.android.browser (protectionLevel=18 flags=0x9be45)
+12-25 22:51:58.183 W/PackageManager( 2085): Not granting permission android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS to package com.android.browser (protectionLevel=2 flags=0x9be45)
+12-25 22:51:58.209 W/PackageManager( 2085): Unknown permission android.permission.INSTALL_DRM in package com.android.mms
+12-25 22:51:58.212 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.settings
+12-25 22:51:58.215 I/SystemServer( 2085): NetworkPolicy Service
+12-25 22:51:58.263 I/SystemServer( 2085): Wi-Fi P2pService
+12-25 22:51:58.297 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.ACCESS_GOOGLE_PASSWORD in package com.android.development
+12-25 22:51:58.297 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH in package com.android.development
+12-25 22:51:58.297 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.ALL_SERVICES in package com.android.development
+12-25 22:51:58.297 W/PackageManager( 2085): Unknown permission com.google.android.googleapps.permission.GOOGLE_AUTH.YouTubeUser in package com.android.development
+12-25 22:51:58.298 W/PackageManager( 2085): Not granting permission android.permission.DELETE_PACKAGES to package com.svox.pico (protectionLevel=18 flags=0x8be45)
+12-25 22:51:58.300 W/PackageManager( 2085): Not granting permission android.permission.DEVICE_POWER to package com.android.deskclock (protectionLevel=2 flags=0x48be45)
+12-25 22:51:58.367 D/dalvikvm( 2085): GC_CONCURRENT freed 325K, 9% free 4354K/4752K, paused 5ms+12ms, total 110ms
+12-25 22:51:59.663 I/SystemServer( 2085): Wi-Fi Service
+12-25 22:52:00.693 I/SystemServer( 2085): Connectivity Service
+12-25 22:52:00.709 D/ConnectivityService( 2085): ConnectivityService starting up
+12-25 22:52:00.729 D/ConnectivityService( 2085): wifiOnly=true
+12-25 22:52:00.730 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 0
+12-25 22:52:00.730 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 2
+12-25 22:52:00.731 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 3
+12-25 22:52:00.731 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 5
+12-25 22:52:00.731 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 10
+12-25 22:52:00.731 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 11
+12-25 22:52:00.731 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 12
+12-25 22:52:00.732 D/ConnectivityService( 2085): networkAttributes - ignoring mobile as this dev is wifiOnly 14
+12-25 22:52:00.732 E/ConnectivityService( 2085): Ignoring protectedNetwork 10
+12-25 22:52:00.732 E/ConnectivityService( 2085): Ignoring protectedNetwork 11
+12-25 22:52:00.732 E/ConnectivityService( 2085): Ignoring protectedNetwork 12
+12-25 22:52:00.733 E/ConnectivityService( 2085): Ignoring protectedNetwork 14
+12-25 22:52:00.760 I/WifiService( 2085): WifiService starting up with Wi-Fi disabled
+12-25 22:52:00.818 D/WifiWatchdogStateMachine( 2085): Disabling poor network avoidance for wi-fi only device
+12-25 22:52:00.819 I/SystemServer( 2085): Network Service Discovery Service
+12-25 22:52:00.825 D/NsdService( 2085): Network service discovery enabled true
+12-25 22:52:00.954 I/SystemServer( 2085): UpdateLock Service
+12-25 22:52:01.491 I/SystemServer( 2085): Notification Manager
+12-25 22:52:01.500 D/dalvikvm( 2085): GC_CONCURRENT freed 322K, 9% free 4520K/4916K, paused 4ms+35ms, total 365ms
+12-25 22:52:01.511 I/SystemServer( 2085): Device Storage Monitor
+12-25 22:52:01.567 I/SystemServer( 2085): Location Manager
+12-25 22:52:01.586 I/SystemServer( 2085): Country Detector
+12-25 22:52:01.601 I/SystemServer( 2085): Search Service
+12-25 22:52:01.618 I/SystemServer( 2085): DropBox Service
+12-25 22:52:01.634 I/SystemServer( 2085): Wallpaper Service
+12-25 22:52:01.713 I/SystemServer( 2085): Audio Service
+12-25 22:52:02.207 I/MediaFocusControl( 2085):   Remote Control   registerMediaButtonIntent() for PendingIntent{41a4a288: PendingIntentRecord{41a4a250 android broadcastIntent}}
+12-25 22:52:02.636 I/SystemServer( 2085): Dock Observer
+12-25 22:52:02.637 W/DockObserver( 2085): This kernel does not have dock station support
+12-25 22:52:02.639 I/SystemServer( 2085): Wired Accessory Manager
+12-25 22:52:02.642 W/WiredAccessoryManager( 2085): This kernel does not have wired headset support
+12-25 22:52:02.642 W/WiredAccessoryManager( 2085): This kernel does not have usb audio support
+12-25 22:52:02.643 W/WiredAccessoryManager( 2085): This kernel does not have HDMI audio support
+12-25 22:52:02.643 I/SystemServer( 2085): USB Service
+12-25 22:52:02.653 I/SystemServer( 2085): Serial Service
+12-25 22:52:02.655 I/SystemServer( 2085): Twilight Service
+12-25 22:52:02.659 I/SystemServer( 2085): UI Mode Manager Service
+12-25 22:52:02.666 I/SystemServer( 2085): Backup Service
+12-25 22:52:02.719 V/BackupManagerService( 2085): Initializing package tracking
+12-25 22:52:02.721 V/BackupManagerService( 2085): No ancestral data
+12-25 22:52:02.726 V/BackupManagerService( 2085): addPackageParticipantsLocked: all
+12-25 22:52:02.727 I/BackupManagerService( 2085): Scheduling backup for new app com.android.calendar
+12-25 22:52:02.727 D/BackupManagerService( 2085): Now staging backup of com.android.calendar
+12-25 22:52:02.863 I/BackupManagerService( 2085): Scheduling backup for new app com.android.browser
+12-25 22:52:02.864 D/BackupManagerService( 2085): Now staging backup of com.android.browser
+12-25 22:52:02.897 I/BackupManagerService( 2085): Scheduling backup for new app com.android.providers.userdictionary
+12-25 22:52:02.897 D/BackupManagerService( 2085): Now staging backup of com.android.providers.userdictionary
+12-25 22:52:02.917 I/BackupManagerService( 2085): Scheduling backup for new app com.android.sharedstoragebackup
+12-25 22:52:02.917 D/BackupManagerService( 2085): Now staging backup of com.android.sharedstoragebackup
+12-25 22:52:02.941 I/BackupManagerService( 2085): Scheduling backup for new app android
+12-25 22:52:02.942 D/BackupManagerService( 2085): Now staging backup of android
+12-25 22:52:02.961 I/BackupManagerService( 2085): Scheduling backup for new app com.android.dialer
+12-25 22:52:02.962 D/BackupManagerService( 2085): Now staging backup of com.android.dialer
+12-25 22:52:02.985 I/BackupManagerService( 2085): Scheduling backup for new app com.android.providers.settings
+12-25 22:52:02.986 D/BackupManagerService( 2085): Now staging backup of com.android.providers.settings
+12-25 22:52:03.006 V/BackupManagerService( 2085): Starting with transport android/com.android.internal.backup.LocalTransport
+12-25 22:52:03.007 V/BackupManagerService( 2085): Found transports: 1
+12-25 22:52:03.008 I/BackupManagerService( 2085): Binding to transport host ComponentInfo{android/com.android.internal.backup.LocalTransportService}
+12-25 22:52:03.054 I/BackupManagerService( 2085): Found stale backup journal, scheduling
+12-25 22:52:03.069 I/BackupManagerService( 2085):   com.android.calendar
+12-25 22:52:03.069 I/BackupManagerService( 2085):   com.android.browser
+12-25 22:52:03.070 I/BackupManagerService( 2085):   com.android.providers.userdictionary
+12-25 22:52:03.070 I/BackupManagerService( 2085):   com.android.sharedstoragebackup
+12-25 22:52:03.092 I/BackupManagerService( 2085):   android
+12-25 22:52:03.093 I/BackupManagerService( 2085):   com.android.dialer
+12-25 22:52:03.094 I/BackupManagerService( 2085):   com.android.providers.settings
+12-25 22:52:03.096 I/BackupManagerService( 2085): Backup enabled => true
+12-25 22:52:03.126 I/SystemServer( 2085): AppWidget Service
+12-25 22:52:03.157 I/SystemServer( 2085): Recognition Service
+12-25 22:52:03.159 I/SystemServer( 2085): DiskStats Service
+12-25 22:52:03.174 I/SystemServer( 2085): SamplingProfiler Service
+12-25 22:52:03.213 I/SystemServer( 2085): NetworkTimeUpdateService
+12-25 22:52:03.214 I/SystemServer( 2085): CommonTimeManagementService
+12-25 22:52:03.245 I/SystemServer( 2085): CertBlacklister
+12-25 22:52:03.247 I/SystemServer( 2085): Dreams Service
+12-25 22:52:03.272 I/SystemServer( 2085): Assets Atlas Service
+12-25 22:52:03.290 I/SystemServer( 2085): IdleMaintenanceService
+12-25 22:52:03.295 I/SystemServer( 2085): Print Service
+12-25 22:52:03.323 D/Atlas   ( 2085): Loaded configuration: SliceMinArea (768x768) flags=0x2 count=24
+12-25 22:52:03.336 I/SystemServer( 2085): Media Router Service
+12-25 22:52:03.350 I/WindowManager( 2085): SAFE MODE not enabled
+12-25 22:52:03.361 D/dalvikvm( 2085): JIT started for system_server
+12-25 22:52:03.455 D/dalvikvm( 2085): GC_CONCURRENT freed 245K, 7% free 4737K/5056K, paused 5ms+17ms, total 371ms
+12-25 22:52:04.211 I/Zygote  ( 2085): Process: zygote socket opened
+12-25 22:52:04.286 I/ActivityManager( 2085): Start proc com.android.systemui for service com.android.keyguard/.KeyguardService: pid=2171 uid=10007 gids={50007, 1028, 1015, 1035, 3002, 3001}
+12-25 22:52:04.286 V/KeyguardServiceDelegate( 2085): *** Keyguard started
+12-25 22:52:04.286 V/KeyguardServiceDelegate( 2085): onSystemReady() called before keyguard service was ready
+12-25 22:52:04.779 I/ActivityManager( 2085): System now ready
+12-25 22:52:04.838 I/SystemServer( 2085): Making services ready
+12-25 22:52:05.067 D/NetworkManagementService( 2085): not enabling bandwidth control
+12-25 22:52:05.087 E/MountService( 2085): Boot-time mount failed (-1)
+12-25 22:52:05.139 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:05.140 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_INPUT 
+12-25 22:52:05.183 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:05.184 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_INPUT 
+12-25 22:52:05.223 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:05.224 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_OUTPUT 
+12-25 22:52:05.261 D/Atlas   ( 2085): Rendered atlas in 1406.94ms (75.21+1331.72ms)
+12-25 22:52:05.267 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:05.268 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_OUTPUT 
+12-25 22:52:05.310 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:05.311 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_FORWARD 
+12-25 22:52:05.351 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:05.352 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_FORWARD 
+12-25 22:52:05.357 W/SystemServer( 2085): ***********************************************
+12-25 22:52:05.405 F/SystemServer( 2085): BOOT FAILURE making Network Managment Service ready
+12-25 22:52:05.405 F/SystemServer( 2085): java.lang.IllegalStateException: command '1 firewall disable' failed with '400 1 Firewall command failed'
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.setFirewallEnabled(NetworkManagementService.java:1617)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.prepareNativeDaemon(NetworkManagementService.java:401)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.systemReady(NetworkManagementService.java:224)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.ServerThread$2.run(SystemServer.java:961)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.am.ActivityManagerService.systemReady(ActivityManagerService.java:9363)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.ServerThread.initAndLoop(SystemServer.java:938)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.SystemServer.main(SystemServer.java:1179)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at java.lang.reflect.Method.invokeNative(Native Method)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at java.lang.reflect.Method.invoke(Method.java:515)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:779)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:595)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at dalvik.system.NativeStart.main(Native Method)
+12-25 22:52:05.405 F/SystemServer( 2085): Caused by: com.android.server.NativeDaemonConnector$NativeDaemonFailureException: command '1 firewall disable' failed with '400 1 Firewall command failed'
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.execute(NativeDaemonConnector.java:391)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.executeForList(NativeDaemonConnector.java:327)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.execute(NativeDaemonConnector.java:292)
+12-25 22:52:05.405 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.setFirewallEnabled(NetworkManagementService.java:1614)
+12-25 22:52:05.405 F/SystemServer( 2085): 	... 11 more
+12-25 22:52:05.979 W/NetworkStats( 2085): bandwidth controls disabled, unable to track stats
+12-25 22:52:05.979 W/NetworkPolicy( 2085): bandwidth controls disabled, unable to enforce policy
+12-25 22:52:06.271 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:06.272 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_INPUT 
+12-25 22:52:06.311 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:06.313 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_INPUT 
+12-25 22:52:06.351 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:06.352 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_OUTPUT 
+12-25 22:52:06.387 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:06.388 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_OUTPUT 
+12-25 22:52:06.427 I/iptables( 1410): iptables terminated by exit(3)
+12-25 22:52:06.428 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/iptables -F fw_FORWARD 
+12-25 22:52:06.470 I/ip6tables( 1410): ip6tables terminated by exit(3)
+12-25 22:52:06.471 E/Netd    ( 1410): exec() res=0, status=768 for /system/bin/ip6tables -F fw_FORWARD 
+12-25 22:52:06.479 W/SystemServer( 2085): ***********************************************
+12-25 22:52:06.507 F/SystemServer( 2085): BOOT FAILURE making Connectivity Service ready
+12-25 22:52:06.507 F/SystemServer( 2085): java.lang.IllegalStateException: command '2 firewall disable' failed with '400 2 Firewall command failed'
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.setFirewallEnabled(NetworkManagementService.java:1617)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.ConnectivityService.setLockdownTracker(ConnectivityService.java:3893)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.ConnectivityService.updateLockdownVpn(ConnectivityService.java:3868)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.ConnectivityService.systemReady(ConnectivityService.java:2220)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.ServerThread$2.run(SystemServer.java:976)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.am.ActivityManagerService.systemReady(ActivityManagerService.java:9363)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.ServerThread.initAndLoop(SystemServer.java:938)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.SystemServer.main(SystemServer.java:1179)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at java.lang.reflect.Method.invokeNative(Native Method)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at java.lang.reflect.Method.invoke(Method.java:515)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:779)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:595)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at dalvik.system.NativeStart.main(Native Method)
+12-25 22:52:06.507 F/SystemServer( 2085): Caused by: com.android.server.NativeDaemonConnector$NativeDaemonFailureException: command '2 firewall disable' failed with '400 2 Firewall command failed'
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.execute(NativeDaemonConnector.java:391)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.executeForList(NativeDaemonConnector.java:327)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.NativeDaemonConnector.execute(NativeDaemonConnector.java:292)
+12-25 22:52:06.507 F/SystemServer( 2085): 	at com.android.server.NetworkManagementService.setFirewallEnabled(NetworkManagementService.java:1614)
+12-25 22:52:06.507 F/SystemServer( 2085): 	... 12 more
+12-25 22:52:06.624 I/ActivityManager( 2085): Config changes=200 {1.0 ?mcc?mnc en_US ldltr sw360dp w360dp h695dp 320dpi nrml long port -touch qwerty/v/v -nav/h s.4}
+12-25 22:52:06.676 W/RecognitionManagerService( 2085): no available voice recognition services found for user 0
+12-25 22:52:06.717 D/dalvikvm( 2085): GC_CONCURRENT freed 367K, 9% free 4881K/5320K, paused 9ms+6ms, total 228ms
+12-25 22:52:06.717 D/dalvikvm( 2085): WAIT_FOR_CONCURRENT_GC blocked 11ms
+12-25 22:52:06.994 E/SoundPool( 2171): error loading /system/media/audio/ui/Lock.ogg
+12-25 22:52:06.994 W/KeyguardViewMediator( 2171): failed to load lock sound from /system/media/audio/ui/Lock.ogg
+12-25 22:52:07.022 E/SoundPool( 2171): error loading /system/media/audio/ui/Unlock.ogg
+12-25 22:52:07.023 W/KeyguardViewMediator( 2171): failed to load unlock sound from /system/media/audio/ui/Unlock.ogg
+12-25 22:52:07.041 V/KeyguardService( 2171): onCreate()
+12-25 22:52:07.437 D/SystemUIService( 2171): loading: class com.android.systemui.recent.Recents
+12-25 22:52:07.438 D/SystemUIService( 2171): running: com.android.systemui.recent.Recents@4194aa20
+12-25 22:52:07.438 D/SystemUIService( 2171): loading: class com.android.systemui.statusbar.SystemBars
+12-25 22:52:07.438 D/SystemUIService( 2171): running: com.android.systemui.statusbar.SystemBars@4194b008
+12-25 22:52:07.463 D/SystemUIService( 2171): loading: class com.android.systemui.usb.StorageNotification
+12-25 22:52:07.463 D/SystemUIService( 2171): running: com.android.systemui.usb.StorageNotification@4194d588
+12-25 22:52:07.490 D/SystemUIService( 2171): loading: class com.android.systemui.power.PowerUI
+12-25 22:52:07.491 D/SystemUIService( 2171): running: com.android.systemui.power.PowerUI@4194ec28
+12-25 22:52:07.506 D/SystemUIService( 2171): loading: class com.android.systemui.media.RingtonePlayer
+12-25 22:52:07.509 D/SystemUIService( 2171): running: com.android.systemui.media.RingtonePlayer@4194fb38
+12-25 22:52:07.515 D/SystemUIService( 2171): loading: class com.android.systemui.settings.SettingsUI
+12-25 22:52:07.517 D/SystemUIService( 2171): running: com.android.systemui.settings.SettingsUI@41950e68
+12-25 22:52:07.612 W/InputMethodManagerService( 2085): Ignoring setImeWindowStatus of uid 1000 token: null
+12-25 22:52:08.099 I/ActivityManager( 2085): Start proc com.android.inputmethod.latin for service com.android.inputmethod.latin/.LatinIME: pid=2225 uid=10029 gids={50029, 1028, 1015}
+12-25 22:52:08.100 V/InputMethodManagerService( 2085): Adding window token: android.os.Binder@41b09ca8
+12-25 22:52:08.159 I/StatusBarManagerService( 2085): registerStatusBar bar=com.android.internal.statusbar.IStatusBar$Stub$Proxy@41a99270
+12-25 22:52:08.206 D/PhoneStatusBar( 2171): mSettingsPanelGravity = 55
+12-25 22:52:08.250 W/GpsLocationProvider( 2085): Could not open GPS configuration file /etc/gps.conf
+12-25 22:52:08.268 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.299 D/dalvikvm( 2171): GC_CONCURRENT freed 314K, 12% free 2968K/3344K, paused 62ms+61ms, total 599ms
+12-25 22:52:08.300 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.301 W/LocationManagerService( 2085): no network location provider found
+12-25 22:52:08.302 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.672 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.673 E/LocationManagerService( 2085): no geocoder provider found
+12-25 22:52:08.679 E/FlpHardwareProvider( 2085): Error hw_get_module 'flp': -2
+12-25 22:52:08.681 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.682 E/LocationManagerService( 2085): No FusedProvider found.
+12-25 22:52:08.682 E/FlpHardwareProvider( 2085): Error hw_get_module 'flp': -2
+12-25 22:52:08.705 W/ServiceWatcher( 2085): com.google.android.location not found
+12-25 22:52:08.723 E/LocationManagerService( 2085): no geofence provider found
+12-25 22:52:08.811 I/ActivityManager( 2085): Start proc com.android.settings for broadcast com.android.settings/.widget.SettingsAppWidgetProvider: pid=2238 uid=1000 gids={41000, 1028, 1015, 3002, 3001, 3003}
+12-25 22:52:08.853 I/CommonTimeManagementService( 2085): No common time service detected on this platform.  Common time services will be unavailable.
+12-25 22:52:08.863 I/InputReader( 2085): Reconfiguring input devices.  changes=0x00000020
+12-25 22:52:09.013 I/ActivityManager( 2085): Start proc com.android.phone for added application com.android.phone: pid=2246 uid=1001 gids={41001, 3002, 3001, 3003, 1028, 1015}
+12-25 22:52:09.017 I/InputReader( 2085): Reconfiguring input devices.  changes=0x00000010
+12-25 22:52:09.089 I/ActivityManager( 2085): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 cmp=com.android.launcher/com.android.launcher2.Launcher} from pid 0
+12-25 22:52:09.291 I/ActivityManager( 2085): Start proc com.android.launcher for activity com.android.launcher/com.android.launcher2.Launcher: pid=2264 uid=10008 gids={50008}
+12-25 22:52:09.313 I/SystemServer( 2085): Enabled StrictMode for system server main thread.
+12-25 22:52:09.781 D/dalvikvm( 2085): GC_CONCURRENT freed 322K, 8% free 5021K/5416K, paused 41ms+183ms, total 849ms
+12-25 22:52:10.989 I/Choreographer( 2085): Skipped 409 frames!  The application may be doing too much work on its main thread.
+12-25 22:52:11.119 W/InputMethodManagerService( 2085): Focus gain on non-focused client android.view.inputmethod.InputMethodManager$1@419a74d8 (uid=1000 pid=2085)
+12-25 22:52:11.178 V/KeyguardServiceDelegate( 2085): *** Keyguard connected (yay!)
+12-25 22:52:11.289 I/LatinIME( 2225): Hardware accelerated drawing: true
+12-25 22:52:11.471 D/dalvikvm( 2171): GC_FOR_ALLOC freed 42K, 6% free 3310K/3496K, paused 313ms, total 315ms
+12-25 22:52:11.577 I/dalvikvm-heap( 2171): Grow heap (frag case) to 4.368MB for 1127536-byte allocation
+12-25 22:52:11.788 D/dalvikvm( 2171): GC_FOR_ALLOC freed 4K, 5% free 4407K/4600K, paused 211ms, total 211ms
+12-25 22:52:11.881 D/dalvikvm( 2171): GC_CONCURRENT freed <1K, 5% free 4412K/4600K, paused 7ms+4ms, total 93ms
+12-25 22:52:12.297 D/BluetoothManagerService( 2085): Message: 300
+12-25 22:52:12.297 D/BluetoothManagerService( 2085): MESSAGE_USER_SWITCHED
+12-25 22:52:14.397 D/dalvikvm( 2085): GC_CONCURRENT freed 401K, 9% free 5041K/5516K, paused 6ms+56ms, total 627ms
+12-25 22:52:14.627 I/ActivityManager( 2085): Start proc com.android.printspooler for service com.android.printspooler/.PrintSpoolerService: pid=2289 uid=10039 gids={50039}
+12-25 22:52:15.385 I/MediaFocusControl( 2085):   Remote Control   registerMediaButtonIntent() for PendingIntent{41a56900: PendingIntentRecord{41a4a250 android broadcastIntent}}
+12-25 22:52:15.654 W/InputAttributes( 2225): No editor info for this field. Bug?
+12-25 22:52:16.135 V/BackupManagerService( 2085): Connected to transport ComponentInfo{android/com.android.internal.backup.LocalTransportService}
+12-25 22:52:16.162 V/BackupManagerService( 2085): Registering transport android/com.android.internal.backup.LocalTransportService::android/com.android.internal.backup.LocalTransport = com.android.internal.backup.LocalTransport@41b61d20
+12-25 22:52:16.234 I/ResourceUtils( 2225): Found default value: resource=keypress_vibration_durations build=[HARDWARE=backdroid MODEL=sdk BRAND=generic MANUFACTURER=unknown] default=-1
+12-25 22:52:16.248 I/ResourceUtils( 2225): Found default value: resource=keypress_volumes build=[HARDWARE=backdroid MODEL=sdk BRAND=generic MANUFACTURER=unknown] default=-1.0f
+12-25 22:52:16.476 D/BluetoothManagerService( 2085): Message: 20
+12-25 22:52:16.477 D/BluetoothManagerService( 2085): Added callback: android.bluetooth.IBluetoothManagerCallback$Stub$Proxy@41b083e0:true
+12-25 22:52:16.511 D/BluetoothAdapter( 2171): 1100155376: getState() :  mService = null. Returning STATE_OFF
+12-25 22:52:16.511 D/BluetoothAdapter( 2171): 1100155376: getState() :  mService = null. Returning STATE_OFF
+12-25 22:52:16.843 I/PrintSpoolerService( 2289): No existing print spooler state.
+12-25 22:52:16.863 I/ActivityManager( 2085): Start proc android.process.acore for content provider com.android.providers.userdictionary/.UserDictionaryProvider: pid=2312 uid=10002 gids={50002, 3003, 1028, 1015}
+12-25 22:52:17.043 I/LatinIME:LogUtils( 2225): Dictionary info: dictionary = userunigram.en_US.dict ; version = ? ; date = ?
+12-25 22:52:17.332 D/dalvikvm( 2225): GC_CONCURRENT freed 199K, 8% free 3075K/3340K, paused 5ms+61ms, total 604ms
+12-25 22:52:18.200 D/dalvikvm( 2171): GC_CONCURRENT freed 265K, 7% free 4568K/4896K, paused 14ms+59ms, total 339ms
+12-25 22:52:18.371 I/LatinIME:LogUtils( 2225): Dictionary info: dictionary = main:en ; version = 42 ; date = 1381226429
+12-25 22:52:18.795 D/BluetoothAdapter( 2171): 1100155376: getState() :  mService = null. Returning STATE_OFF
+12-25 22:52:18.949 I/PackageManager( 2085): Adding preferred activity ComponentInfo{com.android.mms/com.android.mms.ui.ComposeMessageActivity} for user 0 :
+12-25 22:52:18.949 I/PackageManager( 2085):   Action: "android.intent.action.SENDTO"
+12-25 22:52:18.949 I/PackageManager( 2085):   Category: "android.intent.category.DEFAULT"
+12-25 22:52:18.950 I/PackageManager( 2085):   Scheme: "sms"
+12-25 22:52:19.216 I/PackageManager( 2085): Adding preferred activity ComponentInfo{com.android.mms/com.android.mms.ui.ComposeMessageActivity} for user 0 :
+12-25 22:52:19.216 I/PackageManager( 2085):   Action: "android.intent.action.SENDTO"
+12-25 22:52:19.216 I/PackageManager( 2085):   Category: "android.intent.category.DEFAULT"
+12-25 22:52:19.216 I/PackageManager( 2085):   Scheme: "smsto"
+12-25 22:52:19.368 I/PackageManager( 2085): Adding preferred activity ComponentInfo{com.android.mms/com.android.mms.ui.ComposeMessageActivity} for user 0 :
+12-25 22:52:19.369 I/PackageManager( 2085):   Action: "android.intent.action.SENDTO"
+12-25 22:52:19.369 I/PackageManager( 2085):   Category: "android.intent.category.DEFAULT"
+12-25 22:52:19.369 I/PackageManager( 2085):   Scheme: "mms"
+12-25 22:52:19.840 W/dalvikvm( 2264): threadid=2: spin on suspend #1 threadid=12 (pcf=0)
+12-25 22:52:19.846 D/dalvikvm( 2264): Temporarily moving tid 2318 to fg (was 0)
+12-25 22:52:19.847 D/dalvikvm( 2264): Temporarily raised priority on tid 2318 (10 -> 0)
+12-25 22:52:19.920 W/dalvikvm( 2264): threadid=2: spin on suspend resolved in 1081 msec
+12-25 22:52:19.921 D/dalvikvm( 2264): Restored policy of 2318 to 0
+12-25 22:52:19.921 D/dalvikvm( 2264): Restored priority on 2318 to 10
+12-25 22:52:20.426 D/dalvikvm( 2264): GC_CONCURRENT freed 202K, 8% free 3151K/3420K, paused 1117ms+57ms, total 1589ms
+12-25 22:52:20.556 D/dalvikvm( 2312): GC_CONCURRENT freed 174K, 8% free 3091K/3332K, paused 5ms+50ms, total 500ms
+12-25 22:52:20.689 I/PackageManager( 2085): Adding preferred activity ComponentInfo{com.android.mms/com.android.mms.ui.ComposeMessageActivity} for user 0 :
+12-25 22:52:20.689 I/PackageManager( 2085):   Action: "android.intent.action.SENDTO"
+12-25 22:52:20.689 I/PackageManager( 2085):   Category: "android.intent.category.DEFAULT"
+12-25 22:52:20.690 I/PackageManager( 2085):   Scheme: "mmsto"
+12-25 22:52:21.758 I/LatinIME:LogUtils( 2225): Dictionary info: dictionary = personalization.en_US.dict ; version = ? ; date = 1798237882
+12-25 22:52:21.773 I/LatinIME:LogUtils( 2225): Dictionary info: dictionary = UserHistoryDictionary.en_US.dic ; version = ? ; date = 1798237882
+12-25 22:52:21.803 I/LatinIME:LogUtils( 2225): Dictionary info: dictionary = PersonalizationPredictionDictio ; version = ? ; date = 1798237882
+12-25 22:52:21.916 D/BluetoothManagerService( 2085): Message: 20
+12-25 22:52:21.957 D/BluetoothManagerService( 2085): Added callback: android.bluetooth.IBluetoothManagerCallback$Stub$Proxy@41b2ce70:true
+12-25 22:52:21.982 D/PhoneStatusBar( 2171): disable: < expand icons alerts ticker system_info back home recent clock search >
+12-25 22:52:22.173 D/dalvikvm( 2246): GC_CONCURRENT freed 179K, 8% free 3101K/3344K, paused 5ms+36ms, total 591ms
+12-25 22:52:23.539 D/AndroidRuntime( 2348): 
+12-25 22:52:23.539 D/AndroidRuntime( 2348): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-25 22:52:23.545 D/AndroidRuntime( 2348): CheckJNI is OFF
+12-25 22:52:23.613 D/dalvikvm( 2348): Trying to load lib libjavacore.so 0x0
+12-25 22:52:23.621 D/dalvikvm( 2348): Added shared lib libjavacore.so 0x0
+12-25 22:52:23.637 D/dalvikvm( 2348): Trying to load lib libnativehelper.so 0x0
+12-25 22:52:23.638 D/dalvikvm( 2348): Added shared lib libnativehelper.so 0x0
+12-25 22:52:23.638 D/dalvikvm( 2348): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-25 22:52:23.740 E/cutils-trace( 2348): Error opening trace file: No such file or directory (2)
+12-25 22:52:23.821 D/dalvikvm( 2348): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-25 22:52:24.158 D/dalvikvm( 2085): GC_CONCURRENT freed 389K, 9% free 5102K/5580K, paused 841ms+121ms, total 2158ms
+12-25 22:52:24.469 W/SchedPolicy( 2085): add_tid_to_cgroup failed to write '2289' (Permission denied); policy=0
+12-25 22:52:24.470 W/ActivityManager( 2085): Failed setting process group of 2289 to 0
+12-25 22:52:24.478 W/System.err( 2085): java.lang.SecurityException: No permission to set to given group
+12-25 22:52:24.508 W/System.err( 2085): 	at android.os.Process.setProcessGroup(Native Method)
+12-25 22:52:24.509 W/System.err( 2085): 	at com.android.server.am.ActivityManagerService.applyOomAdjLocked(ActivityManagerService.java:15276)
+12-25 22:52:24.509 W/System.err( 2085): 	at com.android.server.am.ActivityManagerService.updateOomAdjLocked(ActivityManagerService.java:15362)
+12-25 22:52:24.509 W/System.err( 2085): 	at com.android.server.am.ActivityManagerService.updateOomAdjLocked(ActivityManagerService.java:15387)
+12-25 22:52:24.510 W/System.err( 2085): 	at com.android.server.am.ActivityManagerService.updateOomAdjLocked(ActivityManagerService.java:15371)
+12-25 22:52:24.510 W/System.err( 2085): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:1708)
+12-25 22:52:24.510 W/System.err( 2085): 	at com.android.server.am.ActiveServices.unbindServiceLocked(ActiveServices.java:860)
+12-25 22:52:24.510 W/System.err( 2085): 	at com.android.server.am.ActivityManagerService.unbindService(ActivityManagerService.java:12771)
+12-25 22:52:24.511 W/System.err( 2085): 	at android.app.ContextImpl.unbindService(ContextImpl.java:1598)
+12-25 22:52:24.552 D/dalvikvm( 2264): GC_CONCURRENT freed 53K, 4% free 3497K/3616K, paused 7ms+137ms, total 524ms
+12-25 22:52:24.555 E/memtrack( 2348): Couldn't load memtrack module (No such file or directory)
+12-25 22:52:24.556 E/android.os.Debug( 2348): failed to load memtrack module: -2
+12-25 22:52:24.598 W/System.err( 2085): 	at com.android.server.print.RemotePrintSpooler.unbindLocked(RemotePrintSpooler.java:400)
+12-25 22:52:24.598 W/System.err( 2085): 	at com.android.server.print.RemotePrintSpooler.onAllPrintJobsHandled(RemotePrintSpooler.java:339)
+12-25 22:52:24.598 W/System.err( 2085): 	at com.android.server.print.RemotePrintSpooler.access$700(RemotePrintSpooler.java:52)
+12-25 22:52:24.601 W/System.err( 2085): 	at com.android.server.print.RemotePrintSpooler$PrintSpoolerClient.onAllPrintJobsHandled(RemotePrintSpooler.java:614)
+12-25 22:52:24.603 W/System.err( 2085): 	at android.print.IPrintSpoolerClient$Stub.onTransact(IPrintSpoolerClient.java:79)
+12-25 22:52:24.606 W/System.err( 2085): 	at android.os.Binder.execTransact(Binder.java:404)
+12-25 22:52:24.608 W/System.err( 2085): 	at dalvik.system.NativeStart.run(Native Method)
+12-25 22:52:24.931 D/AndroidRuntime( 2348): Calling main entry com.android.commands.svc.Svc
+12-25 22:52:25.514 D/BluetoothAdapter( 2171): 1100155376: getState() :  mService = null. Returning STATE_OFF
+12-25 22:52:25.514 D/BluetoothAdapter( 2171): 1100155376: getState() :  mService = null. Returning STATE_OFF
+12-25 22:52:25.570 D/PhoneStatusBar( 2171): heads up is disabled
+12-25 22:52:25.611 I/Choreographer( 2171): Skipped 755 frames!  The application may be doing too much work on its main thread.
+12-25 22:52:26.746 D/dalvikvm( 2171): GC_CONCURRENT freed 145K, 5% free 4986K/5200K, paused 23ms+28ms, total 256ms
+12-25 22:52:27.102 D/dalvikvm( 2085): GC_CONCURRENT freed 493K, 10% free 5160K/5728K, paused 62ms+75ms, total 641ms
+12-25 22:52:27.413 D/AndroidRuntime( 2348): Shutting down VM
+12-25 22:52:27.428 D/dalvikvm( 2348): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 1ms+0ms, total 9ms
+12-25 22:52:28.210 I/FusedLocation( 2085): engine stopped (com.android.location.fused)
+12-25 22:52:28.210 I/FusedLocation( 2085): engine started (com.android.location.fused)
+12-25 22:52:28.241 I/FusedLocation( 2085): engine started (com.android.location.fused)
+12-25 22:52:28.835 D/AndroidRuntime( 2360): 
+12-25 22:52:28.835 D/AndroidRuntime( 2360): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+12-25 22:52:28.842 D/AndroidRuntime( 2360): CheckJNI is OFF
+12-25 22:52:28.904 D/dalvikvm( 2360): Trying to load lib libjavacore.so 0x0
+12-25 22:52:28.911 D/dalvikvm( 2360): Added shared lib libjavacore.so 0x0
+12-25 22:52:28.924 D/dalvikvm( 2360): Trying to load lib libnativehelper.so 0x0
+12-25 22:52:28.925 D/dalvikvm( 2360): Added shared lib libnativehelper.so 0x0
+12-25 22:52:28.925 D/dalvikvm( 2360): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+12-25 22:52:29.017 E/cutils-trace( 2360): Error opening trace file: No such file or directory (2)
+12-25 22:52:29.096 D/dalvikvm( 2360): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+12-25 22:52:29.765 E/memtrack( 2360): Couldn't load memtrack module (No such file or directory)
+12-25 22:52:29.766 E/android.os.Debug( 2360): failed to load memtrack module: -2
+12-25 22:52:30.133 D/BluetoothManagerService( 2085): Message: 30
+12-25 22:52:30.187 D/AndroidRuntime( 2360): Calling main entry com.android.commands.settings.SettingsCmd
+12-25 22:52:30.226 E/BluetoothHeadset( 2246): Could not bind to Bluetooth Headset Service with Intent { act=android.bluetooth.IBluetoothHeadset }
+12-25 22:52:30.782 I/audio_hw_backdroid( 1416): BackDroid null/PCM primary audio HAL opened
+12-25 22:52:30.783 I/AudioFlinger( 1416): loadHwModule() Loaded primary audio interface from BackDroid Null Primary Audio HAL (audio) handle 1
+12-25 22:52:30.853 D/AndroidRuntime( 2360): Shutting down VM
+12-25 22:52:30.880 D/dalvikvm( 2360): GC_CONCURRENT freed 96K, 15% free 562K/660K, paused 5ms+1ms, total 23ms
+12-25 22:52:30.905 I/AudioFlinger( 1416): HAL output buffer size 1024 frames, normal mix buffer size 1024 frames
+12-25 22:52:31.079 I/AudioMixer( 1416): found effect "Multichannel Downmix To Stereo" from The Android Open Source Project
+12-25 22:52:31.095 I/AudioFlinger( 1416): Using module 1 has the primary audio interface
+12-25 22:52:31.105 I/AudioFlinger( 1416): AudioFlinger's thread 0xf647a008 ready to run

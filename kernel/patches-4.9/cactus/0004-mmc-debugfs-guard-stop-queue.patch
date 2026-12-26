@@ -1,0 +1,42 @@
+--- a/drivers/mmc/core/debugfs.c
++++ b/drivers/mmc/core/debugfs.c
+@@ -383,15 +383,19 @@
+ #ifdef CONFIG_MTK_EMMC_CQ_SUPPORT
+ 	cmdq_en = card->ext_csd.cmdq_mode_en;
+ 	if (cmdq_en) {
++#ifdef CONFIG_MMC_FFU
+ 		atomic_set(&card->host->stop_queue, 1);
++#endif
+ 		mmc_wait_cmdq_empty(card->host);
+ 		mmc_get_card(card);
+ 
+ 		err = mmc_blk_cmdq_switch(card, 0);
+ 		if (err) {
+ 			pr_err("FFU: %s: disable cmdq error %d\n",
+ 				mmc_hostname(card->host), err);
++#ifdef CONFIG_MMC_FFU
+ 			atomic_set(&card->host->stop_queue, 0);
++#endif
+ 			mmc_put_card(card);
+ 			goto out_free;
+ 		}
+@@ -454,7 +458,9 @@
+ 		if (err)
+ 			pr_err("FFU: %s: enable cmdq error %d\n",
+ 				mmc_hostname(card->host), err);
++#ifdef CONFIG_MMC_FFU
+ 		atomic_set(&card->host->stop_queue, 0);
++#endif
+ 	}
+ 	#endif
+ //BUG343232,zhaobeilong@wt,20180505,disable cmdq when send vendor cmd,end
+@@ -471,7 +477,9 @@
+ 		if (err)
+ 			pr_err("FFU: %s: enable cmdq error %d\n",
+ 				mmc_hostname(card->host), err);
++#ifdef CONFIG_MMC_FFU
+ 		atomic_set(&card->host->stop_queue, 0);
++#endif
+     }
+ #endif
+ //BUG343232,zhaobeilong@wt,20180505,disable cmdq when send vendor cmd,end

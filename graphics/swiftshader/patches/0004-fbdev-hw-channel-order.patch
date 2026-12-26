@@ -1,0 +1,66 @@
+--- a/src/Main/FrameBufferAndroid.cpp
++++ b/src/Main/FrameBufferAndroid.cpp
+@@ -18,9 +18,41 @@
+ 
+ #include <system/window.h>
+ #include <cutils/log.h>
++#include <fcntl.h>
++#include <linux/fb.h>
++#include <sys/ioctl.h>
++#include <unistd.h>
+ 
+ namespace sw
+ {
++	static bool isHardwareFbBgra()
++	{
++		static int cached = -1;
++		if(cached >= 0)
++		{
++			return cached != 0;
++		}
++		cached = 0;
++		const char *const paths[] = { "/dev/graphics/fb0", "/dev/fb0", nullptr };
++		for(int i = 0; paths[i]; i++)
++		{
++			int fd = open(paths[i], O_RDONLY, 0);
++			if(fd >= 0)
++			{
++				struct fb_var_screeninfo info;
++				if(ioctl(fd, FBIOGET_VSCREENINFO, &info) == 0 &&
++				   info.bits_per_pixel == 32 &&
++				   info.red.offset == 16 && info.blue.offset == 0)
++				{
++					cached = 1;
++				}
++				close(fd);
++				break;
++			}
++		}
++		return cached != 0;
++	}
++
+ 	inline int dequeueBuffer(ANativeWindow* window, ANativeWindowBuffer** buffer)
+ 	{
+ 		#if ANDROID_PLATFORM_SDK_VERSION > 16
+@@ -99,15 +131,18 @@
+ 			return nullptr;
+ 		}
+ 
++		const bool fbBgra = ((buffer->usage & GRALLOC_USAGE_HW_FB) != 0) && isHardwareFbBgra();
++
+ 		switch(buffer->format)
+ 		{
+ 		case HAL_PIXEL_FORMAT_RGB_565:   format = FORMAT_R5G6B5; break;
+-		case HAL_PIXEL_FORMAT_RGBA_8888: format = FORMAT_A8B8G8R8; break;
++		case HAL_PIXEL_FORMAT_RGBA_8888: format = fbBgra ? FORMAT_A8R8G8B8 : FORMAT_A8B8G8R8; break;
+ #if ANDROID_PLATFORM_SDK_VERSION > 16
+-		case HAL_PIXEL_FORMAT_IMPLEMENTATION_DEFINED: format = FORMAT_X8B8G8R8; break;
++		case HAL_PIXEL_FORMAT_IMPLEMENTATION_DEFINED: format = fbBgra ? FORMAT_X8R8G8B8 : FORMAT_X8B8G8R8; break;
+ #endif
+-		case HAL_PIXEL_FORMAT_RGBX_8888: format = FORMAT_X8B8G8R8; break;
++		case HAL_PIXEL_FORMAT_RGBX_8888: format = fbBgra ? FORMAT_X8R8G8B8 : FORMAT_X8B8G8R8; break;
+ 		case HAL_PIXEL_FORMAT_BGRA_8888: format = FORMAT_A8R8G8B8; break;
++		case 0x1FF:                      format = FORMAT_X8R8G8B8; break;   // HAL_PIXEL_FORMAT_BGRX_8888
+ 		case HAL_PIXEL_FORMAT_RGB_888:
+ 			// Frame buffers are expected to have 16-bit or 32-bit colors, not 24-bit.
+ 			ALOGE("Unsupported frame buffer format RGB_888"); ASSERT(false);

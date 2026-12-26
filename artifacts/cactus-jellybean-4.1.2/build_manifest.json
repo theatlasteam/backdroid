@@ -1,0 +1,48 @@
+{
+  "backdroid_version": "0.1.0",
+  "source": "aosp-jellybean",
+  "target": "cactus",
+  "api_level": 16,
+  "is_touchwiz": false,
+  "system_layout": "/",
+  "symlinks_decoded": 0,
+  "shims_overlaid": 9,
+  "ramdisk_qemu_removed": 8,
+  "bootclasspath_patched": null,
+  "services_jar_patched": false,
+  "audit": {
+    "passed": true,
+    "sys_prefix": "",
+    "total_entries": 766,
+    "forbidden_entries": [],
+    "forbidden_props": [],
+    "missing_required_shims": []
+  },
+  "artifacts": {
+    "ramdisk": {
+      "path": "/home/deda/backdroid/artifacts/cactus-jellybean-4.1.2/ramdisk-cactus.img",
+      "size_bytes": 166731,
+      "sha256": "ce1df9b950c4eed5291b4b08d05181fbedfa4497b249c0ae638651cb44b40620"
+    },
+    "system_sparse": {
+      "path": "/home/deda/backdroid/artifacts/cactus-jellybean-4.1.2/backdroid-system.sparse.img",
+      "size_bytes": 217584416,
+      "sha256": "fb4a533021151ad7d8bfadfce0f3f49b622ce46a072f058b4c5afa6c11e0fa56"
+    },
+    "system": {
+      "path": "/home/deda/backdroid/artifacts/cactus-jellybean-4.1.2/backdroid-system.img",
+      "size_bytes": 643825664,
+      "sha256": "0bd27b4079f57be009d6c847e7698bb23dfbcf5acfb93213fe6f47c8c52af6a8"
+    },
+    "vbmeta_disabled": {
+      "path": "/home/deda/backdroid/artifacts/cactus-jellybean-4.1.2/vbmeta-disabled.img",
+      "size_bytes": 4096,
+      "sha256": "6ffc40ba1fd5fa230638098893310a8ab4bc079ef2aeb958244cbd7ebcc11a9b"
+    },
+    "boot": {
+      "path": "/home/deda/backdroid/artifacts/cactus-jellybean-4.1.2/backdroid-boot.img",
+      "size_bytes": 9664512,
+      "sha256": "c0287126db988ab55cf25dac05777c14a5f9ec9f1e766960a6aa91267fb467fa"
+    }
+  }
+}

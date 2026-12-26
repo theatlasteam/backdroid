@@ -1,0 +1,116 @@
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.9.337 (deda@deda-pc) (gcc version 7.5.0 (Linaro GCC 7.5-2019.12) ) #2 SMP PREEMPT Sat Dec 26 00:54:30 MSK 2026
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] random: crng init done
+[    0.000000] earlycon: pl11 at MMIO 0x0000000009000000 (options '')
+[    0.000000] bootconsole [pl11] enabled
+[    0.000000] Kernel command line: console=ttyAMA0 earlycon=pl011,0x09000000 loglevel=6
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     modules : 0xffff000000000000 - 0xffff000008000000   (   128 MB)
+[    0.000000]     vmalloc : 0xffff000008000000 - 0xffff7dffbfff0000   (129022 GB)
+[    0.000000]       .text : 0xffff000008080000 - 0xffff000008990000   (  9280 KB)
+[    0.000000]     .rodata : 0xffff000008990000 - 0xffff000008d80000   (  4032 KB)
+[    0.000000]       .init : 0xffff000008d80000 - 0xffff000008e80000   (  1024 KB)
+[    0.000000]       .data : 0xffff000008e80000 - 0xffff000008f65200   (   917 KB)
+[    0.000000]        .bss : 0xffff000008f65200 - 0xffff000008fafdac   (   299 KB)
+[    0.000000]     fixed   : 0xffff7dfffe7f9000 - 0xffff7dfffec00000   (  4124 KB)
+[    0.000000]     PCI I/O : 0xffff7dfffee00000 - 0xffff7dffffe00000   (    16 MB)
+[    0.000000]     vmemmap : 0xffff7e0000000000 - 0xffff800000000000   (  2048 GB maximum)
+[    0.000000]               0xffff7e0000000000 - 0xffff7e0000c00000   (    12 MB actual)
+[    0.000000]     memory  : 0xffff800000000000 - 0xffff800030000000   (   768 MB)
+[    0.065812] /cpus/cpu-map: empty cluster
+[    0.630017] SCSI subsystem initialized
+[    0.643439] dmi: Firmware registration failed.
+[    0.672042] VFS: Disk quotas dquot_6.6.0
+[    0.841477] kvm [1]: HYP mode not available
+[    0.871134] audit: type=2000 audit(0.812:1): initialized
+[    0.946822] NFS: Registering the id_resolver key type
+[    0.948781] Key type id_resolver registered
+[    0.949070] Key type id_legacy registered
+[    1.321836] Unable to detect cache hierarchy for CPU 0
+[    1.547555] Key type dns_resolver registered
+[    1.549063] Registered cp15_barrier emulation handler
+[    1.549545] Registered setend emulation handler
+
+========================================
+BackDroid 32-bit ARMv7 Smoke Test (4.9)
+========================================
+
+=== Test 1: Architecture & ABI Sizes ===
+[PASS] sizeof(void*) == 4 (expected 4)
+[PASS] sizeof(struct android_timespec32) == 8 (expected 8; host-libc timespec=16)
+[PASS] sizeof(flat_binder_object) == 16 (expected 16)
+[PASS] sizeof(binder_write_read) == 24 (expected 24)
+[PASS] sizeof(binder_transaction_data) == 40 (expected 40)
+[PASS] uname -m == 'aarch64' (release=4.9.337)
+
+=== Test 2: Binder 32-bit IPC on ARM64 ===
+[PASS] open(/dev/binder) fd=3 errno=0
+[PASS] BINDER_VERSION protocol_version=7 (expected 7)
+[PASS] binder mmap(128K) addr=0xf75de000
+[PASS] BINDER_SET_CONTEXT_MGR ok
+[PASS] server BC_ENTER_LOOPER
+[PASS] server BR_TRANSACTION code=0x1234 sender_pid=1108 (expected 1108)
+[PASS] server tx sizes data=44 offsets=4
+[PASS] server tx payload='HELLO_BACKDROID_32ON64'
+[PASS] server tx flat_binder_object type=0x73682a85 handle=1
+[PASS] server BC_REPLY sent
+[PASS] client BR_REPLY str='REPLY_OK_BACKDROID' handle=1
+[PASS] binder child exit status=0
+
+=== Test 3: Ashmem ===
+[PASS] open(/dev/ashmem) fd=3
+[PASS] ASHMEM_SET_NAME
+[PASS] ASHMEM_SET_SIZE(4096)
+[PASS] ASHMEM_GET_SIZE == 4096
+[PASS] ashmem mmap addr=0xf75fd000
+[PASS] ASHMEM_UNPIN
+[PASS] ASHMEM_GET_PIN_STATUS after UNPIN == 0
+[PASS] ASHMEM_PIN == 0 (NOT_PURGED)
+[PASS] ASHMEM_GET_PIN_STATUS after PIN == 1
+[PASS] ashmem readback='ASHMEM_PATTERN_OK'
+
+=== Test 4: Android Logger (writev + compat ioctls) ===
+[PASS] device node /dev/log/main exists (chr)
+[PASS] device node /dev/log/events exists (chr)
+[PASS] device node /dev/log/radio exists (chr)
+[PASS] device node /dev/log/system exists (chr)
+[PASS] open /dev/log/main rfd=3 rfd2=4 wfd=5
+[PASS] LOGGER_GET_LOG_BUF_SIZE == 262144
+[PASS] LOGGER_SET_VERSION(2)
+[PASS] LOGGER_GET_VERSION == 2
+[PASS] writev(/dev/log/main) returned 33 (expected 33)
+[PASS] LOGGER_GET_NEXT_ENTRY_LEN == 33 (expected 33)
+[PASS] LOGGER_GET_LOG_LEN == 57
+[PASS] read v1 len=53 (payload=33 pid=1 sec=1798235738)
+[PASS] v1 entry prio=4 tag='BackDroid' msg='smoke_32bit writev ok'
+[PASS] read v2 len=57 hdr_size=24 euid=0
+[PASS] LOGGER_FLUSH_LOG
+[PASS] after flush LOGGER_GET_NEXT_ENTRY_LEN == 0
+
+=== Test 5: Android Alarm (compat timespec) ===
+[PASS] open(/dev/alarm) fd=3
+[PASS] ELAPSED_REALTIME=1.807996704
+[PASS] RTC=1798235738.789645888
+
+=== Test 6: Framebuffer (/dev/fb0) compat ioctls + mmap + flush ===
+[PASS] open(/dev/fb0) fd=3
+[PASS] FBIOGET_VSCREENINFO
+[PASS] FBIOGET_FSCREENINFO
+[INFO] fb0 id='virtiodrmfb' xres=720 yres=1440 xres_virtual=720 yres_virtual=2880 bpp=32 line_length=2880 smem_len=8294400
+[INFO] fb0 R=16/8 G=8/8 B=0/8 A=0/0
+[PASS] fb0 resolution 720x1440 (expected 720x1440)
+[PASS] fb0 yres_virtual=2880 (>=1440) bpp=32 (expected 32)
+[PASS] fb0 smem_len=8294400 (>= 8294400)
+[PASS] fb0 mmap(8294400) addr=0xf6e15000 errno=0
+[PASS] fb0 page1 mmap readback R=0x00ff0000 G=0x0000ff00 B=0x000000ff
+[PASS] FBIOPAN_DISPLAY yoffset=1440 (page 2)
+[INFO] FB_PAGE2_READY
+[PASS] FBIOPAN_DISPLAY yoffset=0 (page 1)
+[INFO] FB_BARS_READY
+[PASS] fb0 munmap
+
+========================================
+RESULT: ALL_SMOKE_TESTS_PASS (0 failures)
+========================================
+[    7.055883] reboot: Power down

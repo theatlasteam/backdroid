@@ -1,0 +1,22 @@
+--- a/drivers/android/Kconfig
++++ b/drivers/android/Kconfig
+@@ -32,8 +32,9 @@ config ANDROID_BINDER_DEVICES
+ 	  therefore logically separated from the other devices.
+ 
+ config ANDROID_BINDER_IPC_32BIT
+-	bool
+-	default n
++	bool "Use Android Binder IPC 32bit interface"
++	depends on ANDROID_BINDER_IPC && (!64BIT || COMPAT)
++	default y if !64BIT
+ 	---help---
+ 	  The Binder API has been changed to support both 32 and 64bit
+ 	  applications in a mixed environment.
+--- a/drivers/android/Makefile
++++ b/drivers/android/Makefile
+@@ -1,4 +1,5 @@
+ ccflags-y += -I$(src)			# needed for trace events
++ccflags-$(CONFIG_ANDROID_BINDER_IPC_32BIT) += -DBINDER_IPC_32BIT=1
+ 
+ obj-$(CONFIG_ANDROID_BINDER_IPC)	+= binder.o binder_alloc.o
+ obj-$(CONFIG_ANDROID_BINDER_IPC_SELFTEST) += binder_alloc_selftest.o

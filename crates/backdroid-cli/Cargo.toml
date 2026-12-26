@@ -1,0 +1,15 @@
+[package]
+name = "backdroid-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "BackDroid CLI for inspecting, building, and verifying bare-metal Android images"
+
+[[bin]]
+name = "backdroid"
+path = "src/main.rs"
+
+[dependencies]
+backdroid-fw = { path = "../backdroid-fw" }
+serde.workspace = true
+serde_json.workspace = true

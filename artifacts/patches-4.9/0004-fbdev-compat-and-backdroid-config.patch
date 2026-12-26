@@ -1,0 +1,10 @@
+--- a/drivers/video/fbdev/core/fbmem.c	2023-01-07 14:07:38.000000000 +0300
++++ b/drivers/video/fbdev/core/fbmem.c	2026-12-26 00:32:42.635711202 +0300
+@@ -1383,6 +1383,7 @@
+ 	case FBIOPAN_DISPLAY:
+ 	case FBIOGET_CON2FBMAP:
+ 	case FBIOPUT_CON2FBMAP:
++	case FBIO_WAITFORVSYNC:
+ 		arg = (unsigned long) compat_ptr(arg);
+ 	case FBIOBLANK:
+ 		ret = do_fb_ioctl(info, cmd, arg);

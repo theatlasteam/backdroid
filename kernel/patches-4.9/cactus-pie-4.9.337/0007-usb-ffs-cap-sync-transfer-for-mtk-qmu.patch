@@ -1,0 +1,17 @@
+--- a/drivers/usb/gadget/function/f_fs.c
++++ b/drivers/usb/gadget/function/f_fs.c
+@@ -1038,6 +1038,14 @@
+ 		}
+ 		data_len = iov_iter_count(&io_data->data);
+ 		/*
++		 * MediaTek MUSB QMU TGPD bufLen is 16-bit (max 65535 bytes);
++		 * cap synchronous FunctionFS transfers to 16 KiB (multiple of
++		 * 512B USB HS bulk maxpacket) so 256 KiB adbd transfers never
++		 * overflow QMU GPD length and trigger a hard-IRQ storm / WDT reset.
++		 */
++		if (!io_data->aio && data_len > 16384)
++			data_len = 16384;
++		/*
+ 		 * Controller may require buffer size to be aligned to
+ 		 * maxpacketsize of an out endpoint.
+ 		 */

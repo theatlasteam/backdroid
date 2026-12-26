@@ -1,0 +1,206 @@
+Build configuration: [sf] [libui] [libgui]
+Sync configuration: [using: EGL_KHR_fence_sync]
+Visible layers (count = 10)
++ LayerDim 0xaba03e10 (DimLayer)
+  Region transparentRegion (this=0xaba03f74, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba03e18, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=        0, pos=(0,0), size=(  16,  16), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0xff, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 0, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0
+            mTexName=3 mCurrentTexture=-1
+            mCurrentCrop=[-213508848,-213508680,-213508512,-213508344] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1x1], default-format=1, transform-hint=00, FIFO(0)={}
++ LayerDim 0xab9fed60 (DimLayer)
+  Region transparentRegion (this=0xab9feec4, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xab9fed68, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=        0, pos=(0,0), size=(  16,  16), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0xff, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 0, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0
+            mTexName=4 mCurrentTexture=-1
+            mCurrentCrop=[59,2,-1415552512,-223460004] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1x1], default-format=1, transform-hint=00, FIFO(0)={}
++ Layer 0xaba2cc90 (com.android.systemui.ImageWallpaper)
+  Region transparentRegion (this=0xaba2cdf4, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba2cc98, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=    21000, pos=(0,0), size=(1356,1440), crop=(   0,  50, 720,1344), isOpaque=1, invalidate=0, alpha=0xff, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba006a0
+      format= 2, activeBuffer=[1356x1440:1356,  2], queued-frames=0, mRefreshPending=0
+            mTexName=10 mCurrentTexture=0
+            mCurrentCrop=[0,0,0,0] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1356x1440], default-format=2, transform-hint=00, FIFO(0)={}
++ LayerDim 0xaba32760 (DimLayer)
+  Region transparentRegion (this=0xaba328c4, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba32768, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=    21019, pos=(-180,-360), size=(1080,2160), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0x00, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 0, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0
+            mTexName=12 mCurrentTexture=-1
+            mCurrentCrop=[-1415387328,256,18,-213937848] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1080x2160], default-format=1, transform-hint=00, FIFO(0)={}
++ Layer 0xaba26a48 (com.android.browser/com.android.browser.BrowserActivity)
+  Region transparentRegion (this=0xaba26bac, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba26a50, count=1)
+    [  0,  50, 720, 1344]
+      layerStack=   0, z=    21035, pos=(0,0), size=( 720,1344), crop=(   0,  50, 720,1344), isOpaque=1, invalidate=0, alpha=0xff, flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xab9bbee0
+      format= 1, activeBuffer=[ 720x1344: 720,  1], queued-frames=0, mRefreshPending=0
+            mTexName=13 mCurrentTexture=1
+            mCurrentCrop=[0,0,0,0] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[720x1344], default-format=1, transform-hint=00, FIFO(0)={}
+             [00:0xaba08f70] state=FREE    , 0xab9fde28 [ 720x1344: 720,  1]
+            >[01:0xaba34bc8] state=ACQUIRED, 0xaba09128 [ 720x1344: 720,  1]
+             [02:0xabbb6090] state=FREE    , 0xaba34c48 [ 720x1344: 720,  1]
++ Layer 0xaba06a10 (FocusedStackFrame)
+  Region transparentRegion (this=0xaba06b74, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba06a18, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=    21036, pos=(0,0), size=(   1,   1), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0x4d, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 1, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0
+            mTexName=5 mCurrentTexture=-1
+            mCurrentCrop=[97,-1415552344,-144805408,-213976124] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1x1], default-format=1, transform-hint=00, FIFO(0)={}
++ LayerDim 0xaba30970 (DimLayer)
+  Region transparentRegion (this=0xaba30ad4, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba30978, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=    90999, pos=(-180,-360), size=(1080,2160), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0x00, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 0, activeBuffer=[   0x   0:   0,  0], queued-frames=0, mRefreshPending=0
+            mTexName=11 mCurrentTexture=-1
+            mCurrentCrop=[-1415373696,-213967492,-213967388,656] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[1080x2160], default-format=1, transform-hint=00, FIFO(0)={}
++ Layer 0xaba28838 (StatusBar)
+  Region transparentRegion (this=0xaba2899c, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba28840, count=1)
+    [  0,   0, 720,  50]
+      layerStack=   0, z=   161000, pos=(0,0), size=( 720,  50), crop=(   0,   0, 720,  50), isOpaque=0, invalidate=0, alpha=0xff, flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba006a0
+      format= 1, activeBuffer=[ 720x  50: 720,  1], queued-frames=0, mRefreshPending=0
+            mTexName=8 mCurrentTexture=1
+            mCurrentCrop=[0,0,0,0] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[720x50], default-format=1, transform-hint=00, FIFO(0)={}
+             [00:0xaba2eff0] state=FREE    , 0xaba2eab0 [ 720x  50: 720,  1]
+            >[01:0xaba2f0d0] state=ACQUIRED, 0xaba08b68 [ 720x  50: 720,  1]
+             [02:0xaba03200] state=FREE    , 0xaba03298 [ 720x  50: 720,  1]
++ Layer 0xaba2a628 (NavigationBar)
+  Region transparentRegion (this=0xaba2a78c, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba2a630, count=1)
+    [  0, 1344, 720, 1440]
+      layerStack=   0, z=   201000, pos=(0,1344), size=( 720,  96), crop=(   0,   0, 720,  96), isOpaque=0, invalidate=0, alpha=0xff, flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba006a0
+      format= 1, activeBuffer=[ 720x  96: 720,  1], queued-frames=0, mRefreshPending=0
+            mTexName=9 mCurrentTexture=2
+            mCurrentCrop=[0,0,0,0] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[720x96], default-format=1, transform-hint=00, FIFO(0)={}
+             [00:0xaba2f730] state=FREE    , 0xaba08ec0 [ 720x  96: 720,  1]
+             [01:0xabbb5bb8] state=FREE    , 0xabbb6dd8 [ 720x  96: 720,  1]
+            >[02:0xab9fc2d8] state=ACQUIRED, 0xabbb6428 [ 720x  96: 720,  1]
++ Layer 0xaba251f8 (StrictModeFlash)
+  Region transparentRegion (this=0xaba2535c, count=1)
+    [  0,   0,   0,   0]
+  Region visibleRegion (this=0xaba25200, count=1)
+    [  0,   0,   0,   0]
+      layerStack=   0, z=  1010000, pos=(0,0), size=( 720,1440), crop=(   0,   0,  -1,  -1), isOpaque=0, invalidate=0, alpha=0xff, flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00]
+      client=0xaba056c8
+      format= 1, activeBuffer=[ 720x1440: 720,  1], queued-frames=0, mRefreshPending=0
+            mTexName=6 mCurrentTexture=1
+            mCurrentCrop=[0,0,0,0] mCurrentTransform=0
+            mAbandoned=0
+            -BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[720x1440], default-format=1, transform-hint=00, FIFO(0)={}
+             [00:0xaba02530] state=FREE    , 0xaba09d98 [   1x   1:   1,  1]
+            >[01:0xaba059a8] state=ACQUIRED, 0xaba08e20 [ 720x1440: 720,  1]
+Displays (1 entries)
++ DisplayDevice: Built-in Screen
+   type=0, hwcId=0, layerStack=0, ( 720x1440), ANativeWindow=0xab9b9d68, orient= 0 (type=00000000), flips=692, isSecure=1, secureVis=0, acquired=1, numLayers=3
+   v:[0,0,720,1440], f:[0,0,720,1440], s:[0,0,720,1440],transform:[[1.000,0.000,0.000][0.000,1.000,0.000][0.000,0.000,1.000]]
+mAbandoned=0
+-BufferQueue mMaxAcquiredBufferCount=1, mDequeueBufferCannotBlock=0, default-size=[720x1440], default-format=1, transform-hint=00, FIFO(0)={}
+ [00:0xaba023c8] state=FREE    , 0xaba024f0 [ 720x1440: 736,  1]
+>[01:0xaba02e50] state=ACQUIRED, 0xaba02ee8 [ 720x1440: 736,  1]
+SurfaceFlinger global state:
+EGL implementation : 1.4 SwiftShader 4.0.0.4
+EGL_KHR_create_context EGL_KHR_get_all_proc_addresses EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_fence_sync EGL_KHR_image_base EGL_KHR_surfaceless_context EGL_ANGLE_iosurface_client_buffer EGL_ANDROID_framebuffer_target EGL_ANDROID_recordable
+GLES: Google Inc., Google SwiftShader, OpenGL ES 2.0 SwiftShader 4.0.0.4
+GL_EXT_debug_marker GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth24 GL_OES_depth32 GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_sync GL_OES_element_index_uint GL_OES_framebuffer_object GL_OES_packed_depth_stencil GL_OES_rgb8_rgba8 GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_3D GL_OES_vertex_half_float GL_EXT_blend_minmax GL_EXT_color_buffer_half_float GL_EXT_draw_buffers GL_EXT_instanced_arrays GL_EXT_occlusion_query_boolean GL_EXT_read_format_bgra GL_EXT_texture_compression_dxt1 GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_rg GL_ARB_texture_rectangle GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_instanced_arrays GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_APPLE_texture_format_BGRA8888 GL_CHROMIUM_color_buffer_float_rgba GL_CHROMIUM_texture_filtering_hint GL_NV_fence GL_NV_framebuffer_blit GL_NV_read_depth 
+  Region undefinedRegion (this=0xab9b9b7c, count=2)
+    [  0,   0, 720,  50]
+    [  0, 1344, 720, 1440]
+  orientation=0, canDraw=1
+  last eglSwapBuffers() time: 9422.846000 us
+  last transaction time     : 54.154000 us
+  transaction-flags         : 00000000
+  refresh-rate              : 60.000002 fps
+  x-dpi                     : 160.421005
+  y-dpi                     : 159.720001
+  EGL_NATIVE_VISUAL_ID      : 1
+  gpu_to_cpu_unsupported    : 0
+  eglSwapBuffers time: 0.000000 us
+  transaction time: 0.000000 us
+VSYNC state: disabled
+  soft-vsync: disabled
+  numListeners=12,
+  events-delivered: 878
+    0xab9b9cd8: count=-1
+    0xab9bbf20: count=-1
+    0xab9bbf58: count=-1
+    0xaba03168: count=-1
+    0xaba037a0: count=-1
+    0xaba05180: count=-1
+    0xaba05760: count=-1
+    0xaba05b38: count=-1
+    0xaba05f50: count=-1
+    0xaba090d0: count=-1
+    0xaba09b58: count=-1
+    0xaba61ac0: count=-1
+h/w composer state:
+  h/w composer present and enabled
+Hardware Composer state (version  1020000):
+  mDebugForceFakeVSync=0
+  Display[0] : 720x1440, xdpi=160.421005, ydpi=159.720001, refresh=16666666
+  numHwLayers=4, flags=00000000
+    type    |  handle  |   hints  |   flags  | tr | blend |  format  |          source crop            |           frame           name 
+------------+----------+----------+----------+----+-------+----------+---------------------------------+--------------------------------
+        HWC | aba09128 | 00000000 | 00000000 | 00 | 00100 | 00000001 | [      0,     50,    720,   1344] | [    0,   50,  720, 1344] com.android.browser/com.android.browser.BrowserActivity
+        HWC | aba08b68 | 00000000 | 00000000 | 00 | 00105 | 00000001 | [      0,      0,    720,     50] | [    0,    0,  720,   50] StatusBar
+        HWC | abbb6428 | 00000000 | 00000000 | 00 | 00105 | 00000001 | [      0,      0,    720,     96] | [    0, 1344,  720, 1440] NavigationBar
+  FB TARGET | aba02ee8 | 00000000 | 00000000 | 00 | 00105 | 00000001 | [      0,      0,    720,   1440] | [    0,    0,  720, 1440] HWC_FRAMEBUFFER_TARGET
+BackDroid NEON HWC 1.2: 720x1440 stride=2944B buffers=3 bgra=0 threads=4 overlay_frames=690 alpha_frames=145 scaled_frames=140 dim_frames=166 gles_frames=2 avg_comp_us=5439 max_comp_us=11478 avg_pan_us=9723 max_pan_us=133474
+Allocated buffers:
+0xab9fde28: 3780.00 KiB |  720 ( 720) x 1344 |        1 | 0x00000933
+0xaba024f0: 4140.00 KiB |  720 ( 736) x 1440 |        1 | 0x00001a33
+0xaba02ee8: 4140.00 KiB |  720 ( 736) x 1440 |        1 | 0x00001a33
+0xaba03298:  140.62 KiB |  720 ( 720) x   50 |        1 | 0x00000933
+0xaba03568: 7627.50 KiB | 1356 (1356) x 1440 |        2 | 0x00000933
+0xaba08b68:  140.62 KiB |  720 ( 720) x   50 |        1 | 0x00000933
+0xaba08e20: 4050.00 KiB |  720 ( 720) x 1440 |        1 | 0x00000933
+0xaba08ec0:  270.00 KiB |  720 ( 720) x   96 |        1 | 0x00000933
+0xaba09128: 3780.00 KiB |  720 ( 720) x 1344 |        1 | 0x00000933
+0xaba09d98:    0.00 KiB |    1 (   1) x    1 |        1 | 0x00000933
+0xaba2eab0:  140.62 KiB |  720 ( 720) x   50 |        1 | 0x00000933
+0xaba34c48: 3780.00 KiB |  720 ( 720) x 1344 |        1 | 0x00000933
+0xabbb6428:  270.00 KiB |  720 ( 720) x   96 |        1 | 0x00000933
+0xabbb6dd8:  270.00 KiB |  720 ( 720) x   96 |        1 | 0x00000933
+Total allocated (estimate): 32529.38 KB

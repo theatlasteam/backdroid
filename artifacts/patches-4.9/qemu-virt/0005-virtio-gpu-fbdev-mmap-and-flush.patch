@@ -1,0 +1,127 @@
+--- a/drivers/gpu/drm/virtio/virtgpu_fb.c
++++ b/drivers/gpu/drm/virtio/virtgpu_fb.c
+@@ -198,6 +198,66 @@
+ 	schedule_delayed_work(&vfbdev->work, VIRTIO_GPU_FBCON_POLL_PERIOD);
+ }
+ 
++static int virtio_gpufb_pan_display(struct fb_var_screeninfo *var,
++				    struct fb_info *info)
++{
++	struct virtio_gpu_fbdev *vfbdev = info->par;
++	int ret;
++
++	ret = drm_fb_helper_pan_display(var, info);
++	if (ret)
++		return ret;
++
++	/*
++	 * Ensure mmap'd userspace writes on the active page are transferred
++	 * and flushed to the host immediately, even when yoffset is unchanged.
++	 */
++	virtio_gpu_dirty_update(&vfbdev->vgfb, false,
++				var->xoffset, var->yoffset,
++				info->var.xres, info->var.yres);
++	return 0;
++}
++
++static int virtio_gpufb_mmap(struct fb_info *info,
++			     struct vm_area_struct *vma)
++{
++	struct virtio_gpu_fbdev *vfbdev = info->par;
++	struct virtio_gpu_object *obj;
++	struct page **pages;
++	unsigned long size, pgoff, npages, i, addr;
++	int ret;
++
++	if (!vfbdev || !vfbdev->vgfb.obj)
++		return -ENODEV;
++
++	obj = gem_to_virtio_gpu_obj(vfbdev->vgfb.obj);
++	if (!obj->tbo.ttm || !obj->tbo.ttm->pages ||
++	    obj->tbo.ttm->state == tt_unpopulated)
++		return -ENODEV;
++
++	size = vma->vm_end - vma->vm_start;
++	pgoff = vma->vm_pgoff;
++	npages = size >> PAGE_SHIFT;
++
++	if (size == 0 || (size & ~PAGE_MASK))
++		return -EINVAL;
++	if (pgoff > obj->tbo.num_pages || npages > obj->tbo.num_pages - pgoff)
++		return -EINVAL;
++
++	pages = obj->tbo.ttm->pages;
++	vma->vm_flags |= VM_DONTEXPAND | VM_DONTDUMP;
++
++	addr = vma->vm_start;
++	for (i = 0; i < npages; i++) {
++		ret = vm_insert_page(vma, addr, pages[pgoff + i]);
++		if (ret)
++			return ret;
++		addr += PAGE_SIZE;
++	}
++
++	return 0;
++}
++
+ static struct fb_ops virtio_gpufb_ops = {
+ 	.owner = THIS_MODULE,
+ 	.fb_check_var = drm_fb_helper_check_var,
+@@ -205,9 +265,10 @@
+ 	.fb_fillrect = virtio_gpu_3d_fillrect,
+ 	.fb_copyarea = virtio_gpu_3d_copyarea,
+ 	.fb_imageblit = virtio_gpu_3d_imageblit,
+-	.fb_pan_display = drm_fb_helper_pan_display,
++	.fb_pan_display = virtio_gpufb_pan_display,
+ 	.fb_blank = drm_fb_helper_blank,
+ 	.fb_setcmap = drm_fb_helper_setcmap,
++	.fb_mmap = virtio_gpufb_mmap,
+ 	.fb_debug_enter = drm_fb_helper_debug_enter,
+ 	.fb_debug_leave = drm_fb_helper_debug_leave,
+ };
+@@ -232,8 +293,11 @@
+ 	uint32_t resid, format, size;
+ 	int ret;
+ 
++	/* Double-buffer when possible so FBIOPAN_DISPLAY can flip pages. */
+ 	mode_cmd.width = sizes->surface_width;
+-	mode_cmd.height = sizes->surface_height;
++	mode_cmd.height = sizes->surface_height * 2;
++	if (mode_cmd.height > dev->mode_config.max_height)
++		mode_cmd.height = sizes->surface_height;
+ 	mode_cmd.pitches[0] = mode_cmd.width * 4;
+ 	mode_cmd.pixel_format = drm_mode_legacy_fb_format(32, 24);
+ 
+@@ -343,6 +407,8 @@
+ 	drm_fb_helper_fill_var(info, &vfbdev->helper,
+ 			       sizes->fb_width, sizes->fb_height);
+ 
++	info->fix.smem_start = 0;
++	info->fix.smem_len = obj->gem_base.size;
+ 	info->fix.mmio_start = 0;
+ 	info->fix.mmio_len = 0;
+ 	return 0;
+--- a/drivers/gpu/drm/virtio/virtgpu_plane.c
++++ b/drivers/gpu/drm/virtio/virtgpu_plane.c
+@@ -84,12 +84,18 @@
+ 		bo = gem_to_virtio_gpu_obj(vgfb->obj);
+ 		handle = bo->hw_res_handle;
+ 		if (bo->dumb) {
++			uint32_t src_x = plane->state->src_x >> 16;
++			uint32_t src_y = plane->state->src_y >> 16;
++			uint64_t offset =
++				(uint64_t)src_y * plane->state->fb->pitches[0] +
++				(uint64_t)src_x * (plane->state->fb->bits_per_pixel / 8);
++
+ 			virtio_gpu_cmd_transfer_to_host_2d
+-				(vgdev, handle, 0,
++				(vgdev, handle, offset,
+ 				 cpu_to_le32(plane->state->src_w >> 16),
+ 				 cpu_to_le32(plane->state->src_h >> 16),
+-				 plane->state->src_x >> 16,
+-				 plane->state->src_y >> 16, NULL);
++				 cpu_to_le32(src_x),
++				 cpu_to_le32(src_y), NULL);
+ 		}
+ 	} else {
+ 		handle = 0;

@@ -1,0 +1,29 @@
+--- a/src/Main/FrameBufferAndroid.cpp
++++ b/src/Main/FrameBufferAndroid.cpp
+@@ -26,7 +26,7 @@
+ 		#if ANDROID_PLATFORM_SDK_VERSION > 16
+ 			return native_window_dequeue_buffer_and_wait(window, buffer);
+ 		#else
+-			return window->dequeueBuffer(window, buffer);
++			return window->dequeueBuffer_DEPRECATED(window, buffer);
+ 		#endif
+ 	}
+ 
+@@ -35,7 +35,7 @@
+ 		#if ANDROID_PLATFORM_SDK_VERSION > 16
+ 			return window->queueBuffer(window, buffer, fenceFd);
+ 		#else
+-			return window->queueBuffer(window, buffer);
++			return window->queueBuffer_DEPRECATED(window, buffer);
+ 		#endif
+ 	}
+ 
+@@ -44,7 +44,7 @@
+ 		#if ANDROID_PLATFORM_SDK_VERSION > 16
+ 			return window->cancelBuffer(window, buffer, fenceFd);
+ 		#else
+-			return window->cancelBuffer(window, buffer);
++			return window->cancelBuffer_DEPRECATED(window, buffer);
+ 		#endif
+ 	}
+ 

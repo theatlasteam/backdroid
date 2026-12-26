@@ -1,0 +1,12 @@
+BackDroid cactus (Xiaomi Redmi 6A, MT6761/MT6765) Hardware Verification
+Date: 2026-12-26
+Kernel: Linux 4.9.337-LotusKernel-OSS (patches 0001..0011)
+Userspace: Android 4.4.2 KitKat (API 19, Zero-QEMU audit PASS, e2fsck -fn PASS: 960/40960 files, 71375/157184 blocks)
+Boot: sys.boot_completed=1 (8s post-ADB; 21s cold boot)
+HWC: BackDroid NEON HWC 1.2 (4 threads, MODE_DIM LayerDim): overlay_frames=267 alpha_frames=53 scaled_frames=36 dim_frames=47 gles_frames=0 avg_comp_us=5174 max_comp_us=12275 avg_pan_us=9717 max_pan_us=184487
+Wi-Fi: CONSYS_6765 + /vendor_fw (ro) + backdroid-wmt-init (load_wifi_nvram 2048B WR-BUF:NVRAM -> g_fgNvramAvailable=1, real factory MAC) + wpa_supplicant (-g@android:wpa_wlan0, ctrl_interface=wlan0, -O/data/misc/wifi/wpa_supplicant); connected WPA2 (RSSI -48, 65 Mbps); dumpsys wifi NVRAM matches=0 (zero NVRAM WARNING: Err = 0x01); OnlineWatchState; NTP synced; clean svc wifi disable/enable
+Cellular: Open-source ccci_mdinit (zero proprietary userspace modem blobs) + strictly ro nvdata/nvcfg/protect_f/protect_s with /data/nvram_overlay + AT PTY bridge (/dev/radio/at0 <-> /dev/ttyC0) + KitKat libreference-ril.so; /sys/kernel/ccci/boot=md1:4; vendor.mtk.md1.status=ready; init.svc.ril-daemon=running; gsm.current.phone-type=1 (GSM); gsm.sim.state=READY; gsm.version.baseband=MOLY.LR12A.R2.MP.V66.P18, 2019/10/11 16:56; valid 15-digit IMEI populated on boot ([REDACTED_IMEI]); mServiceState=0 0 home ... LTE (In service); live signal strength=-91 dBm (11 asu, gsm|lte)
+Battery: GM3.0 kernel fuel gauge: level=79%, voltage=4245 mV, temp=31.9C, current=25900, status=2 (Charging), USB powered, Li-poly
+Audio: TinyALSA mt-snd-card card=0 pcmC0D0p (44100 Hz stereo period=1024x4) + 10 KitKat OGG assets, 0 errors
+Peripherals: vibrator timed_output (0664 system:system), RGB LEDs (0664 system:system), h2w switch=0
+USB & stability: QMU_ERR=0, FATAL EXCEPTION=0, SIGSEGV/SIGBUS/SIGABRT=0, tombstones=0

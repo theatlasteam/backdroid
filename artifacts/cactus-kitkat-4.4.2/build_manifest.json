@@ -1,0 +1,48 @@
+{
+  "backdroid_version": "0.1.0",
+  "source": "aosp-kitkat",
+  "target": "cactus",
+  "api_level": 19,
+  "is_touchwiz": false,
+  "system_layout": "/",
+  "symlinks_decoded": 0,
+  "shims_overlaid": 10,
+  "ramdisk_qemu_removed": 6,
+  "bootclasspath_patched": null,
+  "services_jar_patched": false,
+  "audit": {
+    "passed": true,
+    "sys_prefix": "",
+    "total_entries": 950,
+    "forbidden_entries": [],
+    "forbidden_props": [],
+    "missing_required_shims": []
+  },
+  "artifacts": {
+    "ramdisk": {
+      "path": "artifacts/cactus-kitkat-4.4.2/ramdisk-cactus.img",
+      "size_bytes": 325329,
+      "sha256": "8e19ffbac71f78245fef13d37bef696a5e7c863227c35097e9fb0a5718d855d9"
+    },
+    "boot": {
+      "path": "artifacts/cactus-kitkat-4.4.2/backdroid-boot.img",
+      "size_bytes": 12754944,
+      "sha256": "10ec2e64c392189cab5466b225a0093fce14b68d200a0fdb4291cc83ccca0f0d"
+    },
+    "system_sparse": {
+      "path": "artifacts/cactus-kitkat-4.4.2/backdroid-system.sparse.img",
+      "size_bytes": 281957804,
+      "sha256": "262054898b1b0f9553cf5dc3ae37d304f2214ebe03092a005e872f235ba850fe"
+    },
+    "vbmeta_disabled": {
+      "path": "artifacts/cactus-kitkat-4.4.2/vbmeta-disabled.img",
+      "size_bytes": 4096,
+      "sha256": "6ffc40ba1fd5fa230638098893310a8ab4bc079ef2aeb958244cbd7ebcc11a9b"
+    },
+    "system": {
+      "path": "artifacts/cactus-kitkat-4.4.2/backdroid-system.img",
+      "size_bytes": 643825664,
+      "sha256": "43994b92a51f873b5e87088bca7e595d0742d8bef978b06e0eff2a394d8dbceb"
+    }
+  }
+}
