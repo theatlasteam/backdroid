@@ -118,6 +118,10 @@ fn pit_header_parse_roundtrip() {
 
 #[test]
 fn synthetic_touchwiz_kk_ext4_odin_transplant_cactus() {
+    // Needs the git-ignored local AOSP base in `.sources/`; skip on CI.
+    if std::env::var_os("CI").is_some() {
+        return;
+    }
     let tmp = std::env::temp_dir().join(format!("backdroid-it-tw-kk-{}", std::process::id()));
     let _ = fs::remove_dir_all(&tmp);
     fs::create_dir_all(&tmp).unwrap();
@@ -302,6 +306,10 @@ rild.libpath=/system/lib/libsec-ril.so
 
 #[test]
 fn synthetic_touchwiz_jb_rfs_odin_transplant_qemu_virt() {
+    // Needs the git-ignored local AOSP base in `.sources/`; skip on CI.
+    if std::env::var_os("CI").is_some() {
+        return;
+    }
     let tmp = std::env::temp_dir().join(format!("backdroid-it-tw-rfs-{}", std::process::id()));
     let _ = fs::remove_dir_all(&tmp);
     fs::create_dir_all(&tmp).unwrap();
