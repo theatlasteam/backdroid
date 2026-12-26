@@ -1,0 +1,52 @@
+name: Release CLI
+# Builds the `backdroid` CLI for every tagged release and attaches it.
+# Flashable images are built locally (they need the AOSP base, NDK and the
+# kernel toolchain) and uploaded to the release by hand.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cli:
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            name: linux-x86_64
+          - os: ubuntu-24.04-arm
+            target: aarch64-unknown-linux-gnu
+            name: linux-aarch64
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            name: macos-aarch64
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            name: windows-x86_64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --bin backdroid --target ${{ matrix.target }}
+      - name: Package
+        shell: bash
+        run: |
+          mkdir dist
+          ext=""; [ "${{ runner.os }}" = "Windows" ] && ext=".exe"
+          cp target/${{ matrix.target }}/release/backdroid$ext dist/
+          cp LICENSE NOTICE README.md dist/
+          cd dist
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            7z a ../backdroid-cli-${{ matrix.name }}.zip .
+          else
+            tar czf ../backdroid-cli-${{ matrix.name }}.tar.gz .
+          fi
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: backdroid-cli-${{ matrix.name }}.*
